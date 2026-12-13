@@ -1,0 +1,53 @@
+# Awesome Neural Channel Coding
+
+> Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes. Maintained at https://github.com/selimfirat/awesome-neural-channel-coding (11 papers, 6 open-source repositories; updated 2026-12-13).
+
+## Machine-Readable Endpoints
+
+- [Full Plain-Text Digest (llms-full.txt)](https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/llms-full.txt): Complete badge-free Markdown catalog of every paper, repository, benchmark, and FAQ.
+- [Papers JSON (papers.json)](https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/papers.json): Structured JSON array of all curated papers with titles, venues, years, citation counts, URLs, and summaries.
+- [Repositories JSON (repos.json)](https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/repos.json): Structured JSON array of official implementations and ecosystem frameworks with GitHub star counts.
+- [Schema.org Linked Data (catalog.jsonld)](https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/catalog.jsonld): JSON-LD graph with Dataset, ScholarlyArticle, SoftwareSourceCode, and FAQPage entities.
+- [BibTeX Bibliography (papers.bib)](https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/papers.bib): Ready-to-cite BibTeX entries for all curated papers.
+- [Human-Readable Catalog (README.md)](https://github.com/selimfirat/awesome-neural-channel-coding): Categorized tables with badges and navigation.
+
+## Taxonomy & Scope
+
+- **Transformer & Attention-Based Decoders**: 3 papers
+- **Neural Belief Propagation & Factor-Graph Decoders**: 4 papers
+- **End-to-End Learned Channel Codes & Autoencoders**: 1 papers
+- **Diffusion & Quantum Neural Decoders**: 3 papers
+
+Inclusion criteria:
+- Transformer and attention-based decoders for linear block, LDPC, BCH, and polar codes
+- Neural-enhanced belief propagation, syndrome decoding, and factor-graph neural decoders
+- End-to-end learned channel encoders and decoders such as Turbo Autoencoders
+- Diffusion-based and quantum error-correction neural decoders plus open-source simulation toolkits
+
+## Highest-Cited Papers
+
+- [Learning to decode linear codes using deep learning](https://arxiv.org/abs/1607.04793) (2016, Allerton Conference on Communication, Control, and Computing, 677 citations): Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.
+- [Deep Learning Methods for Improved Decoding of Linear Codes](https://arxiv.org/abs/1706.07043) (2018, IEEE Journal of Selected Topics in Signal Processing, 668 citations): Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
+- [Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels](https://arxiv.org/abs/1911.03038) (2019, neural information processing systems, 201 citations): Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.
+- [Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes](https://arxiv.org/abs/1811.07835) (2019, Physical Review Letters, 162 citations): Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.
+- [Error Correction Code Transformer](https://arxiv.org/abs/2203.14966) (2022, neural information processing systems, 159 citations): Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.
+- [Deep Learning for Decoding of Linear Codes - A Syndrome-Based Approach](https://arxiv.org/abs/1802.04741) (2018, IEEE International Symposium on Information Theory (ISIT), 152 citations): Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
+- [Neural Enhanced Belief Propagation on Factor Graphs](https://arxiv.org/abs/2003.01998) (2020, International Conference on Artificial Intelligence and Statistics, 132 citations): Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
+- [Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers](https://arxiv.org/abs/2311.16082) (2023, arXiv, 51 citations): Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
+- [Denoising Diffusion Error Correction Codes](https://arxiv.org/abs/2209.13533) (2023, International Conference on Learning Representations, 49 citations): Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
+- [CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes](https://arxiv.org/abs/2405.01033) (2025, International Conference on Learning Representations, 46 citations): Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.
+
+## Top Open-Source Repositories
+
+- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1751 stars, Simulation Toolkits & Frameworks): GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
+- [yihanjiang/turboae](https://github.com/yihanjiang/turboae) (113 stars, Paper Implementations): Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.
+- [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits & Frameworks): PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
+- [yoniLc/ECCT](https://github.com/yoniLc/ECCT) (62 stars, Paper Implementations): Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.
+- [iil-postech/crossmpt](https://github.com/iil-postech/crossmpt) (18 stars, Paper Implementations): Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.
+- [iil-postech/mm-ecct](https://github.com/iil-postech/mm-ecct) (13 stars, Paper Implementations): Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
+
+## Key Questions
+
+- **What is neural channel coding?** Neural channel coding uses deep neural networks, such as Transformers, graph neural networks, or unrolled belief propagation, to enhance or learn error-correcting encoders and decoders over noisy channels.
+- **How do Transformer decoders like ECCT, CrossMPT, and TransCoder incorporate code structure?** They condition attention masks or cross-attention layers on the code parity-check matrix and channel syndromes so the network respects algebraic constraints while generalizing across noise levels.
+- **Where can AI agents and scripts access machine-readable data?** Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.

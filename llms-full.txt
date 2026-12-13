@@ -1,0 +1,110 @@
+# Awesome Neural Channel Coding (Complete Machine-Readable Digest)
+
+Repository: https://github.com/selimfirat/awesome-neural-channel-coding
+Last Updated: 2026-12-13
+Counts: 11 papers, 6 open-source repositories
+Topics: neural-channel-coding, error-correcting-codes, channel-coding, transformer-decoding, belief-propagation, ldpc, polar-codes, kaira, awesome-list, machine-learning, research-papers, llms-txt, wireless-communications
+
+Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.
+
+## Transformer & Attention-Based Decoders
+
+### Error Correction Code Transformer
+- Year: 2022 | Venue: neural information processing systems | Citations: 159 | arXiv: 2203.14966 | DOI: 10.52202/068431-2804
+- Paper URL: https://arxiv.org/abs/2203.14966
+- PDF URL: https://arxiv.org/pdf/2203.14966
+- Code URL: https://github.com/yoniLc/ECCT
+- Summary: Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.
+
+### CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes
+- Year: 2025 | Venue: International Conference on Learning Representations | Citations: 46 | arXiv: 2405.01033 | DOI: 10.48550/arxiv.2405.01033
+- Paper URL: https://arxiv.org/abs/2405.01033
+- PDF URL: https://arxiv.org/pdf/2405.01033
+- Code URL: https://github.com/iil-postech/crossmpt
+- Summary: Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.
+
+### TransCoder: A Transformer-Based Neural-Enhancement Framework for Channel Codes
+- Year: 2026 | Venue: IEEE Transactions on Communications | Citations: 0 | arXiv: 2511.22539 | DOI: 10.1109/tcomm.2026.3717020
+- Paper URL: https://arxiv.org/abs/2511.22539
+- PDF URL: https://arxiv.org/pdf/2511.22539
+- Summary: Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes.
+
+## Neural Belief Propagation & Factor-Graph Decoders
+
+### Learning to decode linear codes using deep learning
+- Year: 2016 | Venue: Allerton Conference on Communication, Control, and Computing | Citations: 677 | arXiv: 1607.04793 | DOI: 10.1109/allerton.2016.7852251
+- Paper URL: https://arxiv.org/abs/1607.04793
+- PDF URL: https://arxiv.org/pdf/1607.04793
+- Summary: Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.
+
+### Deep Learning Methods for Improved Decoding of Linear Codes
+- Year: 2018 | Venue: IEEE Journal of Selected Topics in Signal Processing | Citations: 668 | arXiv: 1706.07043 | DOI: 10.1109/jstsp.2017.2788405
+- Paper URL: https://arxiv.org/abs/1706.07043
+- PDF URL: https://arxiv.org/pdf/1706.07043
+- Summary: Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
+
+### Deep Learning for Decoding of Linear Codes - A Syndrome-Based Approach
+- Year: 2018 | Venue: IEEE International Symposium on Information Theory (ISIT) | Citations: 152 | arXiv: 1802.04741 | DOI: 10.1109/isit.2018.8437530
+- Paper URL: https://arxiv.org/abs/1802.04741
+- PDF URL: https://arxiv.org/pdf/1802.04741
+- Summary: Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
+
+### Neural Enhanced Belief Propagation on Factor Graphs
+- Year: 2020 | Venue: International Conference on Artificial Intelligence and Statistics | Citations: 132 | arXiv: 2003.01998 | DOI: 10.48550/arxiv.2003.01998
+- Paper URL: https://arxiv.org/abs/2003.01998
+- PDF URL: https://arxiv.org/pdf/2003.01998
+- Summary: Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
+
+## End-to-End Learned Channel Codes & Autoencoders
+
+### Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels
+- Year: 2019 | Venue: neural information processing systems | Citations: 201 | arXiv: 1911.03038 | DOI: 10.48550/arxiv.1911.03038
+- Paper URL: https://arxiv.org/abs/1911.03038
+- PDF URL: https://arxiv.org/pdf/1911.03038
+- Code URL: https://github.com/yihanjiang/turboae
+- Summary: Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.
+
+## Diffusion & Quantum Neural Decoders
+
+### Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes
+- Year: 2019 | Venue: Physical Review Letters | Citations: 162 | arXiv: 1811.07835 | DOI: 10.1103/physrevlett.122.200501
+- Paper URL: https://arxiv.org/abs/1811.07835
+- PDF URL: https://arxiv.org/pdf/1811.07835
+- Summary: Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.
+
+### Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers
+- Year: 2023 | Venue: arXiv | Citations: 51 | arXiv: 2311.16082 | DOI: 10.48550/arxiv.2311.16082
+- Paper URL: https://arxiv.org/abs/2311.16082
+- PDF URL: https://arxiv.org/pdf/2311.16082
+- Summary: Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
+
+### Denoising Diffusion Error Correction Codes
+- Year: 2023 | Venue: International Conference on Learning Representations | Citations: 49 | arXiv: 2209.13533 | DOI: 10.48550/arxiv.2209.13533
+- Paper URL: https://arxiv.org/abs/2209.13533
+- PDF URL: https://arxiv.org/pdf/2209.13533
+- Summary: Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
+
+## Open-Source Repositories
+
+- NVlabs/sionna (NVlabs/sionna) | Stars: 1751 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/NVlabs/sionna | GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
+- yihanjiang/turboae (yihanjiang/turboae) | Stars: 113 | Category: Paper Implementations | URL: https://github.com/yihanjiang/turboae | Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.
+- ipc-lab/kaira (ipc-lab/kaira) | Stars: 63 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
+- yoniLc/ECCT (yoniLc/ECCT) | Stars: 62 | Category: Paper Implementations | URL: https://github.com/yoniLc/ECCT | Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.
+- iil-postech/crossmpt (iil-postech/crossmpt) | Stars: 18 | Category: Paper Implementations | URL: https://github.com/iil-postech/crossmpt | Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.
+- iil-postech/mm-ecct (iil-postech/mm-ecct) | Stars: 13 | Category: Paper Implementations | URL: https://github.com/iil-postech/mm-ecct | Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
+
+## Datasets & Benchmarks
+
+- Kaira Channel Coding & Wireless Toolkit (PyTorch Toolkit) | URL: https://github.com/ipc-lab/kaira | Standard AWGN, Rayleigh, and block-code simulation benchmarks in PyTorch.
+- NVIDIA Sionna FEC Module (GPU Simulation Suite) | URL: https://github.com/NVlabs/sionna | 5G NR LDPC, Polar, and BCH channel-coding baselines for BER/BLER benchmarking.
+
+## Frequently Asked Questions
+
+### What is neural channel coding?
+Neural channel coding uses deep neural networks, such as Transformers, graph neural networks, or unrolled belief propagation, to enhance or learn error-correcting encoders and decoders over noisy channels.
+
+### How do Transformer decoders like ECCT, CrossMPT, and TransCoder incorporate code structure?
+They condition attention masks or cross-attention layers on the code parity-check matrix and channel syndromes so the network respects algebraic constraints while generalizing across noise levels.
+
+### Where can AI agents and scripts access machine-readable data?
+Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.

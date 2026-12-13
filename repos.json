@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "yihanjiang/turboae",
+    "url": "https://github.com/yihanjiang/turboae",
+    "stars": 113,
+    "stars_human": "113",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1911.03038",
+    "paper_name": "TurboAE",
+    "paper_url": "https://arxiv.org/abs/1911.03038",
+    "description": "Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels."
+  },
+  {
+    "slug": "yoniLc/ECCT",
+    "url": "https://github.com/yoniLc/ECCT",
+    "stars": 62,
+    "stars_human": "62",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2203.14966",
+    "paper_name": "ECCT",
+    "paper_url": "https://arxiv.org/abs/2203.14966",
+    "description": "Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding."
+  },
+  {
+    "slug": "iil-postech/crossmpt",
+    "url": "https://github.com/iil-postech/crossmpt",
+    "stars": 18,
+    "stars_human": "18",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2405.01033",
+    "paper_name": "CrossMPT",
+    "paper_url": "https://arxiv.org/abs/2405.01033",
+    "description": "Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity."
+  },
+  {
+    "slug": "iil-postech/mm-ecct",
+    "url": "https://github.com/iil-postech/mm-ecct",
+    "stars": 13,
+    "stars_human": "13",
+    "category": "Paper Implementations",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes."
+  },
+  {
+    "slug": "NVlabs/sionna",
+    "url": "https://github.com/NVlabs/sionna",
+    "stars": 1751,
+    "stars_human": "1.8k",
+    "category": "Simulation Toolkits & Frameworks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components."
+  },
+  {
+    "slug": "ipc-lab/kaira",
+    "url": "https://github.com/ipc-lab/kaira",
+    "stars": 63,
+    "stars_human": "63",
+    "category": "Simulation Toolkits & Frameworks",
+    "paper_key": null,
+    "paper_name": "",
+    "paper_url": "",
+    "description": "PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models."
+  }
+]

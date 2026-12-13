@@ -1,0 +1,136 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img src="./assets/banner-light.svg" alt="Awesome Neural Channel Coding" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://awesome.re"><img src="https://img.shields.io/badge/awesome-Neural%20Coding-0F766E?style=flat-square&labelColor=111827" alt="Awesome Neural Channel Coding"></a>
+  <a href="#papers"><img src="https://img.shields.io/badge/papers-11-0F766E?style=flat-square&labelColor=111827" alt="Papers"></a>
+  <a href="#open-source-repositories"><img src="https://img.shields.io/badge/repos-6-0F766E?style=flat-square&labelColor=111827" alt="Open-Source Repositories"></a>
+  <a href="#updates"><img src="https://img.shields.io/badge/updated-2026--12--13-0F766E?style=flat-square&labelColor=111827" alt="Last Updated"></a>
+  <a href="https://github.com/selimfirat/awesome-neural-channel-coding/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/selimfirat/awesome-neural-channel-coding/ci.yml?branch=main&label=checks&style=flat-square&color=0F766E&labelColor=111827" alt="Repo Integrity Checks"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-0F766E?style=flat-square&labelColor=111827" alt="License: CC0-1.0"></a>
+</p>
+
+Curated list of papers, benchmarks, and repositories on **Neural Coding**.
+
+## Contents
+
+- [Papers](#papers)
+  - [Transformer & Attention-Based Decoders](#transformer-attention-based-decoders) (3)
+  - [Neural Belief Propagation & Factor-Graph Decoders](#neural-belief-propagation-factor-graph-decoders) (4)
+  - [End-to-End Learned Channel Codes & Autoencoders](#end-to-end-learned-channel-codes-autoencoders) (1)
+  - [Diffusion & Quantum Neural Decoders](#diffusion-quantum-neural-decoders) (3)
+- [Open-Source Repositories](#open-source-repositories) (6)
+  - [Paper Implementations](#paper-implementations)
+  - [Simulation Toolkits & Frameworks](#simulation-toolkits-frameworks)
+- [Datasets & Benchmarks](#datasets--benchmarks) (2)
+- [Scope and Inclusion Criteria](#scope-and-inclusion-criteria)
+- [Data Files](#data-files)
+- [Updates](#updates)
+- [Contributing](#contributing)
+
+## Papers
+
+### Transformer & Attention-Based Decoders
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**Error Correction Code Transformer**](https://arxiv.org/abs/2203.14966) | NeurIPS | Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2203.14966) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2203.14966) [![Code](https://img.shields.io/badge/Code-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/yoniLc/ECCT) | <a><img src="https://img.shields.io/badge/2022-111827?style=flat-square" alt="2022"></a> | <a><img src="https://img.shields.io/badge/159-0F766E?style=flat-square" alt="159"></a> |
+| [**CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes**](https://arxiv.org/abs/2405.01033) | ICLR | Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2405.01033) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2405.01033) [![Code](https://img.shields.io/badge/Code-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/iil-postech/crossmpt) | <a><img src="https://img.shields.io/badge/2025-111827?style=flat-square" alt="2025"></a> | <a><img src="https://img.shields.io/badge/46-0F766E?style=flat-square" alt="46"></a> |
+| [**TransCoder: A Transformer-Based Neural-Enhancement Framework for Channel Codes**](https://arxiv.org/abs/2511.22539) | IEEE TCOM | Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2511.22539) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2511.22539) | <a><img src="https://img.shields.io/badge/2026-111827?style=flat-square" alt="2026"></a> | <a><img src="https://img.shields.io/badge/0-374151?style=flat-square" alt="0"></a> |
+
+### Neural Belief Propagation & Factor-Graph Decoders
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**Learning to decode linear codes using deep learning**](https://arxiv.org/abs/1607.04793) | Allerton Conference on Communication, Control, and Computing | Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1607.04793) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1607.04793) | <a><img src="https://img.shields.io/badge/2016-111827?style=flat-square" alt="2016"></a> | <a><img src="https://img.shields.io/badge/677-0F766E?style=flat-square" alt="677"></a> |
+| [**Deep Learning Methods for Improved Decoding of Linear Codes**](https://arxiv.org/abs/1706.07043) | IEEE Journal of Selected Topics in Signal Processing | Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1706.07043) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1706.07043) | <a><img src="https://img.shields.io/badge/2018-111827?style=flat-square" alt="2018"></a> | <a><img src="https://img.shields.io/badge/668-0F766E?style=flat-square" alt="668"></a> |
+| [**Deep Learning for Decoding of Linear Codes - A Syndrome-Based Approach**](https://arxiv.org/abs/1802.04741) | ISIT | Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1802.04741) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1802.04741) | <a><img src="https://img.shields.io/badge/2018-111827?style=flat-square" alt="2018"></a> | <a><img src="https://img.shields.io/badge/152-0F766E?style=flat-square" alt="152"></a> |
+| [**Neural Enhanced Belief Propagation on Factor Graphs**](https://arxiv.org/abs/2003.01998) | International Conference on Artificial Intelligence and Statistics | Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2003.01998) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2003.01998) | <a><img src="https://img.shields.io/badge/2020-111827?style=flat-square" alt="2020"></a> | <a><img src="https://img.shields.io/badge/132-0F766E?style=flat-square" alt="132"></a> |
+
+### End-to-End Learned Channel Codes & Autoencoders
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels**](https://arxiv.org/abs/1911.03038) | NeurIPS | Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1911.03038) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1911.03038) [![Code](https://img.shields.io/badge/Code-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/yihanjiang/turboae) | <a><img src="https://img.shields.io/badge/2019-111827?style=flat-square" alt="2019"></a> | <a><img src="https://img.shields.io/badge/201-0F766E?style=flat-square" alt="201"></a> |
+
+### Diffusion & Quantum Neural Decoders
+
+| Paper | Venue | Focus | Links | Year | Cites |
+| :--- | :---: | :--- | :--- | :---: | :---: |
+| [**Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes**](https://arxiv.org/abs/1811.07835) | Physical Review Letters | Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/1811.07835) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/1811.07835) | <a><img src="https://img.shields.io/badge/2019-111827?style=flat-square" alt="2019"></a> | <a><img src="https://img.shields.io/badge/162-0F766E?style=flat-square" alt="162"></a> |
+| [**Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers**](https://arxiv.org/abs/2311.16082) | arXiv | Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2311.16082) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2311.16082) | <a><img src="https://img.shields.io/badge/2023-111827?style=flat-square" alt="2023"></a> | <a><img src="https://img.shields.io/badge/51-0F766E?style=flat-square" alt="51"></a> |
+| [**Denoising Diffusion Error Correction Codes**](https://arxiv.org/abs/2209.13533) | ICLR | Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations. | [![arXiv](https://img.shields.io/badge/arXiv-991B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2209.13533) [![PDF](https://img.shields.io/badge/PDF-7F1D1D?style=flat-square&logo=readthedocs&logoColor=white)](https://arxiv.org/pdf/2209.13533) | <a><img src="https://img.shields.io/badge/2023-111827?style=flat-square" alt="2023"></a> | <a><img src="https://img.shields.io/badge/49-0F766E?style=flat-square" alt="49"></a> |
+
+## Open-Source Repositories
+
+Official paper implementations and core open-source libraries ordered by GitHub stars within each subsection.
+
+### Paper Implementations
+
+| Repository | Paper | Focus | Stars |
+| :--- | :--- | :--- | :---: |
+| [**yihanjiang/turboae**](https://github.com/yihanjiang/turboae) | [TurboAE](https://arxiv.org/abs/1911.03038) | Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels. | <a><img src="https://img.shields.io/badge/%E2%98%85-113-0F766E?style=flat-square&labelColor=111827" alt="★ 113"></a> |
+| [**yoniLc/ECCT**](https://github.com/yoniLc/ECCT) | [ECCT](https://arxiv.org/abs/2203.14966) | Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding. | <a><img src="https://img.shields.io/badge/%E2%98%85-62-0F766E?style=flat-square&labelColor=111827" alt="★ 62"></a> |
+| [**iil-postech/crossmpt**](https://github.com/iil-postech/crossmpt) | [CrossMPT](https://arxiv.org/abs/2405.01033) | Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity. | <a><img src="https://img.shields.io/badge/%E2%98%85-18-0F766E?style=flat-square&labelColor=111827" alt="★ 18"></a> |
+| [**iil-postech/mm-ecct**](https://github.com/iil-postech/mm-ecct) |  | Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes. | <a><img src="https://img.shields.io/badge/%E2%98%85-13-0F766E?style=flat-square&labelColor=111827" alt="★ 13"></a> |
+
+### Simulation Toolkits & Frameworks
+
+| Repository | Description | Stars |
+| :--- | :--- | :---: |
+| [**NVlabs/sionna**](https://github.com/NVlabs/sionna) | GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components. | <a><img src="https://img.shields.io/badge/%E2%98%85-1.8k-0F766E?style=flat-square&labelColor=111827" alt="★ 1.8k"></a> |
+| [**ipc-lab/kaira**](https://github.com/ipc-lab/kaira) | PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models. | <a><img src="https://img.shields.io/badge/%E2%98%85-63-0F766E?style=flat-square&labelColor=111827" alt="★ 63"></a> |
+
+## Datasets & Benchmarks
+
+| Benchmark | Type | Focus |
+| :--- | :--- | :--- |
+| [**Kaira Channel Coding & Wireless Toolkit**](https://github.com/ipc-lab/kaira) | PyTorch Toolkit | Standard AWGN, Rayleigh, and block-code simulation benchmarks in PyTorch. |
+| [**NVIDIA Sionna FEC Module**](https://github.com/NVlabs/sionna) | GPU Simulation Suite | 5G NR LDPC, Polar, and BCH channel-coding baselines for BER/BLER benchmarking. |
+
+## Scope and Inclusion Criteria
+
+Included entries directly study at least one of the following areas:
+- Transformer and attention-based decoders for linear block, LDPC, BCH, and polar codes
+- Neural-enhanced belief propagation, syndrome decoding, and factor-graph neural decoders
+- End-to-end learned channel encoders and decoders such as Turbo Autoencoders
+- Diffusion-based and quantum error-correction neural decoders plus open-source simulation toolkits
+
+Classical non-learned algebraic or iterative channel decoders without neural components are excluded from the paper tables.
+
+## FAQ
+
+**What is neural channel coding?**  
+Neural channel coding uses deep neural networks, such as Transformers, graph neural networks, or unrolled belief propagation, to enhance or learn error-correcting encoders and decoders over noisy channels.
+
+**How do Transformer decoders like ECCT, CrossMPT, and TransCoder incorporate code structure?**  
+They condition attention masks or cross-attention layers on the code parity-check matrix and channel syndromes so the network respects algebraic constraints while generalizing across noise levels.
+
+**Where can AI agents and scripts access machine-readable data?**  
+Use llms.txt for an agent index, llms-full.txt for a single-file badge-free Markdown digest, catalog.jsonld for Schema.org linked data, papers.json and repos.json for JSON arrays, or papers.bib for BibTeX.
+
+## Data Files & AI Agents
+
+- [`llms.txt`](./llms.txt): Concise index following the `llmstxt.org` specification for AI agents and RAG pipelines.
+- [`llms-full.txt`](./llms-full.txt): Complete, badge-free single-file Markdown digest of every paper, repository, benchmark, and FAQ.
+- [`catalog.jsonld`](./catalog.jsonld): Schema.org JSON-LD graph (`Dataset`, `ScholarlyArticle`, `SoftwareSourceCode`, `FAQPage`).
+- [`papers.json`](./papers.json): Machine-readable metadata for all papers (title, authors, year, OpenAlex citation count, venue, arXiv ID, DOI, code URL, category, and summary).
+- [`repos.json`](./repos.json): Machine-readable metadata for all open-source repositories (slug, URL, GitHub star count, category, and description).
+- [`papers.bib`](./papers.bib): BibTeX entries ready for LaTeX, Zotero, or JabRef.
+
+## Updates
+
+Citation counts (OpenAlex), repository star counts (GitHub), and newly published implementations are refreshed automatically on a recurring schedule, with structural and link integrity verified via `scripts/validate_catalog.py`.
+
+## Contributing
+
+To suggest a missing paper, implementation, or correction, open an issue or pull request following [`CONTRIBUTING.md`](./CONTRIBUTING.md).
+
+## License
+
+This repository is dedicated to the public domain under [CC0 1.0 Universal](./LICENSE).
