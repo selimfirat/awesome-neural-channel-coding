@@ -161,8 +161,8 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 
 ## Related Lists
 
-- Awesome Deep Joint Source-Channel Coding | URL: https://github.com/selimfirat/awesome-deep-jscc | Curated papers and code on end-to-end neural joint source-channel coding, generative JSCC, and digital semantic communications.
-- Awesome Over-the-Air Computation | URL: https://github.com/selimfirat/awesome-over-the-air-computation | Curated papers and code on AirComp, over-the-air federated learning, edge inference, and wireless waveform superposition.
+- Awesome DeepJSCC | URL: https://github.com/selimfirat/awesome-deep-jscc | Curated research papers, benchmarks, and open-source repositories on Deep Joint Source-Channel Coding and semantic communications.
+- Awesome Over-the-Air Computation | URL: https://github.com/selimfirat/awesome-over-the-air-computation | Curated research papers, benchmarks, and open-source repositories on Over-the-Air Computation (AirComp) for wireless edge AI.
 
 ## Frequently Asked Questions
 
