@@ -12,6 +12,7 @@
   <a href="#open-source-repositories"><img src="https://img.shields.io/badge/repos-21-0F766E?style=flat-square&labelColor=111827" alt="Open-Source Repositories"></a>
   <a href="#updates"><img src="https://img.shields.io/badge/updated-2026--12--14-0F766E?style=flat-square&labelColor=111827" alt="Last Updated"></a>
   <a href="https://github.com/selimfirat/awesome-neural-channel-coding/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/selimfirat/awesome-neural-channel-coding/ci.yml?branch=main&label=checks&style=flat-square&color=0F766E&labelColor=111827" alt="Repo Integrity Checks"></a>
+  <a href="https://selimfirat.github.io/awesome-neural-channel-coding/"><img src="https://img.shields.io/badge/explorer-live-0F766E?style=flat-square&labelColor=111827" alt="Interactive Explorer"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-CC0--1.0-0F766E?style=flat-square&labelColor=111827" alt="License: CC0-1.0"></a>
 </p>
 
@@ -112,7 +113,7 @@ Official paper implementations and core open-source libraries ordered by GitHub 
 | Repository | Description | Stars |
 | :--- | :--- | :---: |
 | [**NVlabs/sionna**](https://github.com/NVlabs/sionna) | GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components. | <a><img src="https://img.shields.io/badge/%E2%98%85-1.8k-0F766E?style=flat-square&labelColor=111827" alt="★ 1.8k"></a> |
-| [**ipc-lab/kaira**](https://github.com/ipc-lab/kaira) | PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models. | <a><img src="https://img.shields.io/badge/%E2%98%85-63-0F766E?style=flat-square&labelColor=111827" alt="★ 63"></a> |
+| [**ipc-lab/kaira**](https://github.com/ipc-lab/kaira) | PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models. | <a><img src="https://img.shields.io/badge/%E2%98%85-64-0F766E?style=flat-square&labelColor=111827" alt="★ 64"></a> |
 
 ## Datasets & Benchmarks
 

@@ -42,7 +42,7 @@ Inclusion criteria:
 
 - [NVlabs/sionna](https://github.com/NVlabs/sionna) (1752 stars, Simulation Toolkits & Frameworks): GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
 - [yihanjiang/turboae](https://github.com/yihanjiang/turboae) (113 stars, Paper Implementations): Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes.
-- [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits & Frameworks): PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
+- [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (64 stars, Simulation Toolkits & Frameworks): PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
 - [yoniLc/ECCT](https://github.com/yoniLc/ECCT) (62 stars, Paper Implementations): Official implementation of the Error Correction Code Transformer (NeurIPS 2022).
 - [lorenlugosch/neural-min-sum-decoding](https://github.com/lorenlugosch/neural-min-sum-decoding) (51 stars, Paper Implementations): Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
 - [kit-cel/Quantum-Neural-BP4-demo](https://github.com/kit-cel/Quantum-Neural-BP4-demo) (24 stars, Paper Implementations): Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.
