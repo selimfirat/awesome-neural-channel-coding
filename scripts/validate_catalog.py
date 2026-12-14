@@ -132,6 +132,8 @@ def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
                 errors.append(f"repos.json[{slug}]: missing or empty '{field}'")
         if slug not in readme_text:
             errors.append(f"README.md missing repository slug '{slug}'")
+        if item.get("category") == "Paper Implementations" and not item.get("paper_name"):
+            warnings.append(f"repos.json[{slug}]: Paper Implementation missing paper_name")
 
     bib_entries = re.findall(r"^@[a-zA-Z]+\{", bib_text, flags=re.MULTILINE)
     if len(bib_entries) != len(papers):

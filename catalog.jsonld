@@ -341,7 +341,7 @@
       "codeRepository": "https://github.com/yihanjiang/turboae",
       "url": "https://github.com/yihanjiang/turboae",
       "applicationCategory": "Paper Implementations",
-      "description": "Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.",
+      "description": "Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -355,7 +355,7 @@
       "codeRepository": "https://github.com/yoniLc/ECCT",
       "url": "https://github.com/yoniLc/ECCT",
       "applicationCategory": "Paper Implementations",
-      "description": "Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.",
+      "description": "Official implementation of the Error Correction Code Transformer (NeurIPS 2022).",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
@@ -397,7 +397,7 @@
       "codeRepository": "https://github.com/iil-postech/crossmpt",
       "url": "https://github.com/iil-postech/crossmpt",
       "applicationCategory": "Paper Implementations",
-      "description": "Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.",
+      "description": "Official implementation of CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",

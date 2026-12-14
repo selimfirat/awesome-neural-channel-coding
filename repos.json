@@ -8,7 +8,7 @@
     "paper_key": "arxiv:1911.03038",
     "paper_name": "TurboAE",
     "paper_url": "https://arxiv.org/abs/1911.03038",
-    "description": "Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels."
+    "description": "Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes."
   },
   {
     "slug": "yoniLc/ECCT",
@@ -19,7 +19,7 @@
     "paper_key": "arxiv:2203.14966",
     "paper_name": "ECCT",
     "paper_url": "https://arxiv.org/abs/2203.14966",
-    "description": "Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding."
+    "description": "Official implementation of the Error Correction Code Transformer (NeurIPS 2022)."
   },
   {
     "slug": "lorenlugosch/neural-min-sum-decoding",
@@ -52,7 +52,7 @@
     "paper_key": "arxiv:2405.01033",
     "paper_name": "CrossMPT",
     "paper_url": "https://arxiv.org/abs/2405.01033",
-    "description": "Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity."
+    "description": "Official implementation of CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes."
   },
   {
     "slug": "iil-postech/mm-ecct",
@@ -61,8 +61,8 @@
     "stars_human": "13",
     "category": "Paper Implementations",
     "paper_key": null,
-    "paper_name": "",
-    "paper_url": "",
+    "paper_name": "Multiple-Masks Error Correction Code Transformer for Short Block Codes",
+    "paper_url": "https://doi.org/10.1109/JSAC.2025.3559154",
     "description": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes."
   },
   {

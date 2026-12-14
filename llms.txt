@@ -40,12 +40,12 @@ Inclusion criteria:
 ## Top Open-Source Repositories
 
 - [NVlabs/sionna](https://github.com/NVlabs/sionna) (1751 stars, Simulation Toolkits & Frameworks): GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
-- [yihanjiang/turboae](https://github.com/yihanjiang/turboae) (113 stars, Paper Implementations): Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.
+- [yihanjiang/turboae](https://github.com/yihanjiang/turboae) (113 stars, Paper Implementations): Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes.
 - [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits & Frameworks): PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
-- [yoniLc/ECCT](https://github.com/yoniLc/ECCT) (62 stars, Paper Implementations): Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.
+- [yoniLc/ECCT](https://github.com/yoniLc/ECCT) (62 stars, Paper Implementations): Official implementation of the Error Correction Code Transformer (NeurIPS 2022).
 - [lorenlugosch/neural-min-sum-decoding](https://github.com/lorenlugosch/neural-min-sum-decoding) (51 stars, Paper Implementations): Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
 - [yoniLc/DDECC](https://github.com/yoniLc/DDECC) (20 stars, Paper Implementations): Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
-- [iil-postech/crossmpt](https://github.com/iil-postech/crossmpt) (18 stars, Paper Implementations): Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.
+- [iil-postech/crossmpt](https://github.com/iil-postech/crossmpt) (18 stars, Paper Implementations): Official implementation of CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes.
 - [iil-postech/mm-ecct](https://github.com/iil-postech/mm-ecct) (13 stars, Paper Implementations): Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
 - [ThyLor/Channel-Coding-Project](https://github.com/ThyLor/Channel-Coding-Project) (7 stars, Paper Implementations): Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
 - [QuEraComputing/QRISE_2024](https://github.com/QuEraComputing/QRISE_2024) (5 stars, Paper Implementations): Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
