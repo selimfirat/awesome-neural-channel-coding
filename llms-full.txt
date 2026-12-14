@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-neural-channel-coding
 Last Updated: 2026-12-14
-Counts: 11 papers, 13 open-source repositories
+Counts: 12 papers, 13 open-source repositories
 Topics: neural-channel-coding, error-correcting-codes, channel-coding, transformer-decoding, belief-propagation, ldpc, polar-codes, kaira, awesome-list, machine-learning, research-papers, llms-txt, wireless-communications
 
 Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.
@@ -22,6 +22,12 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - PDF URL: https://arxiv.org/pdf/2405.01033
 - Code URL: https://github.com/iil-postech/crossmpt
 - Summary: Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.
+
+### Multiple-Masks Error Correction Code Transformer for Short Block Codes
+- Year: 2025 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 23 | DOI: 10.1109/jsac.2025.3559154
+- Paper URL: https://doi.org/10.1109/JSAC.2025.3559154
+- Code URL: https://github.com/iil-postech/mm-ecct
+- Summary: Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
 
 ### TransCoder: A Transformer-Based Neural-Enhancement Framework for Channel Codes
 - Year: 2026 | Venue: IEEE Transactions on Communications | Citations: 0 | arXiv: 2511.22539 | DOI: 10.1109/tcomm.2026.3717020

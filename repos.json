@@ -60,8 +60,8 @@
     "stars": 13,
     "stars_human": "13",
     "category": "Paper Implementations",
-    "paper_key": null,
-    "paper_name": "Multiple-Masks Error Correction Code Transformer for Short Block Codes",
+    "paper_key": "doi:10.1109/jsac.2025.3559154",
+    "paper_name": "mm-ecct",
     "paper_url": "https://doi.org/10.1109/JSAC.2025.3559154",
     "description": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes."
   },

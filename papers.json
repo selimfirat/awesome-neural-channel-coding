@@ -43,6 +43,30 @@
     "is_core_seed": true
   },
   {
+    "key": "doi:10.1109/jsac.2025.3559154",
+    "short_name": "mm-ecct",
+    "title": "Multiple-Masks Error Correction Code Transformer for Short Block Codes",
+    "authors": [
+      "Seong‐Joon Park",
+      "Hee-Youl Kwak",
+      "Sang‐Hyo Kim",
+      "Sunghwan Kim",
+      "Yongjune Kim",
+      "Jong‐Seon No"
+    ],
+    "year": 2025,
+    "citations": 23,
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "arxiv_id": null,
+    "doi": "10.1109/jsac.2025.3559154",
+    "url": "https://doi.org/10.1109/JSAC.2025.3559154",
+    "pdf_url": "",
+    "code_url": "https://github.com/iil-postech/mm-ecct",
+    "category": "Transformer & Attention-Based Decoders",
+    "summary": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.",
+    "is_core_seed": false
+  },
+  {
     "key": "arxiv:2511.22539",
     "short_name": "TransCoder",
     "title": "TransCoder: A Transformer-Based Neural-Enhancement Framework for Channel Codes",

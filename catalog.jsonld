@@ -140,6 +140,28 @@
     {
       "@type": "ScholarlyArticle",
       "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-3",
+      "name": "Multiple-Masks Error Correction Code Transformer for Short Block Codes",
+      "headline": "Multiple-Masks Error Correction Code Transformer for Short Block Codes",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#dataset"
+      },
+      "about": "Transformer & Attention-Based Decoders",
+      "description": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 23
+      },
+      "url": "https://doi.org/10.1109/JSAC.2025.3559154",
+      "sameAs": "https://doi.org/10.1109/JSAC.2025.3559154",
+      "identifier": "https://doi.org/10.1109/jsac.2025.3559154",
+      "publication": "IEEE Journal on Selected Areas in Communications",
+      "codeRepository": "https://github.com/iil-postech/mm-ecct"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-4",
       "name": "TransCoder: A Transformer-Based Neural-Enhancement Framework for Channel Codes",
       "headline": "TransCoder: A Transformer-Based Neural-Enhancement Framework for Channel Codes",
       "datePublished": "2026",
@@ -160,7 +182,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-4",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-5",
       "name": "Learning to decode linear codes using deep learning",
       "headline": "Learning to decode linear codes using deep learning",
       "datePublished": "2016",
@@ -182,7 +204,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-5",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-6",
       "name": "Deep Learning Methods for Improved Decoding of Linear Codes",
       "headline": "Deep Learning Methods for Improved Decoding of Linear Codes",
       "datePublished": "2018",
@@ -204,7 +226,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-6",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-7",
       "name": "Deep Learning for Decoding of Linear Codes - A Syndrome-Based Approach",
       "headline": "Deep Learning for Decoding of Linear Codes - A Syndrome-Based Approach",
       "datePublished": "2018",
@@ -226,7 +248,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-7",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-8",
       "name": "Neural Enhanced Belief Propagation on Factor Graphs",
       "headline": "Neural Enhanced Belief Propagation on Factor Graphs",
       "datePublished": "2020",
@@ -248,7 +270,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-8",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-9",
       "name": "Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels",
       "headline": "Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels",
       "datePublished": "2019",
@@ -270,7 +292,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-9",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-10",
       "name": "Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes",
       "headline": "Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes",
       "datePublished": "2019",
@@ -292,7 +314,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-10",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-11",
       "name": "Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers",
       "headline": "Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers",
       "datePublished": "2023",
@@ -314,7 +336,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-11",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-12",
       "name": "Denoising Diffusion Error Correction Codes",
       "headline": "Denoising Diffusion Error Correction Codes",
       "datePublished": "2023",
