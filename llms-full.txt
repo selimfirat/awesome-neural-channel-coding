@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-neural-channel-coding
 Last Updated: 2026-12-14
-Counts: 19 papers, 15 open-source repositories
+Counts: 19 papers, 17 open-source repositories
 Topics: neural-channel-coding, error-correcting-codes, channel-coding, transformer-decoding, belief-propagation, ldpc, polar-codes, kaira, awesome-list, machine-learning, research-papers, llms-txt, wireless-communications
 
 Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.
@@ -33,6 +33,7 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Year: 2024 | Venue: arXiv | Citations: 20 | arXiv: 2410.05911 | DOI: 10.48550/arxiv.2410.05911 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2410.05911
 - PDF URL: https://arxiv.org/pdf/2410.05911
+- Code URL: https://github.com/mlaetvayn/AECCT
 - Summary: Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER.
 
 ### Nested Construction of Polar Codes via Transformers
@@ -45,6 +46,7 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Year: 2026 | Venue: IEEE Transactions on Communications | Citations: 0 | arXiv: 2511.22539 | DOI: 10.1109/tcomm.2026.3717020 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2511.22539
 - PDF URL: https://arxiv.org/pdf/2511.22539
+- Code URL: https://github.com/smeshk/TransCoder
 - Summary: Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes.
 
 ## Neural Belief Propagation & Factor-Graph Decoders
@@ -154,10 +156,18 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - iil-postech/mm-ecct (iil-postech/mm-ecct) | Stars: 13 | Category: Paper Implementations | URL: https://github.com/iil-postech/mm-ecct | Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
 - ThyLor/Channel-Coding-Project (ThyLor/Channel-Coding-Project) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/ThyLor/Channel-Coding-Project | Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
 - yoniLc/DQEC (yoniLc/DQEC) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/yoniLc/DQEC | Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes.
+- mlaetvayn/AECCT (mlaetvayn/AECCT) | Stars: 6 | Category: Paper Implementations | URL: https://github.com/mlaetvayn/AECCT | Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER.
+- smeshk/TransCoder (smeshk/TransCoder) | Stars: 6 | Category: Paper Implementations | URL: https://github.com/smeshk/TransCoder | Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes.
 - QuEraComputing/QRISE_2024 (QuEraComputing/QRISE_2024) | Stars: 5 | Category: Paper Implementations | URL: https://github.com/QuEraComputing/QRISE_2024 | Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
 - paviudes/CorrelatedBPDecoderWithCER (paviudes/CorrelatedBPDecoderWithCER) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/paviudes/CorrelatedBPDecoderWithCER | Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.
 - jajo2520/Ecc-Sim (jajo2520/Ecc-Sim) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/jajo2520/Ecc-Sim | Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
 - tatsumasaogawa/nbp-qecc-decoders (tatsumasaogawa/nbp-qecc-decoders) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/tatsumasaogawa/nbp-qecc-decoders | Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.
+
+## Datasets & Benchmarks
+
+- RPTU Channel Codes Database (Code Matrix Repository) | URL: https://rptu.de/channel-codes | Standard parity-check matrices and reference parameters for LDPC, Polar, BCH, and Turbo channel codes.
+- AFF3CT (Simulation Benchmark) | URL: https://github.com/aff3ct/aff3ct | Open-source fast forward error correction toolbox providing reference BER and FER baselines across AWGN and fading channels.
+- ECCT Parity-Check Code Suite (Neural Decoder Benchmark) | URL: https://github.com/yoniLc/ECCT | Standard short and moderate block-length BCH, Polar, LDPC, and MacKay parity-check matrices used to evaluate neural decoders.
 
 ## Related Lists
 

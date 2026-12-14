@@ -6,8 +6,8 @@ Checks:
 1. Offline schema and cross-file consistency across papers.json, repos.json,
    papers.bib, and README.md (including header badge counts and prose checks).
 2. Optional live link verification (--check-links): verifies arXiv landing
-   pages and compares arXiv citation_title metadata against papers.json, and
-   verifies GitHub repository availability.
+   pages and compares arXiv citation_title metadata against papers.json,
+   verifies GitHub repository availability, and verifies benchmark URLs.
 """
 
 from __future__ import annotations
@@ -19,8 +19,8 @@ import os
 import re
 import sys
 import time
-import urllib.error
 import unicodedata
+import urllib.error
 import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
@@ -78,6 +78,17 @@ def _check_prose_hygiene(label: str, text: str, warnings: List[str]) -> None:
         m = re.search(pat, text, flags=re.IGNORECASE)
         if m:
             warnings.append(f"{label}: AI-tell phrase '{m.group(0)}' (academic-humanizer rule)")
+
+
+def _extract_benchmark_urls(readme_text: str) -> List[Tuple[str, str]]:
+    """Extract (name, url) pairs from the '## Datasets & Benchmarks' table in README.md."""
+    m = re.search(r"^## Datasets & .*?Benchmarks\s*\n(.*?)(?=^## |\Z)", readme_text, flags=re.MULTILINE | re.DOTALL)
+    if not m:
+        return []
+    out: List[Tuple[str, str]] = []
+    for name, url in re.findall(r"\|\s*\[\*\*([^\]]+)\*\*\]\((https?://[^)]+)\)\s*\|", m.group(1)):
+        out.append((name.strip(), url.strip()))
+    return out
 
 
 def validate_offline(repo_root: Path) -> Tuple[List[str], List[str]]:
@@ -197,10 +208,18 @@ def http_get(url: str, headers: Dict[str, str], timeout: int = 15) -> Tuple[int,
 def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str], List[str], Dict[str, int]]:
     errors: List[str] = []
     warnings: List[str] = []
-    stats = {"arxiv_checked": 0, "arxiv_ok": 0, "repos_checked": 0, "repos_ok": 0}
+    stats = {
+        "arxiv_checked": 0,
+        "arxiv_ok": 0,
+        "repos_checked": 0,
+        "repos_ok": 0,
+        "benchmarks_checked": 0,
+        "benchmarks_ok": 0,
+    }
 
     papers: List[Dict[str, Any]] = json.loads((repo_root / "papers.json").read_text(encoding="utf-8"))
     repos: List[Dict[str, Any]] = json.loads((repo_root / "repos.json").read_text(encoding="utf-8"))
+    readme_text = (repo_root / "README.md").read_text(encoding="utf-8")
 
     base_headers = {"User-Agent": USER_AGENT}
     gh_headers = {"User-Agent": USER_AGENT, "Accept": "application/vnd.github+json"}
@@ -248,13 +267,24 @@ def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str]
             warnings.append(f"GitHub API transient response HTTP {code} for {slug}")
         time.sleep(delay)
 
+    for b_name, b_url in _extract_benchmark_urls(readme_text):
+        stats["benchmarks_checked"] += 1
+        code, _ = http_get(b_url, base_headers)
+        if 200 <= code < 400:
+            stats["benchmarks_ok"] += 1
+        elif code in (404, 410):
+            errors.append(f"Benchmark '{b_name}' returned HTTP {code}: {b_url}")
+        else:
+            warnings.append(f"Benchmark '{b_name}' transient response HTTP {code}: {b_url}")
+        time.sleep(delay)
+
     return errors, warnings, stats
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Validate awesome-list catalog integrity")
     parser.add_argument("--root", default=".", help="Repository root directory")
-    parser.add_argument("--check-links", action="store_true", help="Run live arXiv title and GitHub repo checks")
+    parser.add_argument("--check-links", action="store_true", help="Run live arXiv title, GitHub repo, and benchmark checks")
     parser.add_argument("--summary-file", default=None, help="Optional Markdown file to append summary")
     args = parser.parse_args()
 
@@ -276,6 +306,8 @@ def main() -> int:
     if args.check_links:
         summary_lines.append(f"- **arXiv title checks:** {live_stats.get('arxiv_ok', 0)}/{live_stats.get('arxiv_checked', 0)} matched")
         summary_lines.append(f"- **GitHub repo checks:** {live_stats.get('repos_ok', 0)}/{live_stats.get('repos_checked', 0)} reachable")
+        if live_stats.get("benchmarks_checked", 0):
+            summary_lines.append(f"- **Benchmark URL checks:** {live_stats.get('benchmarks_ok', 0)}/{live_stats.get('benchmarks_checked', 0)} reachable")
 
     if errors:
         summary_lines.extend(["", "### Errors", ""])

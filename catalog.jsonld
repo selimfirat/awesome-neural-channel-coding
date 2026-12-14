@@ -178,7 +178,8 @@
       "url": "https://arxiv.org/abs/2410.05911",
       "sameAs": "https://arxiv.org/abs/2410.05911",
       "identifier": "https://doi.org/10.48550/arxiv.2410.05911",
-      "publication": "arXiv"
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/mlaetvayn/AECCT"
     },
     {
       "@type": "ScholarlyArticle",
@@ -220,7 +221,8 @@
       "url": "https://arxiv.org/abs/2511.22539",
       "sameAs": "https://arxiv.org/abs/2511.22539",
       "identifier": "https://doi.org/10.1109/tcomm.2026.3717020",
-      "publication": "IEEE Transactions on Communications"
+      "publication": "IEEE Transactions on Communications",
+      "codeRepository": "https://github.com/smeshk/TransCoder"
     },
     {
       "@type": "ScholarlyArticle",
@@ -634,6 +636,34 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-10",
+      "name": "mlaetvayn/AECCT",
+      "codeRepository": "https://github.com/mlaetvayn/AECCT",
+      "url": "https://github.com/mlaetvayn/AECCT",
+      "applicationCategory": "Paper Implementations",
+      "description": "Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 6
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-11",
+      "name": "smeshk/TransCoder",
+      "codeRepository": "https://github.com/smeshk/TransCoder",
+      "url": "https://github.com/smeshk/TransCoder",
+      "applicationCategory": "Paper Implementations",
+      "description": "Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 6
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-12",
       "name": "QuEraComputing/QRISE_2024",
       "codeRepository": "https://github.com/QuEraComputing/QRISE_2024",
       "url": "https://github.com/QuEraComputing/QRISE_2024",
@@ -647,7 +677,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-11",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-13",
       "name": "paviudes/CorrelatedBPDecoderWithCER",
       "codeRepository": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
       "url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
@@ -661,7 +691,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-12",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-14",
       "name": "jajo2520/Ecc-Sim",
       "codeRepository": "https://github.com/jajo2520/Ecc-Sim",
       "url": "https://github.com/jajo2520/Ecc-Sim",
@@ -675,7 +705,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-13",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-15",
       "name": "tatsumasaogawa/nbp-qecc-decoders",
       "codeRepository": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
       "url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
@@ -689,7 +719,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-14",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-16",
       "name": "NVlabs/sionna",
       "codeRepository": "https://github.com/NVlabs/sionna",
       "url": "https://github.com/NVlabs/sionna",
@@ -703,7 +733,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-15",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-17",
       "name": "ipc-lab/kaira",
       "codeRepository": "https://github.com/ipc-lab/kaira",
       "url": "https://github.com/ipc-lab/kaira",

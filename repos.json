@@ -99,6 +99,28 @@
     "description": "Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes."
   },
   {
+    "slug": "mlaetvayn/AECCT",
+    "url": "https://github.com/mlaetvayn/AECCT",
+    "stars": 6,
+    "stars_human": "6",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2410.05911",
+    "paper_name": "Accelerating ECCT",
+    "paper_url": "https://arxiv.org/abs/2410.05911",
+    "description": "Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER."
+  },
+  {
+    "slug": "smeshk/TransCoder",
+    "url": "https://github.com/smeshk/TransCoder",
+    "stars": 6,
+    "stars_human": "6",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2511.22539",
+    "paper_name": "TransCoder",
+    "paper_url": "https://arxiv.org/abs/2511.22539",
+    "description": "Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes."
+  },
+  {
     "slug": "QuEraComputing/QRISE_2024",
     "url": "https://github.com/QuEraComputing/QRISE_2024",
     "stars": 5,

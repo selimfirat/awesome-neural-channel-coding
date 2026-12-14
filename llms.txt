@@ -1,6 +1,6 @@
 # Awesome Neural Channel Coding
 
-> Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes. Maintained at https://github.com/selimfirat/awesome-neural-channel-coding (19 papers, 15 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes. Maintained at https://github.com/selimfirat/awesome-neural-channel-coding (19 papers, 17 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 

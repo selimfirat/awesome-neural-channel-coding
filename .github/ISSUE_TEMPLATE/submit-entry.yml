@@ -45,6 +45,7 @@ body:
         - End-to-End Learned Channel Codes & Autoencoders
         - Diffusion & Quantum Neural Decoders
         - Open-Source Repositories
+        - Datasets & Benchmarks
     validations:
       required: true
   - type: textarea

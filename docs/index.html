@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Awesome Neural Channel Coding</title>
+  <meta name="description" content="Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.">
+  <style>
+    :root {
+      --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #475569;
+      --border: #e2e8f0; --primary: #0F766E; --doi: #1D4ED8;
+      --arxiv: #B31B1B; --pdf: #B45309; --code: #334155;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120; --surface: #111827; --text: #f1f5f9; --muted: #94a3b8;
+        --border: #1e293b; --primary: #14B8A6;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.5;
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    header { margin-bottom: 1.75rem; border-bottom: 1px solid var(--border); padding-bottom: 1.25rem; }
+    h1 { margin: 0 0 0.4rem; font-size: 1.9rem; letter-spacing: -0.02em; }
+    .sub { margin: 0 0 0.9rem; color: var(--muted); font-size: 1rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.85rem; color: var(--muted); }
+    .meta a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    .controls {
+      display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 0.65rem;
+      margin-bottom: 1.25rem; align-items: center;
+    }
+    @media (max-width: 760px) { .controls { grid-template-columns: 1fr; } }
+    input[type="search"], select {
+      width: 100%; padding: 0.55rem 0.75rem; border: 1px solid var(--border);
+      border-radius: 6px; background: var(--surface); color: var(--text); font-size: 0.9rem;
+    }
+    label.chk { display: flex; align-items: center; gap: 0.4rem; font-size: 0.88rem; white-space: nowrap; cursor: pointer; }
+    .count { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.75rem; }
+    .list { display: flex; flex-direction: column; gap: 0.75rem; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+      padding: 1rem 1.1rem;
+    }
+    .card-top { display: flex; justify-content: space-between; gap: 0.75rem; align-items: baseline; flex-wrap: wrap; }
+    .card-title { font-weight: 700; font-size: 1rem; color: var(--text); text-decoration: none; }
+    .card-title:hover { color: var(--primary); }
+    .pills { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.55rem; align-items: center; }
+    .pill {
+      display: inline-block; padding: 0.16rem 0.5rem; border-radius: 4px;
+      font-size: 0.75rem; font-weight: 600; color: #fff; text-decoration: none;
+    }
+    .pill-doi { background: var(--doi); }
+    .pill-arxiv { background: var(--arxiv); }
+    .pill-pdf { background: var(--pdf); }
+    .pill-code { background: var(--code); }
+    .pill-meta { background: transparent; color: var(--muted); border: 1px solid var(--border); font-weight: 500; }
+    .summary { margin: 0.45rem 0 0; font-size: 0.9rem; color: var(--muted); }
+    h2 { margin: 2.25rem 0 0.9rem; font-size: 1.3rem; }
+    .repo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0.75rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Awesome Neural Channel Coding</h1>
+      <p class="sub">Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.</p>
+      <div class="meta">
+        <span>Updated 2026-12-14</span>
+        <span>&middot;</span>
+        <a href="https://github.com/selimfirat/awesome-neural-channel-coding">GitHub Repository</a>
+        <span>&middot;</span>
+        <a href="../papers.json">papers.json</a>
+        <span>&middot;</span>
+        <a href="../llms.txt">llms.txt</a>
+        <span>&middot;</span>
+        <a href="../papers.bib">papers.bib</a>
+      </div>
+    </header>
+
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search titles, summaries, venues..." aria-label="Search papers">
+      <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
+      <select id="sort" aria-label="Sort papers">
+        <option value="cites">Sort: Citations</option>
+        <option value="velocity">Sort: Citations / year</option>
+        <option value="year">Sort: Newest year</option>
+      </select>
+      <label class="chk"><input id="codeOnly" type="checkbox"> Code only</label>
+    </div>
+
+    <div id="count" class="count"></div>
+    <div id="papers" class="list"></div>
+
+    <h2>Open-Source Repositories (17)</h2>
+    <div id="repos" class="repo-grid"></div>
+  </div>
+
+  <script>
+    const DATA = {"papers": [{"title": "Error Correction Code Transformer", "year": 2022, "venue": "neural information processing systems", "citations": 159, "citations_per_year": 31.8, "category": "Transformer & Attention-Based Decoders", "summary": "Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.", "arxiv_id": "2203.14966", "doi": "10.52202/068431-2804", "url": "https://arxiv.org/abs/2203.14966", "pdf_url": "https://arxiv.org/pdf/2203.14966", "code_url": "https://github.com/yoniLc/ECCT", "date_added": "2026-12-14"}, {"title": "CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes", "year": 2025, "venue": "International Conference on Learning Representations", "citations": 46, "citations_per_year": 23.0, "category": "Transformer & Attention-Based Decoders", "summary": "Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.", "arxiv_id": "2405.01033", "doi": "10.48550/arxiv.2405.01033", "url": "https://arxiv.org/abs/2405.01033", "pdf_url": "https://arxiv.org/pdf/2405.01033", "code_url": "https://github.com/iil-postech/crossmpt", "date_added": "2026-12-14"}, {"title": "Multiple-Masks Error Correction Code Transformer for Short Block Codes", "year": 2025, "venue": "IEEE Journal on Selected Areas in Communications", "citations": 23, "citations_per_year": 11.5, "category": "Transformer & Attention-Based Decoders", "summary": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.", "arxiv_id": "", "doi": "10.1109/jsac.2025.3559154", "url": "https://doi.org/10.1109/JSAC.2025.3559154", "pdf_url": "", "code_url": "https://github.com/iil-postech/mm-ecct", "date_added": "2026-12-14"}, {"title": "Accelerating Error Correction Code Transformers", "year": 2024, "venue": "arXiv", "citations": 20, "citations_per_year": 6.7, "category": "Transformer & Attention-Based Decoders", "summary": "Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER.", "arxiv_id": "2410.05911", "doi": "10.48550/arxiv.2410.05911", "url": "https://arxiv.org/abs/2410.05911", "pdf_url": "https://arxiv.org/pdf/2410.05911", "code_url": "https://github.com/mlaetvayn/AECCT", "date_added": "2026-12-14"}, {"title": "Nested Construction of Polar Codes via Transformers", "year": 2024, "venue": "IEEE International Symposium on Information Theory (ISIT)", "citations": 14, "citations_per_year": 4.7, "category": "Transformer & Attention-Based Decoders", "summary": "Uses a transformer policy to construct rate-compatible nested polar code sequences optimized for successive cancellation list decoding.", "arxiv_id": "2401.17188", "doi": "10.1109/isit57864.2024.10619466", "url": "https://arxiv.org/abs/2401.17188", "pdf_url": "https://arxiv.org/pdf/2401.17188", "code_url": "", "date_added": "2026-12-14"}, {"title": "TransCoder: A Transformer-Based Neural-Enhancement Framework for Channel Codes", "year": 2026, "venue": "IEEE Transactions on Communications", "citations": 0, "citations_per_year": 0.0, "category": "Transformer & Attention-Based Decoders", "summary": "Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes.", "arxiv_id": "2511.22539", "doi": "10.1109/tcomm.2026.3717020", "url": "https://arxiv.org/abs/2511.22539", "pdf_url": "https://arxiv.org/pdf/2511.22539", "code_url": "https://github.com/smeshk/TransCoder", "date_added": "2026-12-14"}, {"title": "Learning to decode linear codes using deep learning", "year": 2016, "venue": "Allerton Conference on Communication, Control, and Computing", "citations": 677, "citations_per_year": 61.5, "category": "Neural Belief Propagation & Factor-Graph Decoders", "summary": "Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.", "arxiv_id": "1607.04793", "doi": "10.1109/allerton.2016.7852251", "url": "https://arxiv.org/abs/1607.04793", "pdf_url": "https://arxiv.org/pdf/1607.04793", "code_url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER", "date_added": "2026-12-14"}, {"title": "Deep Learning Methods for Improved Decoding of Linear Codes", "year": 2018, "venue": "IEEE Journal of Selected Topics in Signal Processing", "citations": 668, "citations_per_year": 74.2, "category": "Neural Belief Propagation & Factor-Graph Decoders", "summary": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.", "arxiv_id": "1706.07043", "doi": "10.1109/jstsp.2017.2788405", "url": "https://arxiv.org/abs/1706.07043", "pdf_url": "https://arxiv.org/pdf/1706.07043", "code_url": "https://github.com/lorenlugosch/neural-min-sum-decoding", "date_added": "2026-12-14"}, {"title": "Deep Learning for Decoding of Linear Codes - A Syndrome-Based Approach", "year": 2018, "venue": "IEEE International Symposium on Information Theory (ISIT)", "citations": 152, "citations_per_year": 16.9, "category": "Neural Belief Propagation & Factor-Graph Decoders", "summary": "Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.", "arxiv_id": "1802.04741", "doi": "10.1109/isit.2018.8437530", "url": "https://arxiv.org/abs/1802.04741", "pdf_url": "https://arxiv.org/pdf/1802.04741", "code_url": "https://github.com/jajo2520/Ecc-Sim", "date_added": "2026-12-14"}, {"title": "Neural Enhanced Belief Propagation on Factor Graphs", "year": 2020, "venue": "International Conference on Artificial Intelligence and Statistics", "citations": 132, "citations_per_year": 18.9, "category": "Neural Belief Propagation & Factor-Graph Decoders", "summary": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.", "arxiv_id": "2003.01998", "doi": "10.48550/arxiv.2003.01998", "url": "https://arxiv.org/abs/2003.01998", "pdf_url": "https://arxiv.org/pdf/2003.01998", "code_url": "https://github.com/ThyLor/Channel-Coding-Project", "date_added": "2026-12-14"}, {"title": "Boosted Neural Decoders: Achieving Extreme Reliability of LDPC Codes for 6G Networks", "year": 2025, "venue": "IEEE Journal on Selected Areas in Communications", "citations": 26, "citations_per_year": 13.0, "category": "Neural Belief Propagation & Factor-Graph Decoders", "summary": "Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes.", "arxiv_id": "2405.13413", "doi": "10.1109/jsac.2025.3531553", "url": "https://arxiv.org/abs/2405.13413", "pdf_url": "https://arxiv.org/pdf/2405.13413", "code_url": "https://github.com/ghy1228/LDPC_Error_Floor", "date_added": "2026-12-14"}, {"title": "Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels", "year": 2019, "venue": "neural information processing systems", "citations": 201, "citations_per_year": 25.1, "category": "End-to-End Learned Channel Codes & Autoencoders", "summary": "Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.", "arxiv_id": "1911.03038", "doi": "10.48550/arxiv.1911.03038", "url": "https://arxiv.org/abs/1911.03038", "pdf_url": "https://arxiv.org/pdf/1911.03038", "code_url": "https://github.com/yihanjiang/turboae", "date_added": "2026-12-14"}, {"title": "Recent Advances in Deep Learning for Channel Coding: A Survey", "year": 2024, "venue": "IEEE Open Journal of the Communications Society", "citations": 49, "citations_per_year": 16.3, "category": "End-to-End Learned Channel Codes & Autoencoders", "summary": "Surveys neural channel decoders, learned block codes, and transformer-based decoding architectures for 5G and 6G wireless links.", "arxiv_id": "2406.19664", "doi": "10.1109/ojcoms.2024.3472094", "url": "https://arxiv.org/abs/2406.19664", "pdf_url": "https://arxiv.org/pdf/2406.19664", "code_url": "", "date_added": "2026-12-14"}, {"title": "DeepPolar: Inventing Nonlinear Large-Kernel Polar Codes via Deep Learning", "year": 2024, "venue": "International Conference on Machine Learning", "citations": 22, "citations_per_year": 7.3, "category": "End-to-End Learned Channel Codes & Autoencoders", "summary": "Generalizes polar code kernels into learned nonlinear neural blocks paired with successive cancellation neural decoders.", "arxiv_id": "2402.08864", "doi": "10.48550/arxiv.2402.08864", "url": "https://arxiv.org/abs/2402.08864", "pdf_url": "https://arxiv.org/pdf/2402.08864", "code_url": "", "date_added": "2026-12-14"}, {"title": "Learning Linear Block Error Correction Codes", "year": 2024, "venue": "International Conference on Machine Learning", "citations": 20, "citations_per_year": 6.7, "category": "End-to-End Learned Channel Codes & Autoencoders", "summary": "Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes.", "arxiv_id": "2405.04050", "doi": "10.48550/arxiv.2405.04050", "url": "https://arxiv.org/abs/2405.04050", "pdf_url": "https://arxiv.org/pdf/2405.04050", "code_url": "", "date_added": "2026-12-14"}, {"title": "Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes", "year": 2019, "venue": "Physical Review Letters", "citations": 162, "citations_per_year": 20.2, "category": "Diffusion & Quantum Neural Decoders", "summary": "Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.", "arxiv_id": "1811.07835", "doi": "10.1103/physrevlett.122.200501", "url": "https://arxiv.org/abs/1811.07835", "pdf_url": "https://arxiv.org/pdf/1811.07835", "code_url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders", "date_added": "2026-12-14"}, {"title": "Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers", "year": 2023, "venue": "arXiv", "citations": 51, "citations_per_year": 12.8, "category": "Diffusion & Quantum Neural Decoders", "summary": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.", "arxiv_id": "2311.16082", "doi": "10.48550/arxiv.2311.16082", "url": "https://arxiv.org/abs/2311.16082", "pdf_url": "https://arxiv.org/pdf/2311.16082", "code_url": "https://github.com/QuEraComputing/QRISE_2024", "date_added": "2026-12-14"}, {"title": "Denoising Diffusion Error Correction Codes", "year": 2023, "venue": "International Conference on Learning Representations", "citations": 49, "citations_per_year": 12.2, "category": "Diffusion & Quantum Neural Decoders", "summary": "Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.", "arxiv_id": "2209.13533", "doi": "10.48550/arxiv.2209.13533", "url": "https://arxiv.org/abs/2209.13533", "pdf_url": "https://arxiv.org/pdf/2209.13533", "code_url": "https://github.com/yoniLc/DDECC", "date_added": "2026-12-14"}, {"title": "Deep Quantum Error Correction", "year": 2024, "venue": "Proceedings of the AAAI Conference on Artificial Intelligence", "citations": 36, "citations_per_year": 12.0, "category": "Diffusion & Quantum Neural Decoders", "summary": "Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes.", "arxiv_id": "2301.11930", "doi": "10.1609/aaai.v38i1.27756", "url": "https://arxiv.org/abs/2301.11930", "pdf_url": "https://arxiv.org/pdf/2301.11930", "code_url": "https://github.com/yoniLc/DQEC", "date_added": "2026-12-14"}], "repos": [{"slug": "yihanjiang/turboae", "url": "https://github.com/yihanjiang/turboae", "stars": 113, "category": "Paper Implementations", "description": "Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes."}, {"slug": "yoniLc/ECCT", "url": "https://github.com/yoniLc/ECCT", "stars": 62, "category": "Paper Implementations", "description": "Official implementation of the Error Correction Code Transformer (NeurIPS 2022)."}, {"slug": "lorenlugosch/neural-min-sum-decoding", "url": "https://github.com/lorenlugosch/neural-min-sum-decoding", "stars": 51, "category": "Paper Implementations", "description": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices."}, {"slug": "ghy1228/LDPC_Error_Floor", "url": "https://github.com/ghy1228/LDPC_Error_Floor", "stars": 22, "category": "Paper Implementations", "description": "Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes."}, {"slug": "yoniLc/DDECC", "url": "https://github.com/yoniLc/DDECC", "stars": 20, "category": "Paper Implementations", "description": "Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations."}, {"slug": "iil-postech/crossmpt", "url": "https://github.com/iil-postech/crossmpt", "stars": 18, "category": "Paper Implementations", "description": "Official implementation of CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes."}, {"slug": "iil-postech/mm-ecct", "url": "https://github.com/iil-postech/mm-ecct", "stars": 13, "category": "Paper Implementations", "description": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes."}, {"slug": "ThyLor/Channel-Coding-Project", "url": "https://github.com/ThyLor/Channel-Coding-Project", "stars": 7, "category": "Paper Implementations", "description": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs."}, {"slug": "yoniLc/DQEC", "url": "https://github.com/yoniLc/DQEC", "stars": 7, "category": "Paper Implementations", "description": "Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes."}, {"slug": "mlaetvayn/AECCT", "url": "https://github.com/mlaetvayn/AECCT", "stars": 6, "category": "Paper Implementations", "description": "Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER."}, {"slug": "smeshk/TransCoder", "url": "https://github.com/smeshk/TransCoder", "stars": 6, "category": "Paper Implementations", "description": "Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes."}, {"slug": "QuEraComputing/QRISE_2024", "url": "https://github.com/QuEraComputing/QRISE_2024", "stars": 5, "category": "Paper Implementations", "description": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances."}, {"slug": "paviudes/CorrelatedBPDecoderWithCER", "url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER", "stars": 2, "category": "Paper Implementations", "description": "Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes."}, {"slug": "jajo2520/Ecc-Sim", "url": "https://github.com/jajo2520/Ecc-Sim", "stars": 0, "category": "Paper Implementations", "description": "Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword."}, {"slug": "tatsumasaogawa/nbp-qecc-decoders", "url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders", "stars": 0, "category": "Paper Implementations", "description": "Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes."}, {"slug": "NVlabs/sionna", "url": "https://github.com/NVlabs/sionna", "stars": 1751, "category": "Simulation Toolkits & Frameworks", "description": "GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components."}, {"slug": "ipc-lab/kaira", "url": "https://github.com/ipc-lab/kaira", "stars": 63, "category": "Simulation Toolkits & Frameworks", "description": "PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models."}]};
+    const catSel = document.getElementById("cat");
+    [...new Set(DATA.papers.map(p => p.category).filter(Boolean))].forEach(c => {
+      const o = document.createElement("option"); o.value = c; o.textContent = c; catSel.appendChild(o);
+    });
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[m]);
+    }
+
+    function render() {
+      const q = document.getElementById("q").value.trim().toLowerCase();
+      const cat = catSel.value;
+      const sort = document.getElementById("sort").value;
+      const codeOnly = document.getElementById("codeOnly").checked;
+
+      let list = DATA.papers.filter(p => {
+        if (cat && p.category !== cat) return false;
+        if (codeOnly && !p.code_url) return false;
+        if (q && !(p.title + " " + p.summary + " " + p.venue + " " + p.category).toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      list.sort((a, b) => {
+        if (sort === "velocity") return (b.citations_per_year - a.citations_per_year) || (b.citations - a.citations);
+        if (sort === "year") return (Number(b.year) - Number(a.year)) || (b.citations - a.citations);
+        return (b.citations - a.citations) || (Number(b.year) - Number(a.year));
+      });
+
+      document.getElementById("count").textContent = `Showing ${list.length} of ${DATA.papers.length} papers`;
+      document.getElementById("papers").innerHTML = list.map(p => {
+        const pubDoi = p.doi && !p.doi.toLowerCase().startsWith("10.48550/arxiv.");
+        const primary = pubDoi ? `https://doi.org/${p.doi}` : (p.arxiv_id ? `https://arxiv.org/abs/${p.arxiv_id}` : p.url);
+        const pills = [];
+        if (pubDoi) pills.push(`<a class="pill pill-doi" href="https://doi.org/${esc(p.doi)}">DOI</a>`);
+        if (p.arxiv_id) {
+          pills.push(`<a class="pill pill-arxiv" href="https://arxiv.org/abs/${esc(p.arxiv_id)}">arXiv</a>`);
+          pills.push(`<a class="pill pill-pdf" href="https://arxiv.org/pdf/${esc(p.arxiv_id)}">PDF</a>`);
+        } else if (p.pdf_url) {
+          pills.push(`<a class="pill pill-pdf" href="${esc(p.pdf_url)}">PDF</a>`);
+        }
+        if (p.code_url) pills.push(`<a class="pill pill-code" href="${esc(p.code_url)}">Code</a>`);
+        pills.push(`<span class="pill pill-meta">${esc(p.venue || "arXiv")} &middot; ${esc(p.year)}</span>`);
+        pills.push(`<span class="pill pill-meta">${p.citations} cites (${p.citations_per_year}/yr)</span>`);
+        pills.push(`<span class="pill pill-meta">${esc(p.category)}</span>`);
+        return `<article class="card">
+          <div class="card-top"><a class="card-title" href="${esc(primary)}">${esc(p.title)}</a></div>
+          <p class="summary">${esc(p.summary)}</p>
+          <div class="pills">${pills.join("")}</div>
+        </article>`;
+      }).join("");
+    }
+
+    document.getElementById("repos").innerHTML = DATA.repos.map(r => `
+      <article class="card">
+        <div class="card-top">
+          <a class="card-title" href="${esc(r.url)}">${esc(r.slug)}</a>
+          <span class="pill pill-meta">&#9733; ${r.stars}</span>
+        </div>
+        <p class="summary">${esc(r.description)}</p>
+        <div class="pills"><span class="pill pill-meta">${esc(r.category)}</span></div>
+      </article>`).join("");
+
+    ["q", "cat", "sort", "codeOnly"].forEach(id => document.getElementById(id).addEventListener("input", render));
+    render();
+  </script>
+</body>
+</html>
