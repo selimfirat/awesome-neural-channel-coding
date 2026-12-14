@@ -107,11 +107,6 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - jajo2520/Ecc-Sim (jajo2520/Ecc-Sim) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/jajo2520/Ecc-Sim | Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
 - tatsumasaogawa/nbp-qecc-decoders (tatsumasaogawa/nbp-qecc-decoders) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/tatsumasaogawa/nbp-qecc-decoders | Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.
 
-## Datasets & Benchmarks
-
-- Kaira Channel Coding & Wireless Toolkit (PyTorch Toolkit) | URL: https://github.com/ipc-lab/kaira | Standard AWGN, Rayleigh, and block-code simulation benchmarks in PyTorch.
-- NVIDIA Sionna FEC Module (GPU Simulation Suite) | URL: https://github.com/NVlabs/sionna | 5G NR LDPC, Polar, and BCH channel-coding baselines for BER/BLER benchmarking.
-
 ## Frequently Asked Questions
 
 ### What is neural channel coding?
