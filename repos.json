@@ -33,6 +33,17 @@
     "description": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices."
   },
   {
+    "slug": "ghy1228/LDPC_Error_Floor",
+    "url": "https://github.com/ghy1228/LDPC_Error_Floor",
+    "stars": 22,
+    "stars_human": "22",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2405.13413",
+    "paper_name": "Boosted Neural LDPC",
+    "paper_url": "https://arxiv.org/abs/2405.13413",
+    "description": "Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes."
+  },
+  {
     "slug": "yoniLc/DDECC",
     "url": "https://github.com/yoniLc/DDECC",
     "stars": 20,
@@ -75,6 +86,17 @@
     "paper_name": "NEBP",
     "paper_url": "https://arxiv.org/abs/2003.01998",
     "description": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs."
+  },
+  {
+    "slug": "yoniLc/DQEC",
+    "url": "https://github.com/yoniLc/DQEC",
+    "stars": 7,
+    "stars_human": "7",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2301.11930",
+    "paper_name": "Deep QEC",
+    "paper_url": "https://arxiv.org/abs/2301.11930",
+    "description": "Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes."
   },
   {
     "slug": "QuEraComputing/QRISE_2024",
