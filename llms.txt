@@ -1,6 +1,6 @@
 # Awesome Neural Channel Coding
 
-> Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes. Maintained at https://github.com/selimfirat/awesome-neural-channel-coding (11 papers, 6 open-source repositories; updated 2026-12-13).
+> Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes. Maintained at https://github.com/selimfirat/awesome-neural-channel-coding (11 papers, 13 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 
@@ -43,8 +43,12 @@ Inclusion criteria:
 - [yihanjiang/turboae](https://github.com/yihanjiang/turboae) (113 stars, Paper Implementations): Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.
 - [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits & Frameworks): PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
 - [yoniLc/ECCT](https://github.com/yoniLc/ECCT) (62 stars, Paper Implementations): Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.
+- [lorenlugosch/neural-min-sum-decoding](https://github.com/lorenlugosch/neural-min-sum-decoding) (51 stars, Paper Implementations): Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
+- [yoniLc/DDECC](https://github.com/yoniLc/DDECC) (20 stars, Paper Implementations): Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
 - [iil-postech/crossmpt](https://github.com/iil-postech/crossmpt) (18 stars, Paper Implementations): Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.
 - [iil-postech/mm-ecct](https://github.com/iil-postech/mm-ecct) (13 stars, Paper Implementations): Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
+- [ThyLor/Channel-Coding-Project](https://github.com/ThyLor/Channel-Coding-Project) (7 stars, Paper Implementations): Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
+- [yushengzh/awesome-ML-for-quantum](https://github.com/yushengzh/awesome-ML-for-quantum) (7 stars, Paper Implementations): Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
 
 ## Key Questions
 

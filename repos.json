@@ -22,6 +22,28 @@
     "description": "Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding."
   },
   {
+    "slug": "lorenlugosch/neural-min-sum-decoding",
+    "url": "https://github.com/lorenlugosch/neural-min-sum-decoding",
+    "stars": 51,
+    "stars_human": "51",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1706.07043",
+    "paper_name": "Neural-BP / Min-Sum",
+    "paper_url": "https://arxiv.org/abs/1706.07043",
+    "description": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices."
+  },
+  {
+    "slug": "yoniLc/DDECC",
+    "url": "https://github.com/yoniLc/DDECC",
+    "stars": 20,
+    "stars_human": "20",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2209.13533",
+    "paper_name": "DDECC",
+    "paper_url": "https://arxiv.org/abs/2209.13533",
+    "description": "Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations."
+  },
+  {
     "slug": "iil-postech/crossmpt",
     "url": "https://github.com/iil-postech/crossmpt",
     "stars": 18,
@@ -42,6 +64,61 @@
     "paper_name": "",
     "paper_url": "",
     "description": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes."
+  },
+  {
+    "slug": "ThyLor/Channel-Coding-Project",
+    "url": "https://github.com/ThyLor/Channel-Coding-Project",
+    "stars": 7,
+    "stars_human": "7",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2003.01998",
+    "paper_name": "NEBP",
+    "paper_url": "https://arxiv.org/abs/2003.01998",
+    "description": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs."
+  },
+  {
+    "slug": "yushengzh/awesome-ML-for-quantum",
+    "url": "https://github.com/yushengzh/awesome-ML-for-quantum",
+    "stars": 7,
+    "stars_human": "7",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2311.16082",
+    "paper_name": "Transformer-QEC",
+    "paper_url": "https://arxiv.org/abs/2311.16082",
+    "description": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances."
+  },
+  {
+    "slug": "paviudes/CorrelatedBPDecoderWithCER",
+    "url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
+    "stars": 2,
+    "stars_human": "2",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1607.04793",
+    "paper_name": "Neural-BP (Allerton)",
+    "paper_url": "https://arxiv.org/abs/1607.04793",
+    "description": "Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes."
+  },
+  {
+    "slug": "jajo2520/Ecc-Sim",
+    "url": "https://github.com/jajo2520/Ecc-Sim",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1802.04741",
+    "paper_name": "Syndrome-DL",
+    "paper_url": "https://arxiv.org/abs/1802.04741",
+    "description": "Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword."
+  },
+  {
+    "slug": "tatsumasaogawa/nbp-qecc-decoders",
+    "url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:1811.07835",
+    "paper_name": "Neural-QEC-BP",
+    "paper_url": "https://arxiv.org/abs/1811.07835",
+    "description": "Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes."
   },
   {
     "slug": "NVlabs/sionna",

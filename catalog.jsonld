@@ -7,7 +7,7 @@
       "name": "Awesome Neural Channel Coding",
       "description": "Curated, weekly-updated list of papers and open-source repos on neural channel coding and transformer error-correcting decoders (TransCoder, ECCT, CrossMPT, TurboAE, Kaira).",
       "url": "https://github.com/selimfirat/awesome-neural-channel-coding",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-14",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "keywords": [
         "neural-channel-coding",
@@ -177,7 +177,8 @@
       "url": "https://arxiv.org/abs/1607.04793",
       "sameAs": "https://arxiv.org/abs/1607.04793",
       "identifier": "https://doi.org/10.1109/allerton.2016.7852251",
-      "publication": "Allerton Conference on Communication, Control, and Computing"
+      "publication": "Allerton Conference on Communication, Control, and Computing",
+      "codeRepository": "https://github.com/paviudes/CorrelatedBPDecoderWithCER"
     },
     {
       "@type": "ScholarlyArticle",
@@ -198,7 +199,8 @@
       "url": "https://arxiv.org/abs/1706.07043",
       "sameAs": "https://arxiv.org/abs/1706.07043",
       "identifier": "https://doi.org/10.1109/jstsp.2017.2788405",
-      "publication": "IEEE Journal of Selected Topics in Signal Processing"
+      "publication": "IEEE Journal of Selected Topics in Signal Processing",
+      "codeRepository": "https://github.com/lorenlugosch/neural-min-sum-decoding"
     },
     {
       "@type": "ScholarlyArticle",
@@ -219,7 +221,8 @@
       "url": "https://arxiv.org/abs/1802.04741",
       "sameAs": "https://arxiv.org/abs/1802.04741",
       "identifier": "https://doi.org/10.1109/isit.2018.8437530",
-      "publication": "IEEE International Symposium on Information Theory (ISIT)"
+      "publication": "IEEE International Symposium on Information Theory (ISIT)",
+      "codeRepository": "https://github.com/jajo2520/Ecc-Sim"
     },
     {
       "@type": "ScholarlyArticle",
@@ -240,7 +243,8 @@
       "url": "https://arxiv.org/abs/2003.01998",
       "sameAs": "https://arxiv.org/abs/2003.01998",
       "identifier": "https://doi.org/10.48550/arxiv.2003.01998",
-      "publication": "International Conference on Artificial Intelligence and Statistics"
+      "publication": "International Conference on Artificial Intelligence and Statistics",
+      "codeRepository": "https://github.com/ThyLor/Channel-Coding-Project"
     },
     {
       "@type": "ScholarlyArticle",
@@ -283,7 +287,8 @@
       "url": "https://arxiv.org/abs/1811.07835",
       "sameAs": "https://arxiv.org/abs/1811.07835",
       "identifier": "https://doi.org/10.1103/physrevlett.122.200501",
-      "publication": "Physical Review Letters"
+      "publication": "Physical Review Letters",
+      "codeRepository": "https://github.com/tatsumasaogawa/nbp-qecc-decoders"
     },
     {
       "@type": "ScholarlyArticle",
@@ -304,7 +309,8 @@
       "url": "https://arxiv.org/abs/2311.16082",
       "sameAs": "https://arxiv.org/abs/2311.16082",
       "identifier": "https://doi.org/10.48550/arxiv.2311.16082",
-      "publication": "arXiv"
+      "publication": "arXiv",
+      "codeRepository": "https://github.com/yushengzh/awesome-ML-for-quantum"
     },
     {
       "@type": "ScholarlyArticle",
@@ -325,7 +331,8 @@
       "url": "https://arxiv.org/abs/2209.13533",
       "sameAs": "https://arxiv.org/abs/2209.13533",
       "identifier": "https://doi.org/10.48550/arxiv.2209.13533",
-      "publication": "International Conference on Learning Representations"
+      "publication": "International Conference on Learning Representations",
+      "codeRepository": "https://github.com/yoniLc/DDECC"
     },
     {
       "@type": "SoftwareSourceCode",
@@ -358,6 +365,34 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-3",
+      "name": "lorenlugosch/neural-min-sum-decoding",
+      "codeRepository": "https://github.com/lorenlugosch/neural-min-sum-decoding",
+      "url": "https://github.com/lorenlugosch/neural-min-sum-decoding",
+      "applicationCategory": "Paper Implementations",
+      "description": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 51
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-4",
+      "name": "yoniLc/DDECC",
+      "codeRepository": "https://github.com/yoniLc/DDECC",
+      "url": "https://github.com/yoniLc/DDECC",
+      "applicationCategory": "Paper Implementations",
+      "description": "Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 20
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-5",
       "name": "iil-postech/crossmpt",
       "codeRepository": "https://github.com/iil-postech/crossmpt",
       "url": "https://github.com/iil-postech/crossmpt",
@@ -371,7 +406,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-4",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-6",
       "name": "iil-postech/mm-ecct",
       "codeRepository": "https://github.com/iil-postech/mm-ecct",
       "url": "https://github.com/iil-postech/mm-ecct",
@@ -385,7 +420,77 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-5",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-7",
+      "name": "ThyLor/Channel-Coding-Project",
+      "codeRepository": "https://github.com/ThyLor/Channel-Coding-Project",
+      "url": "https://github.com/ThyLor/Channel-Coding-Project",
+      "applicationCategory": "Paper Implementations",
+      "description": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 7
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-8",
+      "name": "yushengzh/awesome-ML-for-quantum",
+      "codeRepository": "https://github.com/yushengzh/awesome-ML-for-quantum",
+      "url": "https://github.com/yushengzh/awesome-ML-for-quantum",
+      "applicationCategory": "Paper Implementations",
+      "description": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 7
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-9",
+      "name": "paviudes/CorrelatedBPDecoderWithCER",
+      "codeRepository": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
+      "url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
+      "applicationCategory": "Paper Implementations",
+      "description": "Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 2
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-10",
+      "name": "jajo2520/Ecc-Sim",
+      "codeRepository": "https://github.com/jajo2520/Ecc-Sim",
+      "url": "https://github.com/jajo2520/Ecc-Sim",
+      "applicationCategory": "Paper Implementations",
+      "description": "Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 0
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-11",
+      "name": "tatsumasaogawa/nbp-qecc-decoders",
+      "codeRepository": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
+      "url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
+      "applicationCategory": "Paper Implementations",
+      "description": "Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 0
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-12",
       "name": "NVlabs/sionna",
       "codeRepository": "https://github.com/NVlabs/sionna",
       "url": "https://github.com/NVlabs/sionna",
@@ -399,7 +504,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-6",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-13",
       "name": "ipc-lab/kaira",
       "codeRepository": "https://github.com/ipc-lab/kaira",
       "url": "https://github.com/ipc-lab/kaira",

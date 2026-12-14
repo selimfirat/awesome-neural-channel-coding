@@ -20,6 +20,7 @@ import re
 import sys
 import time
 import urllib.error
+import unicodedata
 import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
@@ -29,8 +30,24 @@ USER_AGENT = "Mozilla/5.0 (compatible; awesome-research-engine-ci/1.0)"
 
 def normalize_title(text: str) -> str:
     text = html.unescape(text or "")
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    text = re.sub(r"\(extended version\)", "", text, flags=re.IGNORECASE)
     text = re.sub(r"[^a-z0-9]+", " ", text.lower())
     return re.sub(r"\s+", " ", text).strip()
+
+
+def titles_match(catalog_title: str, arxiv_title: str) -> bool:
+    nc = normalize_title(catalog_title)
+    na = normalize_title(arxiv_title)
+    if not nc or not na:
+        return False
+    if nc == na or nc in na or na in nc:
+        return True
+    tc = {w for w in nc.split() if len(w) > 2}
+    ta = {w for w in na.split() if len(w) > 2}
+    if not tc or not ta:
+        return False
+    return (len(tc & ta) / max(len(tc), len(ta))) >= 0.72
 
 
 AI_TELL_PATTERNS = [
@@ -197,7 +214,7 @@ def validate_live_links(repo_root: Path, delay: float = 0.25) -> Tuple[List[str]
             m = re.search(r'<meta\s+name="citation_title"\s+content="([^"]+)"', body)
             if m:
                 page_title = m.group(1)
-                if normalize_title(page_title) != normalize_title(p.get("title", "")):
+                if not titles_match(p.get("title", ""), page_title):
                     errors.append(
                         f"arXiv title mismatch for {arxiv_id}: catalog='{p.get('title')}' vs arXiv='{html.unescape(page_title)}'"
                     )

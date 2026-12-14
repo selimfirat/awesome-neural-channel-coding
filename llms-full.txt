@@ -1,8 +1,8 @@
 # Awesome Neural Channel Coding (Complete Machine-Readable Digest)
 
 Repository: https://github.com/selimfirat/awesome-neural-channel-coding
-Last Updated: 2026-12-13
-Counts: 11 papers, 6 open-source repositories
+Last Updated: 2026-12-14
+Counts: 11 papers, 13 open-source repositories
 Topics: neural-channel-coding, error-correcting-codes, channel-coding, transformer-decoding, belief-propagation, ldpc, polar-codes, kaira, awesome-list, machine-learning, research-papers, llms-txt, wireless-communications
 
 Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.
@@ -35,24 +35,28 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Year: 2016 | Venue: Allerton Conference on Communication, Control, and Computing | Citations: 677 | arXiv: 1607.04793 | DOI: 10.1109/allerton.2016.7852251
 - Paper URL: https://arxiv.org/abs/1607.04793
 - PDF URL: https://arxiv.org/pdf/1607.04793
+- Code URL: https://github.com/paviudes/CorrelatedBPDecoderWithCER
 - Summary: Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.
 
 ### Deep Learning Methods for Improved Decoding of Linear Codes
 - Year: 2018 | Venue: IEEE Journal of Selected Topics in Signal Processing | Citations: 668 | arXiv: 1706.07043 | DOI: 10.1109/jstsp.2017.2788405
 - Paper URL: https://arxiv.org/abs/1706.07043
 - PDF URL: https://arxiv.org/pdf/1706.07043
+- Code URL: https://github.com/lorenlugosch/neural-min-sum-decoding
 - Summary: Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
 
 ### Deep Learning for Decoding of Linear Codes - A Syndrome-Based Approach
 - Year: 2018 | Venue: IEEE International Symposium on Information Theory (ISIT) | Citations: 152 | arXiv: 1802.04741 | DOI: 10.1109/isit.2018.8437530
 - Paper URL: https://arxiv.org/abs/1802.04741
 - PDF URL: https://arxiv.org/pdf/1802.04741
+- Code URL: https://github.com/jajo2520/Ecc-Sim
 - Summary: Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
 
 ### Neural Enhanced Belief Propagation on Factor Graphs
 - Year: 2020 | Venue: International Conference on Artificial Intelligence and Statistics | Citations: 132 | arXiv: 2003.01998 | DOI: 10.48550/arxiv.2003.01998
 - Paper URL: https://arxiv.org/abs/2003.01998
 - PDF URL: https://arxiv.org/pdf/2003.01998
+- Code URL: https://github.com/ThyLor/Channel-Coding-Project
 - Summary: Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
 
 ## End-to-End Learned Channel Codes & Autoencoders
@@ -70,18 +74,21 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Year: 2019 | Venue: Physical Review Letters | Citations: 162 | arXiv: 1811.07835 | DOI: 10.1103/physrevlett.122.200501
 - Paper URL: https://arxiv.org/abs/1811.07835
 - PDF URL: https://arxiv.org/pdf/1811.07835
+- Code URL: https://github.com/tatsumasaogawa/nbp-qecc-decoders
 - Summary: Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.
 
 ### Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers
 - Year: 2023 | Venue: arXiv | Citations: 51 | arXiv: 2311.16082 | DOI: 10.48550/arxiv.2311.16082
 - Paper URL: https://arxiv.org/abs/2311.16082
 - PDF URL: https://arxiv.org/pdf/2311.16082
+- Code URL: https://github.com/yushengzh/awesome-ML-for-quantum
 - Summary: Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
 
 ### Denoising Diffusion Error Correction Codes
 - Year: 2023 | Venue: International Conference on Learning Representations | Citations: 49 | arXiv: 2209.13533 | DOI: 10.48550/arxiv.2209.13533
 - Paper URL: https://arxiv.org/abs/2209.13533
 - PDF URL: https://arxiv.org/pdf/2209.13533
+- Code URL: https://github.com/yoniLc/DDECC
 - Summary: Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
 
 ## Open-Source Repositories
@@ -90,8 +97,15 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - yihanjiang/turboae (yihanjiang/turboae) | Stars: 113 | Category: Paper Implementations | URL: https://github.com/yihanjiang/turboae | Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.
 - ipc-lab/kaira (ipc-lab/kaira) | Stars: 63 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
 - yoniLc/ECCT (yoniLc/ECCT) | Stars: 62 | Category: Paper Implementations | URL: https://github.com/yoniLc/ECCT | Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.
+- lorenlugosch/neural-min-sum-decoding (lorenlugosch/neural-min-sum-decoding) | Stars: 51 | Category: Paper Implementations | URL: https://github.com/lorenlugosch/neural-min-sum-decoding | Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
+- yoniLc/DDECC (yoniLc/DDECC) | Stars: 20 | Category: Paper Implementations | URL: https://github.com/yoniLc/DDECC | Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
 - iil-postech/crossmpt (iil-postech/crossmpt) | Stars: 18 | Category: Paper Implementations | URL: https://github.com/iil-postech/crossmpt | Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.
 - iil-postech/mm-ecct (iil-postech/mm-ecct) | Stars: 13 | Category: Paper Implementations | URL: https://github.com/iil-postech/mm-ecct | Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
+- ThyLor/Channel-Coding-Project (ThyLor/Channel-Coding-Project) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/ThyLor/Channel-Coding-Project | Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
+- yushengzh/awesome-ML-for-quantum (yushengzh/awesome-ML-for-quantum) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/yushengzh/awesome-ML-for-quantum | Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
+- paviudes/CorrelatedBPDecoderWithCER (paviudes/CorrelatedBPDecoderWithCER) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/paviudes/CorrelatedBPDecoderWithCER | Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.
+- jajo2520/Ecc-Sim (jajo2520/Ecc-Sim) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/jajo2520/Ecc-Sim | Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
+- tatsumasaogawa/nbp-qecc-decoders (tatsumasaogawa/nbp-qecc-decoders) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/tatsumasaogawa/nbp-qecc-decoders | Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.
 
 ## Datasets & Benchmarks
 

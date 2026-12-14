@@ -80,7 +80,7 @@
     "doi": "10.1109/allerton.2016.7852251",
     "url": "https://arxiv.org/abs/1607.04793",
     "pdf_url": "https://arxiv.org/pdf/1607.04793",
-    "code_url": "",
+    "code_url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.",
     "is_core_seed": true
@@ -104,7 +104,7 @@
     "doi": "10.1109/jstsp.2017.2788405",
     "url": "https://arxiv.org/abs/1706.07043",
     "pdf_url": "https://arxiv.org/pdf/1706.07043",
-    "code_url": "",
+    "code_url": "https://github.com/lorenlugosch/neural-min-sum-decoding",
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.",
     "is_core_seed": true
@@ -125,7 +125,7 @@
     "doi": "10.1109/isit.2018.8437530",
     "url": "https://arxiv.org/abs/1802.04741",
     "pdf_url": "https://arxiv.org/pdf/1802.04741",
-    "code_url": "",
+    "code_url": "https://github.com/jajo2520/Ecc-Sim",
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.",
     "is_core_seed": true
@@ -145,7 +145,7 @@
     "doi": "10.48550/arxiv.2003.01998",
     "url": "https://arxiv.org/abs/2003.01998",
     "pdf_url": "https://arxiv.org/pdf/2003.01998",
-    "code_url": "",
+    "code_url": "https://github.com/ThyLor/Channel-Coding-Project",
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.",
     "is_core_seed": true
@@ -189,7 +189,7 @@
     "doi": "10.1103/physrevlett.122.200501",
     "url": "https://arxiv.org/abs/1811.07835",
     "pdf_url": "https://arxiv.org/pdf/1811.07835",
-    "code_url": "",
+    "code_url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
     "category": "Diffusion & Quantum Neural Decoders",
     "summary": "Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.",
     "is_core_seed": true
@@ -215,7 +215,7 @@
     "doi": "10.48550/arxiv.2311.16082",
     "url": "https://arxiv.org/abs/2311.16082",
     "pdf_url": "https://arxiv.org/pdf/2311.16082",
-    "code_url": "",
+    "code_url": "https://github.com/yushengzh/awesome-ML-for-quantum",
     "category": "Diffusion & Quantum Neural Decoders",
     "summary": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.",
     "is_core_seed": true
@@ -235,7 +235,7 @@
     "doi": "10.48550/arxiv.2209.13533",
     "url": "https://arxiv.org/abs/2209.13533",
     "pdf_url": "https://arxiv.org/pdf/2209.13533",
-    "code_url": "",
+    "code_url": "https://github.com/yoniLc/DDECC",
     "category": "Diffusion & Quantum Neural Decoders",
     "summary": "Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.",
     "is_core_seed": true
