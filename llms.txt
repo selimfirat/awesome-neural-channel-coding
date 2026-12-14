@@ -39,7 +39,7 @@ Inclusion criteria:
 
 ## Top Open-Source Repositories
 
-- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1751 stars, Simulation Toolkits & Frameworks): GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
+- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1752 stars, Simulation Toolkits & Frameworks): GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
 - [yihanjiang/turboae](https://github.com/yihanjiang/turboae) (113 stars, Paper Implementations): Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes.
 - [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits & Frameworks): PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
 - [yoniLc/ECCT](https://github.com/yoniLc/ECCT) (62 stars, Paper Implementations): Official implementation of the Error Correction Code Transformer (NeurIPS 2022).

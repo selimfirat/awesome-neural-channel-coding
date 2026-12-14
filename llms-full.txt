@@ -145,7 +145,7 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 
 ## Open-Source Repositories
 
-- NVlabs/sionna (NVlabs/sionna) | Stars: 1751 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/NVlabs/sionna | GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
+- NVlabs/sionna (NVlabs/sionna) | Stars: 1752 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/NVlabs/sionna | GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
 - yihanjiang/turboae (yihanjiang/turboae) | Stars: 113 | Category: Paper Implementations | URL: https://github.com/yihanjiang/turboae | Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes.
 - ipc-lab/kaira (ipc-lab/kaira) | Stars: 63 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
 - yoniLc/ECCT (yoniLc/ECCT) | Stars: 62 | Category: Paper Implementations | URL: https://github.com/yoniLc/ECCT | Official implementation of the Error Correction Code Transformer (NeurIPS 2022).
