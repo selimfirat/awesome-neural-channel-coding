@@ -264,6 +264,58 @@
     "is_core_seed": true
   },
   {
+    "key": "arxiv:2308.08208",
+    "short_name": "Quaternary Neural BP qLDPC",
+    "title": "Quaternary Neural Belief Propagation Decoding of Quantum LDPC Codes With Overcomplete Check Matrices",
+    "authors": [
+      "Sisi Miao",
+      "Alexander Schnerring",
+      "Haizheng Li",
+      "Laurent Schmalen"
+    ],
+    "year": 2025,
+    "citations": 26,
+    "citations_per_year": 13.0,
+    "venue": "IEEE Access",
+    "arxiv_id": "2308.08208",
+    "doi": "10.1109/access.2025.3539475",
+    "url": "https://arxiv.org/abs/2308.08208",
+    "pdf_url": "https://arxiv.org/pdf/2308.08208",
+    "code_url": "https://github.com/kit-cel/Quantum-Neural-BP4-demo",
+    "category": "Neural Belief Propagation & Factor-Graph Decoders",
+    "summary": "Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
+  },
+  {
+    "key": "doi:10.1109/jsac.2025.3536505",
+    "short_name": "Universal BP Short Block Codes",
+    "title": "Toward Universal Belief Propagation Decoding for Short Binary Block Codes",
+    "authors": [
+      "Yifei Shen",
+      "Zongyao Li",
+      "Yuqing Ren",
+      "Emmanuel Boutillon",
+      "Alexios Balatsoukas‐Stimming",
+      "Chuan Zhang",
+      "Xiaohu You",
+      "Andreas Peter Burg"
+    ],
+    "year": 2025,
+    "citations": 19,
+    "citations_per_year": 9.5,
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "arxiv_id": null,
+    "doi": "10.1109/jsac.2025.3536505",
+    "url": "https://doi.org/10.1109/jsac.2025.3536505",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Neural Belief Propagation & Factor-Graph Decoders",
+    "summary": "Learns generalized belief propagation message weights that decode diverse short binary block codes without code-specific retraining.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
+  },
+  {
     "key": "arxiv:1911.03038",
     "short_name": "TurboAE",
     "title": "Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels",
@@ -451,5 +503,29 @@
     "summary": "Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes.",
     "date_added": "2026-12-14",
     "is_core_seed": true
+  },
+  {
+    "key": "arxiv:2509.11370",
+    "short_name": "Universal Quantum Neural Decoders",
+    "title": "Neural Decoders for Universal Quantum Algorithms",
+    "authors": [
+      "J. Pablo Bonilla Ataides",
+      "Andi Gu",
+      "Susanne F. Yelin",
+      "Mikhail D. Lukin"
+    ],
+    "year": 2026,
+    "citations": 31,
+    "citations_per_year": 31.0,
+    "venue": "PRX Intelligence",
+    "arxiv_id": "2509.11370",
+    "doi": "10.1103/vjn1-mbxl",
+    "url": "https://arxiv.org/abs/2509.11370",
+    "pdf_url": "https://arxiv.org/pdf/2509.11370",
+    "code_url": "",
+    "category": "Diffusion & Quantum Neural Decoders",
+    "summary": "Trains neural decoders to handle correlated circuit-level errors during non-Clifford and universal fault-tolerant quantum operations.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false
   }
 ]

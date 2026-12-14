@@ -1,6 +1,6 @@
 # Awesome Neural Channel Coding
 
-> Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes. Maintained at https://github.com/selimfirat/awesome-neural-channel-coding (19 papers, 17 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes. Maintained at https://github.com/selimfirat/awesome-neural-channel-coding (22 papers, 18 open-source repositories; updated 2026-12-14).
 
 ## Machine-Readable Endpoints
 
@@ -9,14 +9,15 @@
 - [Repositories JSON (repos.json)](https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/repos.json): Structured JSON array of official implementations and ecosystem frameworks with GitHub star counts.
 - [Schema.org Linked Data (catalog.jsonld)](https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/catalog.jsonld): JSON-LD graph with Dataset, ScholarlyArticle, SoftwareSourceCode, and FAQPage entities.
 - [BibTeX Bibliography (papers.bib)](https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/papers.bib): Ready-to-cite BibTeX entries for all curated papers.
+- [Atom Feed (feed.xml)](https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/feed.xml): RFC 4287 Atom feed of newly added papers.
 - [Human-Readable Catalog (README.md)](https://github.com/selimfirat/awesome-neural-channel-coding): Categorized tables with badges and navigation.
 
 ## Taxonomy & Scope
 
 - **Transformer & Attention-Based Decoders**: 6 papers
-- **Neural Belief Propagation & Factor-Graph Decoders**: 5 papers
+- **Neural Belief Propagation & Factor-Graph Decoders**: 7 papers
 - **End-to-End Learned Channel Codes & Autoencoders**: 4 papers
-- **Diffusion & Quantum Neural Decoders**: 4 papers
+- **Diffusion & Quantum Neural Decoders**: 5 papers
 
 Inclusion criteria:
 - Transformer and attention-based decoders for linear block, LDPC, BCH, and polar codes
@@ -44,11 +45,11 @@ Inclusion criteria:
 - [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (63 stars, Simulation Toolkits & Frameworks): PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
 - [yoniLc/ECCT](https://github.com/yoniLc/ECCT) (62 stars, Paper Implementations): Official implementation of the Error Correction Code Transformer (NeurIPS 2022).
 - [lorenlugosch/neural-min-sum-decoding](https://github.com/lorenlugosch/neural-min-sum-decoding) (51 stars, Paper Implementations): Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
+- [kit-cel/Quantum-Neural-BP4-demo](https://github.com/kit-cel/Quantum-Neural-BP4-demo) (24 stars, Paper Implementations): Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.
 - [ghy1228/LDPC_Error_Floor](https://github.com/ghy1228/LDPC_Error_Floor) (22 stars, Paper Implementations): Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes.
 - [yoniLc/DDECC](https://github.com/yoniLc/DDECC) (20 stars, Paper Implementations): Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
 - [iil-postech/crossmpt](https://github.com/iil-postech/crossmpt) (18 stars, Paper Implementations): Official implementation of CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes.
 - [iil-postech/mm-ecct](https://github.com/iil-postech/mm-ecct) (13 stars, Paper Implementations): Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
-- [ThyLor/Channel-Coding-Project](https://github.com/ThyLor/Channel-Coding-Project) (7 stars, Paper Implementations): Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
 
 ## Related Lists
 

@@ -33,6 +33,17 @@
     "description": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices."
   },
   {
+    "slug": "kit-cel/Quantum-Neural-BP4-demo",
+    "url": "https://github.com/kit-cel/Quantum-Neural-BP4-demo",
+    "stars": 24,
+    "stars_human": "24",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2308.08208",
+    "paper_name": "Quaternary Neural BP qLDPC",
+    "paper_url": "https://arxiv.org/abs/2308.08208",
+    "description": "Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes."
+  },
+  {
     "slug": "ghy1228/LDPC_Error_Floor",
     "url": "https://github.com/ghy1228/LDPC_Error_Floor",
     "stars": 22,

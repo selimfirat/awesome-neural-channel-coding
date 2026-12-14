@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-neural-channel-coding
 Last Updated: 2026-12-14
-Counts: 19 papers, 17 open-source repositories
+Counts: 22 papers, 18 open-source repositories
 Topics: neural-channel-coding, error-correcting-codes, channel-coding, transformer-decoding, belief-propagation, ldpc, polar-codes, kaira, awesome-list, machine-learning, research-papers, llms-txt, wireless-communications
 
 Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.
@@ -86,6 +86,18 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Code URL: https://github.com/ghy1228/LDPC_Error_Floor
 - Summary: Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes.
 
+### Quaternary Neural Belief Propagation Decoding of Quantum LDPC Codes With Overcomplete Check Matrices
+- Year: 2025 | Venue: IEEE Access | Citations: 26 | arXiv: 2308.08208 | DOI: 10.1109/access.2025.3539475 | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2308.08208
+- PDF URL: https://arxiv.org/pdf/2308.08208
+- Code URL: https://github.com/kit-cel/Quantum-Neural-BP4-demo
+- Summary: Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.
+
+### Toward Universal Belief Propagation Decoding for Short Binary Block Codes
+- Year: 2025 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 19 | DOI: 10.1109/jsac.2025.3536505 | Added: 2026-12-14
+- Paper URL: https://doi.org/10.1109/jsac.2025.3536505
+- Summary: Learns generalized belief propagation message weights that decode diverse short binary block codes without code-specific retraining.
+
 ## End-to-End Learned Channel Codes & Autoencoders
 
 ### Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels
@@ -143,6 +155,12 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Code URL: https://github.com/yoniLc/DQEC
 - Summary: Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes.
 
+### Neural Decoders for Universal Quantum Algorithms
+- Year: 2026 | Venue: PRX Intelligence | Citations: 31 | arXiv: 2509.11370 | DOI: 10.1103/vjn1-mbxl | Added: 2026-12-14
+- Paper URL: https://arxiv.org/abs/2509.11370
+- PDF URL: https://arxiv.org/pdf/2509.11370
+- Summary: Trains neural decoders to handle correlated circuit-level errors during non-Clifford and universal fault-tolerant quantum operations.
+
 ## Open-Source Repositories
 
 - NVlabs/sionna (NVlabs/sionna) | Stars: 1752 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/NVlabs/sionna | GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
@@ -150,6 +168,7 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - ipc-lab/kaira (ipc-lab/kaira) | Stars: 63 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
 - yoniLc/ECCT (yoniLc/ECCT) | Stars: 62 | Category: Paper Implementations | URL: https://github.com/yoniLc/ECCT | Official implementation of the Error Correction Code Transformer (NeurIPS 2022).
 - lorenlugosch/neural-min-sum-decoding (lorenlugosch/neural-min-sum-decoding) | Stars: 51 | Category: Paper Implementations | URL: https://github.com/lorenlugosch/neural-min-sum-decoding | Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
+- kit-cel/Quantum-Neural-BP4-demo (kit-cel/Quantum-Neural-BP4-demo) | Stars: 24 | Category: Paper Implementations | URL: https://github.com/kit-cel/Quantum-Neural-BP4-demo | Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.
 - ghy1228/LDPC_Error_Floor (ghy1228/LDPC_Error_Floor) | Stars: 22 | Category: Paper Implementations | URL: https://github.com/ghy1228/LDPC_Error_Floor | Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes.
 - yoniLc/DDECC (yoniLc/DDECC) | Stars: 20 | Category: Paper Implementations | URL: https://github.com/yoniLc/DDECC | Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
 - iil-postech/crossmpt (iil-postech/crossmpt) | Stars: 18 | Category: Paper Implementations | URL: https://github.com/iil-postech/crossmpt | Official implementation of CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes.

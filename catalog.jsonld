@@ -337,6 +337,49 @@
     {
       "@type": "ScholarlyArticle",
       "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-12",
+      "name": "Quaternary Neural Belief Propagation Decoding of Quantum LDPC Codes With Overcomplete Check Matrices",
+      "headline": "Quaternary Neural Belief Propagation Decoding of Quantum LDPC Codes With Overcomplete Check Matrices",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#dataset"
+      },
+      "about": "Neural Belief Propagation & Factor-Graph Decoders",
+      "description": "Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 26
+      },
+      "url": "https://arxiv.org/abs/2308.08208",
+      "sameAs": "https://arxiv.org/abs/2308.08208",
+      "identifier": "https://doi.org/10.1109/access.2025.3539475",
+      "publication": "IEEE Access",
+      "codeRepository": "https://github.com/kit-cel/Quantum-Neural-BP4-demo"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-13",
+      "name": "Toward Universal Belief Propagation Decoding for Short Binary Block Codes",
+      "headline": "Toward Universal Belief Propagation Decoding for Short Binary Block Codes",
+      "datePublished": "2025",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#dataset"
+      },
+      "about": "Neural Belief Propagation & Factor-Graph Decoders",
+      "description": "Learns generalized belief propagation message weights that decode diverse short binary block codes without code-specific retraining.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 19
+      },
+      "url": "https://doi.org/10.1109/jsac.2025.3536505",
+      "sameAs": "https://doi.org/10.1109/jsac.2025.3536505",
+      "identifier": "https://doi.org/10.1109/jsac.2025.3536505",
+      "publication": "IEEE Journal on Selected Areas in Communications"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-14",
       "name": "Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels",
       "headline": "Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels",
       "datePublished": "2019",
@@ -358,7 +401,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-13",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-15",
       "name": "Recent Advances in Deep Learning for Channel Coding: A Survey",
       "headline": "Recent Advances in Deep Learning for Channel Coding: A Survey",
       "datePublished": "2024",
@@ -379,7 +422,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-14",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-16",
       "name": "DeepPolar: Inventing Nonlinear Large-Kernel Polar Codes via Deep Learning",
       "headline": "DeepPolar: Inventing Nonlinear Large-Kernel Polar Codes via Deep Learning",
       "datePublished": "2024",
@@ -400,7 +443,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-15",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-17",
       "name": "Learning Linear Block Error Correction Codes",
       "headline": "Learning Linear Block Error Correction Codes",
       "datePublished": "2024",
@@ -421,7 +464,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-16",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-18",
       "name": "Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes",
       "headline": "Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes",
       "datePublished": "2019",
@@ -443,7 +486,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-17",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-19",
       "name": "Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers",
       "headline": "Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers",
       "datePublished": "2023",
@@ -465,7 +508,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-18",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-20",
       "name": "Denoising Diffusion Error Correction Codes",
       "headline": "Denoising Diffusion Error Correction Codes",
       "datePublished": "2023",
@@ -487,7 +530,7 @@
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-19",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-21",
       "name": "Deep Quantum Error Correction",
       "headline": "Deep Quantum Error Correction",
       "datePublished": "2024",
@@ -506,6 +549,27 @@
       "identifier": "https://doi.org/10.1609/aaai.v38i1.27756",
       "publication": "Proceedings of the AAAI Conference on Artificial Intelligence",
       "codeRepository": "https://github.com/yoniLc/DQEC"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#paper-22",
+      "name": "Neural Decoders for Universal Quantum Algorithms",
+      "headline": "Neural Decoders for Universal Quantum Algorithms",
+      "datePublished": "2026",
+      "isPartOf": {
+        "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#dataset"
+      },
+      "about": "Diffusion & Quantum Neural Decoders",
+      "description": "Trains neural decoders to handle correlated circuit-level errors during non-Clifford and universal fault-tolerant quantum operations.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CiteAction",
+        "userInteractionCount": 31
+      },
+      "url": "https://arxiv.org/abs/2509.11370",
+      "sameAs": "https://arxiv.org/abs/2509.11370",
+      "identifier": "https://doi.org/10.1103/vjn1-mbxl",
+      "publication": "PRX Intelligence"
     },
     {
       "@type": "SoftwareSourceCode",
@@ -552,6 +616,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-4",
+      "name": "kit-cel/Quantum-Neural-BP4-demo",
+      "codeRepository": "https://github.com/kit-cel/Quantum-Neural-BP4-demo",
+      "url": "https://github.com/kit-cel/Quantum-Neural-BP4-demo",
+      "applicationCategory": "Paper Implementations",
+      "description": "Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 24
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-5",
       "name": "ghy1228/LDPC_Error_Floor",
       "codeRepository": "https://github.com/ghy1228/LDPC_Error_Floor",
       "url": "https://github.com/ghy1228/LDPC_Error_Floor",
@@ -565,7 +643,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-5",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-6",
       "name": "yoniLc/DDECC",
       "codeRepository": "https://github.com/yoniLc/DDECC",
       "url": "https://github.com/yoniLc/DDECC",
@@ -579,7 +657,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-6",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-7",
       "name": "iil-postech/crossmpt",
       "codeRepository": "https://github.com/iil-postech/crossmpt",
       "url": "https://github.com/iil-postech/crossmpt",
@@ -593,7 +671,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-7",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-8",
       "name": "iil-postech/mm-ecct",
       "codeRepository": "https://github.com/iil-postech/mm-ecct",
       "url": "https://github.com/iil-postech/mm-ecct",
@@ -607,7 +685,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-8",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-9",
       "name": "ThyLor/Channel-Coding-Project",
       "codeRepository": "https://github.com/ThyLor/Channel-Coding-Project",
       "url": "https://github.com/ThyLor/Channel-Coding-Project",
@@ -621,7 +699,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-9",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-10",
       "name": "yoniLc/DQEC",
       "codeRepository": "https://github.com/yoniLc/DQEC",
       "url": "https://github.com/yoniLc/DQEC",
@@ -635,7 +713,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-10",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-11",
       "name": "mlaetvayn/AECCT",
       "codeRepository": "https://github.com/mlaetvayn/AECCT",
       "url": "https://github.com/mlaetvayn/AECCT",
@@ -649,7 +727,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-11",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-12",
       "name": "smeshk/TransCoder",
       "codeRepository": "https://github.com/smeshk/TransCoder",
       "url": "https://github.com/smeshk/TransCoder",
@@ -663,7 +741,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-12",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-13",
       "name": "QuEraComputing/QRISE_2024",
       "codeRepository": "https://github.com/QuEraComputing/QRISE_2024",
       "url": "https://github.com/QuEraComputing/QRISE_2024",
@@ -677,7 +755,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-13",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-14",
       "name": "paviudes/CorrelatedBPDecoderWithCER",
       "codeRepository": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
       "url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
@@ -691,7 +769,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-14",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-15",
       "name": "jajo2520/Ecc-Sim",
       "codeRepository": "https://github.com/jajo2520/Ecc-Sim",
       "url": "https://github.com/jajo2520/Ecc-Sim",
@@ -705,7 +783,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-15",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-16",
       "name": "tatsumasaogawa/nbp-qecc-decoders",
       "codeRepository": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
       "url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
@@ -719,7 +797,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-16",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-17",
       "name": "NVlabs/sionna",
       "codeRepository": "https://github.com/NVlabs/sionna",
       "url": "https://github.com/NVlabs/sionna",
@@ -733,7 +811,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-17",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-18",
       "name": "ipc-lab/kaira",
       "codeRepository": "https://github.com/ipc-lab/kaira",
       "url": "https://github.com/ipc-lab/kaira",
