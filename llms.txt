@@ -48,7 +48,7 @@ Inclusion criteria:
 - [iil-postech/crossmpt](https://github.com/iil-postech/crossmpt) (18 stars, Paper Implementations): Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.
 - [iil-postech/mm-ecct](https://github.com/iil-postech/mm-ecct) (13 stars, Paper Implementations): Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
 - [ThyLor/Channel-Coding-Project](https://github.com/ThyLor/Channel-Coding-Project) (7 stars, Paper Implementations): Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
-- [yushengzh/awesome-ML-for-quantum](https://github.com/yushengzh/awesome-ML-for-quantum) (7 stars, Paper Implementations): Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
+- [QuEraComputing/QRISE_2024](https://github.com/QuEraComputing/QRISE_2024) (5 stars, Paper Implementations): Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
 
 ## Key Questions
 

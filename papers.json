@@ -215,7 +215,7 @@
     "doi": "10.48550/arxiv.2311.16082",
     "url": "https://arxiv.org/abs/2311.16082",
     "pdf_url": "https://arxiv.org/pdf/2311.16082",
-    "code_url": "https://github.com/yushengzh/awesome-ML-for-quantum",
+    "code_url": "https://github.com/QuEraComputing/QRISE_2024",
     "category": "Diffusion & Quantum Neural Decoders",
     "summary": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.",
     "is_core_seed": true

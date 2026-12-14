@@ -310,7 +310,7 @@
       "sameAs": "https://arxiv.org/abs/2311.16082",
       "identifier": "https://doi.org/10.48550/arxiv.2311.16082",
       "publication": "arXiv",
-      "codeRepository": "https://github.com/yushengzh/awesome-ML-for-quantum"
+      "codeRepository": "https://github.com/QuEraComputing/QRISE_2024"
     },
     {
       "@type": "ScholarlyArticle",
@@ -435,15 +435,15 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-8",
-      "name": "yushengzh/awesome-ML-for-quantum",
-      "codeRepository": "https://github.com/yushengzh/awesome-ML-for-quantum",
-      "url": "https://github.com/yushengzh/awesome-ML-for-quantum",
+      "name": "QuEraComputing/QRISE_2024",
+      "codeRepository": "https://github.com/QuEraComputing/QRISE_2024",
+      "url": "https://github.com/QuEraComputing/QRISE_2024",
       "applicationCategory": "Paper Implementations",
       "description": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.",
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 7
+        "userInteractionCount": 5
       }
     },
     {

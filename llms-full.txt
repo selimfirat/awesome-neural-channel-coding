@@ -81,7 +81,7 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Year: 2023 | Venue: arXiv | Citations: 51 | arXiv: 2311.16082 | DOI: 10.48550/arxiv.2311.16082
 - Paper URL: https://arxiv.org/abs/2311.16082
 - PDF URL: https://arxiv.org/pdf/2311.16082
-- Code URL: https://github.com/yushengzh/awesome-ML-for-quantum
+- Code URL: https://github.com/QuEraComputing/QRISE_2024
 - Summary: Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
 
 ### Denoising Diffusion Error Correction Codes
@@ -102,7 +102,7 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - iil-postech/crossmpt (iil-postech/crossmpt) | Stars: 18 | Category: Paper Implementations | URL: https://github.com/iil-postech/crossmpt | Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.
 - iil-postech/mm-ecct (iil-postech/mm-ecct) | Stars: 13 | Category: Paper Implementations | URL: https://github.com/iil-postech/mm-ecct | Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
 - ThyLor/Channel-Coding-Project (ThyLor/Channel-Coding-Project) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/ThyLor/Channel-Coding-Project | Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
-- yushengzh/awesome-ML-for-quantum (yushengzh/awesome-ML-for-quantum) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/yushengzh/awesome-ML-for-quantum | Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
+- QuEraComputing/QRISE_2024 (QuEraComputing/QRISE_2024) | Stars: 5 | Category: Paper Implementations | URL: https://github.com/QuEraComputing/QRISE_2024 | Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
 - paviudes/CorrelatedBPDecoderWithCER (paviudes/CorrelatedBPDecoderWithCER) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/paviudes/CorrelatedBPDecoderWithCER | Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.
 - jajo2520/Ecc-Sim (jajo2520/Ecc-Sim) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/jajo2520/Ecc-Sim | Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
 - tatsumasaogawa/nbp-qecc-decoders (tatsumasaogawa/nbp-qecc-decoders) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/tatsumasaogawa/nbp-qecc-decoders | Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.

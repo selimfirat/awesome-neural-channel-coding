@@ -77,10 +77,10 @@
     "description": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs."
   },
   {
-    "slug": "yushengzh/awesome-ML-for-quantum",
-    "url": "https://github.com/yushengzh/awesome-ML-for-quantum",
-    "stars": 7,
-    "stars_human": "7",
+    "slug": "QuEraComputing/QRISE_2024",
+    "url": "https://github.com/QuEraComputing/QRISE_2024",
+    "stars": 5,
+    "stars_human": "5",
     "category": "Paper Implementations",
     "paper_key": "arxiv:2311.16082",
     "paper_name": "Transformer-QEC",
