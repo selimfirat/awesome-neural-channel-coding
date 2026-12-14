@@ -10,16 +10,17 @@
     "year": 2022,
     "citations": 159,
     "citations_per_year": 31.8,
-    "venue": "neural information processing systems",
+    "venue": "Advances in Neural Information Processing Systems",
     "arxiv_id": "2203.14966",
     "doi": "10.52202/068431-2804",
-    "url": "https://arxiv.org/abs/2203.14966",
+    "url": "https://doi.org/10.52202/068431-2804",
     "pdf_url": "https://arxiv.org/pdf/2203.14966",
     "code_url": "https://github.com/yoniLc/ECCT",
     "category": "Transformer & Attention-Based Decoders",
     "summary": "Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2405.01033",
@@ -44,7 +45,8 @@
     "category": "Transformer & Attention-Based Decoders",
     "summary": "Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1109/jsac.2025.3559154",
@@ -64,13 +66,14 @@
     "venue": "IEEE Journal on Selected Areas in Communications",
     "arxiv_id": null,
     "doi": "10.1109/jsac.2025.3559154",
-    "url": "https://doi.org/10.1109/JSAC.2025.3559154",
+    "url": "https://doi.org/10.1109/jsac.2025.3559154",
     "pdf_url": "",
     "code_url": "https://github.com/iil-postech/mm-ecct",
     "category": "Transformer & Attention-Based Decoders",
     "summary": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.",
     "date_added": "2026-12-14",
-    "is_core_seed": false
+    "is_core_seed": false,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2410.05911",
@@ -93,7 +96,8 @@
     "category": "Transformer & Attention-Based Decoders",
     "summary": "Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2401.17188",
@@ -112,13 +116,14 @@
     "venue": "IEEE International Symposium on Information Theory (ISIT)",
     "arxiv_id": "2401.17188",
     "doi": "10.1109/isit57864.2024.10619466",
-    "url": "https://arxiv.org/abs/2401.17188",
+    "url": "https://doi.org/10.1109/isit57864.2024.10619466",
     "pdf_url": "https://arxiv.org/pdf/2401.17188",
     "code_url": "",
     "category": "Transformer & Attention-Based Decoders",
     "summary": "Uses a transformer policy to construct rate-compatible nested polar code sequences optimized for successive cancellation list decoding.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2511.22539",
@@ -136,13 +141,14 @@
     "venue": "IEEE Transactions on Communications",
     "arxiv_id": "2511.22539",
     "doi": "10.1109/tcomm.2026.3717020",
-    "url": "https://arxiv.org/abs/2511.22539",
+    "url": "https://doi.org/10.1109/tcomm.2026.3717020",
     "pdf_url": "https://arxiv.org/pdf/2511.22539",
     "code_url": "https://github.com/smeshk/TransCoder",
     "category": "Transformer & Attention-Based Decoders",
     "summary": "Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:1607.04793",
@@ -159,13 +165,14 @@
     "venue": "Allerton Conference on Communication, Control, and Computing",
     "arxiv_id": "1607.04793",
     "doi": "10.1109/allerton.2016.7852251",
-    "url": "https://arxiv.org/abs/1607.04793",
+    "url": "https://doi.org/10.1109/allerton.2016.7852251",
     "pdf_url": "https://arxiv.org/pdf/1607.04793",
     "code_url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:1706.07043",
@@ -185,13 +192,14 @@
     "venue": "IEEE Journal of Selected Topics in Signal Processing",
     "arxiv_id": "1706.07043",
     "doi": "10.1109/jstsp.2017.2788405",
-    "url": "https://arxiv.org/abs/1706.07043",
+    "url": "https://doi.org/10.1109/jstsp.2017.2788405",
     "pdf_url": "https://arxiv.org/pdf/1706.07043",
     "code_url": "https://github.com/lorenlugosch/neural-min-sum-decoding",
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:1802.04741",
@@ -208,13 +216,14 @@
     "venue": "IEEE International Symposium on Information Theory (ISIT)",
     "arxiv_id": "1802.04741",
     "doi": "10.1109/isit.2018.8437530",
-    "url": "https://arxiv.org/abs/1802.04741",
+    "url": "https://doi.org/10.1109/isit.2018.8437530",
     "pdf_url": "https://arxiv.org/pdf/1802.04741",
     "code_url": "https://github.com/jajo2520/Ecc-Sim",
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2003.01998",
@@ -236,7 +245,8 @@
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2405.13413",
@@ -255,13 +265,14 @@
     "venue": "IEEE Journal on Selected Areas in Communications",
     "arxiv_id": "2405.13413",
     "doi": "10.1109/jsac.2025.3531553",
-    "url": "https://arxiv.org/abs/2405.13413",
+    "url": "https://doi.org/10.1109/jsac.2025.3531553",
     "pdf_url": "https://arxiv.org/pdf/2405.13413",
     "code_url": "https://github.com/ghy1228/LDPC_Error_Floor",
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2308.08208",
@@ -279,13 +290,14 @@
     "venue": "IEEE Access",
     "arxiv_id": "2308.08208",
     "doi": "10.1109/access.2025.3539475",
-    "url": "https://arxiv.org/abs/2308.08208",
+    "url": "https://doi.org/10.1109/access.2025.3539475",
     "pdf_url": "https://arxiv.org/pdf/2308.08208",
     "code_url": "https://github.com/kit-cel/Quantum-Neural-BP4-demo",
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.",
     "date_added": "2026-12-14",
-    "is_core_seed": false
+    "is_core_seed": false,
+    "citation_delta": 0
   },
   {
     "key": "doi:10.1109/jsac.2025.3536505",
@@ -309,11 +321,12 @@
     "doi": "10.1109/jsac.2025.3536505",
     "url": "https://doi.org/10.1109/jsac.2025.3536505",
     "pdf_url": "",
-    "code_url": "",
+    "code_url": "https://github.com/lebidan/pcm-opt",
     "category": "Neural Belief Propagation & Factor-Graph Decoders",
     "summary": "Learns generalized belief propagation message weights that decode diverse short binary block codes without code-specific retraining.",
     "date_added": "2026-12-14",
-    "is_core_seed": false
+    "is_core_seed": false,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:1911.03038",
@@ -330,7 +343,7 @@
     "year": 2019,
     "citations": 201,
     "citations_per_year": 25.1,
-    "venue": "neural information processing systems",
+    "venue": "Advances in Neural Information Processing Systems",
     "arxiv_id": "1911.03038",
     "doi": "10.48550/arxiv.1911.03038",
     "url": "https://arxiv.org/abs/1911.03038",
@@ -339,7 +352,8 @@
     "category": "End-to-End Learned Channel Codes & Autoencoders",
     "summary": "Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2406.19664",
@@ -355,13 +369,14 @@
     "venue": "IEEE Open Journal of the Communications Society",
     "arxiv_id": "2406.19664",
     "doi": "10.1109/ojcoms.2024.3472094",
-    "url": "https://arxiv.org/abs/2406.19664",
+    "url": "https://doi.org/10.1109/ojcoms.2024.3472094",
     "pdf_url": "https://arxiv.org/pdf/2406.19664",
     "code_url": "",
     "category": "End-to-End Learned Channel Codes & Autoencoders",
     "summary": "Surveys neural channel decoders, learned block codes, and transformer-based decoding architectures for 5G and 6G wireless links.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2402.08864",
@@ -382,11 +397,12 @@
     "doi": "10.48550/arxiv.2402.08864",
     "url": "https://arxiv.org/abs/2402.08864",
     "pdf_url": "https://arxiv.org/pdf/2402.08864",
-    "code_url": "",
+    "code_url": "https://github.com/UTAustin-ITML/deep-polar",
     "category": "End-to-End Learned Channel Codes & Autoencoders",
     "summary": "Generalizes polar code kernels into learned nonlinear neural blocks paired with successive cancellation neural decoders.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2405.04050",
@@ -404,11 +420,12 @@
     "doi": "10.48550/arxiv.2405.04050",
     "url": "https://arxiv.org/abs/2405.04050",
     "pdf_url": "https://arxiv.org/pdf/2405.04050",
-    "code_url": "",
+    "code_url": "https://github.com/yoniLc/E2E_DC_ECCT",
     "category": "End-to-End Learned Channel Codes & Autoencoders",
     "summary": "Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:1811.07835",
@@ -424,13 +441,14 @@
     "venue": "Physical Review Letters",
     "arxiv_id": "1811.07835",
     "doi": "10.1103/physrevlett.122.200501",
-    "url": "https://arxiv.org/abs/1811.07835",
+    "url": "https://doi.org/10.1103/physrevlett.122.200501",
     "pdf_url": "https://arxiv.org/pdf/1811.07835",
     "code_url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
     "category": "Diffusion & Quantum Neural Decoders",
     "summary": "Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2311.16082",
@@ -458,7 +476,8 @@
     "category": "Diffusion & Quantum Neural Decoders",
     "summary": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2209.13533",
@@ -480,7 +499,8 @@
     "category": "Diffusion & Quantum Neural Decoders",
     "summary": "Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2301.11930",
@@ -496,13 +516,14 @@
     "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
     "arxiv_id": "2301.11930",
     "doi": "10.1609/aaai.v38i1.27756",
-    "url": "https://arxiv.org/abs/2301.11930",
+    "url": "https://doi.org/10.1609/aaai.v38i1.27756",
     "pdf_url": "https://arxiv.org/pdf/2301.11930",
     "code_url": "https://github.com/yoniLc/DQEC",
     "category": "Diffusion & Quantum Neural Decoders",
     "summary": "Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes.",
     "date_added": "2026-12-14",
-    "is_core_seed": true
+    "is_core_seed": true,
+    "citation_delta": 0
   },
   {
     "key": "arxiv:2509.11370",
@@ -520,12 +541,13 @@
     "venue": "PRX Intelligence",
     "arxiv_id": "2509.11370",
     "doi": "10.1103/vjn1-mbxl",
-    "url": "https://arxiv.org/abs/2509.11370",
+    "url": "https://doi.org/10.1103/vjn1-mbxl",
     "pdf_url": "https://arxiv.org/pdf/2509.11370",
     "code_url": "",
     "category": "Diffusion & Quantum Neural Decoders",
     "summary": "Trains neural decoders to handle correlated circuit-level errors during non-Clifford and universal fault-tolerant quantum operations.",
     "date_added": "2026-12-14",
-    "is_core_seed": false
+    "is_core_seed": false,
+    "citation_delta": 0
   }
 ]

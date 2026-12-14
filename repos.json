@@ -8,7 +8,8 @@
     "paper_key": "arxiv:1911.03038",
     "paper_name": "TurboAE",
     "paper_url": "https://arxiv.org/abs/1911.03038",
-    "description": "Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes."
+    "description": "Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes.",
+    "star_delta": 0
   },
   {
     "slug": "yoniLc/ECCT",
@@ -18,8 +19,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2203.14966",
     "paper_name": "ECCT",
-    "paper_url": "https://arxiv.org/abs/2203.14966",
-    "description": "Official implementation of the Error Correction Code Transformer (NeurIPS 2022)."
+    "paper_url": "https://doi.org/10.52202/068431-2804",
+    "description": "Official implementation of the Error Correction Code Transformer (NeurIPS 2022).",
+    "star_delta": 0
   },
   {
     "slug": "lorenlugosch/neural-min-sum-decoding",
@@ -29,8 +31,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:1706.07043",
     "paper_name": "Neural-BP / Min-Sum",
-    "paper_url": "https://arxiv.org/abs/1706.07043",
-    "description": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices."
+    "paper_url": "https://doi.org/10.1109/jstsp.2017.2788405",
+    "description": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.",
+    "star_delta": 0
   },
   {
     "slug": "kit-cel/Quantum-Neural-BP4-demo",
@@ -40,8 +43,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2308.08208",
     "paper_name": "Quaternary Neural BP qLDPC",
-    "paper_url": "https://arxiv.org/abs/2308.08208",
-    "description": "Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes."
+    "paper_url": "https://doi.org/10.1109/access.2025.3539475",
+    "description": "Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.",
+    "star_delta": 0
   },
   {
     "slug": "ghy1228/LDPC_Error_Floor",
@@ -51,8 +55,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2405.13413",
     "paper_name": "Boosted Neural LDPC",
-    "paper_url": "https://arxiv.org/abs/2405.13413",
-    "description": "Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes."
+    "paper_url": "https://doi.org/10.1109/jsac.2025.3531553",
+    "description": "Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes.",
+    "star_delta": 0
   },
   {
     "slug": "yoniLc/DDECC",
@@ -63,7 +68,20 @@
     "paper_key": "arxiv:2209.13533",
     "paper_name": "DDECC",
     "paper_url": "https://arxiv.org/abs/2209.13533",
-    "description": "Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations."
+    "description": "Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.",
+    "star_delta": 0
+  },
+  {
+    "slug": "yoniLc/E2E_DC_ECCT",
+    "url": "https://github.com/yoniLc/E2E_DC_ECCT",
+    "stars": 20,
+    "stars_human": "20",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2405.04050",
+    "paper_name": "Learned Linear Block Codes",
+    "paper_url": "https://arxiv.org/abs/2405.04050",
+    "description": "Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes.",
+    "star_delta": 0
   },
   {
     "slug": "iil-postech/crossmpt",
@@ -74,7 +92,8 @@
     "paper_key": "arxiv:2405.01033",
     "paper_name": "CrossMPT",
     "paper_url": "https://arxiv.org/abs/2405.01033",
-    "description": "Official implementation of CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes."
+    "description": "Official implementation of CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes.",
+    "star_delta": 0
   },
   {
     "slug": "iil-postech/mm-ecct",
@@ -84,8 +103,9 @@
     "category": "Paper Implementations",
     "paper_key": "doi:10.1109/jsac.2025.3559154",
     "paper_name": "mm-ecct",
-    "paper_url": "https://doi.org/10.1109/JSAC.2025.3559154",
-    "description": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes."
+    "paper_url": "https://doi.org/10.1109/jsac.2025.3559154",
+    "description": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.",
+    "star_delta": 0
   },
   {
     "slug": "ThyLor/Channel-Coding-Project",
@@ -96,7 +116,8 @@
     "paper_key": "arxiv:2003.01998",
     "paper_name": "NEBP",
     "paper_url": "https://arxiv.org/abs/2003.01998",
-    "description": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs."
+    "description": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.",
+    "star_delta": 0
   },
   {
     "slug": "yoniLc/DQEC",
@@ -106,8 +127,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2301.11930",
     "paper_name": "Deep QEC",
-    "paper_url": "https://arxiv.org/abs/2301.11930",
-    "description": "Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes."
+    "paper_url": "https://doi.org/10.1609/aaai.v38i1.27756",
+    "description": "Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes.",
+    "star_delta": 0
   },
   {
     "slug": "mlaetvayn/AECCT",
@@ -118,7 +140,8 @@
     "paper_key": "arxiv:2410.05911",
     "paper_name": "Accelerating ECCT",
     "paper_url": "https://arxiv.org/abs/2410.05911",
-    "description": "Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER."
+    "description": "Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER.",
+    "star_delta": 0
   },
   {
     "slug": "smeshk/TransCoder",
@@ -128,8 +151,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:2511.22539",
     "paper_name": "TransCoder",
-    "paper_url": "https://arxiv.org/abs/2511.22539",
-    "description": "Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes."
+    "paper_url": "https://doi.org/10.1109/tcomm.2026.3717020",
+    "description": "Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes.",
+    "star_delta": 0
   },
   {
     "slug": "QuEraComputing/QRISE_2024",
@@ -140,7 +164,8 @@
     "paper_key": "arxiv:2311.16082",
     "paper_name": "Transformer-QEC",
     "paper_url": "https://arxiv.org/abs/2311.16082",
-    "description": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances."
+    "description": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.",
+    "star_delta": 0
   },
   {
     "slug": "paviudes/CorrelatedBPDecoderWithCER",
@@ -150,8 +175,21 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:1607.04793",
     "paper_name": "Neural-BP (Allerton)",
-    "paper_url": "https://arxiv.org/abs/1607.04793",
-    "description": "Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes."
+    "paper_url": "https://doi.org/10.1109/allerton.2016.7852251",
+    "description": "Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.",
+    "star_delta": 0
+  },
+  {
+    "slug": "UTAustin-ITML/deep-polar",
+    "url": "https://github.com/UTAustin-ITML/deep-polar",
+    "stars": 1,
+    "stars_human": "1",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2402.08864",
+    "paper_name": "DeepPolar",
+    "paper_url": "https://arxiv.org/abs/2402.08864",
+    "description": "Generalizes polar code kernels into learned nonlinear neural blocks paired with successive cancellation neural decoders.",
+    "star_delta": 0
   },
   {
     "slug": "jajo2520/Ecc-Sim",
@@ -161,8 +199,21 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:1802.04741",
     "paper_name": "Syndrome-DL",
-    "paper_url": "https://arxiv.org/abs/1802.04741",
-    "description": "Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword."
+    "paper_url": "https://doi.org/10.1109/isit.2018.8437530",
+    "description": "Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.",
+    "star_delta": 0
+  },
+  {
+    "slug": "lebidan/pcm-opt",
+    "url": "https://github.com/lebidan/pcm-opt",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "doi:10.1109/jsac.2025.3536505",
+    "paper_name": "Universal BP Short Block Codes",
+    "paper_url": "https://doi.org/10.1109/jsac.2025.3536505",
+    "description": "Learns generalized belief propagation message weights that decode diverse short binary block codes without code-specific retraining.",
+    "star_delta": 0
   },
   {
     "slug": "tatsumasaogawa/nbp-qecc-decoders",
@@ -172,8 +223,9 @@
     "category": "Paper Implementations",
     "paper_key": "arxiv:1811.07835",
     "paper_name": "Neural-QEC-BP",
-    "paper_url": "https://arxiv.org/abs/1811.07835",
-    "description": "Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes."
+    "paper_url": "https://doi.org/10.1103/physrevlett.122.200501",
+    "description": "Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.",
+    "star_delta": 0
   },
   {
     "slug": "NVlabs/sionna",
@@ -184,7 +236,8 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components."
+    "description": "GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.",
+    "star_delta": 0
   },
   {
     "slug": "ipc-lab/kaira",
@@ -195,6 +248,7 @@
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
-    "description": "PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models."
+    "description": "PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.",
+    "star_delta": 0
   }
 ]

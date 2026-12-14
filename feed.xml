@@ -5,7 +5,7 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-neural-channel-coding" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-neural-channel-coding/feed.xml</id>
-  <updated>2026-12-14T05:50:05Z</updated>
+  <updated>2026-12-14T06:30:03Z</updated>
   <entry>
     <title>Neural Decoders for Universal Quantum Algorithms</title>
     <link href="https://doi.org/10.1103/vjn1-mbxl" rel="alternate"/>
@@ -66,7 +66,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#doi:10.1109/jsac.2025.3536505</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
-    <summary>Learns generalized belief propagation message weights that decode diverse short binary block codes without code-specific retraining. Venue: IEEE Journal on Selected Areas in Communications (2025) | Citations: 19</summary>
+    <summary>Learns generalized belief propagation message weights that decode diverse short binary block codes without code-specific retraining. Venue: IEEE Journal on Selected Areas in Communications (2025) | Citations: 19 | Code: https://github.com/lebidan/pcm-opt</summary>
     <author><name>Yifei Shen, Zongyao Li, Yuqing Ren, Emmanuel Boutillon, Alexios Balatsoukas‐Stimming et al.</name></author>
   </entry>
   <entry>
@@ -93,7 +93,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2402.08864</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="End-to-End Learned Channel Codes &amp; Autoencoders"/>
-    <summary>Generalizes polar code kernels into learned nonlinear neural blocks paired with successive cancellation neural decoders. Venue: International Conference on Machine Learning (2024) | Citations: 22</summary>
+    <summary>Generalizes polar code kernels into learned nonlinear neural blocks paired with successive cancellation neural decoders. Venue: International Conference on Machine Learning (2024) | Citations: 22 | Code: https://github.com/UTAustin-ITML/deep-polar</summary>
     <author><name>S. Ashwin Hebbar, Sravan Kumar Ankireddy, Hyeji Kim, Sewoong Oh, Pramod Viswanath</name></author>
   </entry>
   <entry>
@@ -102,7 +102,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2405.04050</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="End-to-End Learned Channel Codes &amp; Autoencoders"/>
-    <summary>Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes. Venue: International Conference on Machine Learning (2024) | Citations: 20</summary>
+    <summary>Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes. Venue: International Conference on Machine Learning (2024) | Citations: 20 | Code: https://github.com/yoniLc/E2E_DC_ECCT</summary>
     <author><name>Yoni Choukroun, Lior Wolf</name></author>
   </entry>
   <entry>
@@ -147,7 +147,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2203.14966</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Transformer &amp; Attention-Based Decoders"/>
-    <summary>Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding. Venue: neural information processing systems (2022) | Citations: 159 | Code: https://github.com/yoniLc/ECCT</summary>
+    <summary>Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding. Venue: Advances in Neural Information Processing Systems (2022) | Citations: 159 | Code: https://github.com/yoniLc/ECCT</summary>
     <author><name>Yoni Choukroun, Lior Wolf</name></author>
   </entry>
   <entry>
@@ -165,7 +165,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:1911.03038</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="End-to-End Learned Channel Codes &amp; Autoencoders"/>
-    <summary>Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels. Venue: neural information processing systems (2019) | Citations: 201 | Code: https://github.com/yihanjiang/turboae</summary>
+    <summary>Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels. Venue: Advances in Neural Information Processing Systems (2019) | Citations: 201 | Code: https://github.com/yihanjiang/turboae</summary>
     <author><name>Yihan Jiang, Hyeji Kim, Himanshu Asnani, Sreeram Kannan, Sewoong Oh et al.</name></author>
   </entry>
   <entry>

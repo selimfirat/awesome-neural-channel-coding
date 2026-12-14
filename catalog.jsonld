@@ -109,10 +109,10 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 159
       },
-      "url": "https://arxiv.org/abs/2203.14966",
-      "sameAs": "https://arxiv.org/abs/2203.14966",
+      "url": "https://doi.org/10.52202/068431-2804",
+      "sameAs": "https://doi.org/10.52202/068431-2804",
       "identifier": "https://doi.org/10.52202/068431-2804",
-      "publication": "neural information processing systems",
+      "publication": "Advances in Neural Information Processing Systems",
       "codeRepository": "https://github.com/yoniLc/ECCT"
     },
     {
@@ -153,8 +153,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 23
       },
-      "url": "https://doi.org/10.1109/JSAC.2025.3559154",
-      "sameAs": "https://doi.org/10.1109/JSAC.2025.3559154",
+      "url": "https://doi.org/10.1109/jsac.2025.3559154",
+      "sameAs": "https://doi.org/10.1109/jsac.2025.3559154",
       "identifier": "https://doi.org/10.1109/jsac.2025.3559154",
       "publication": "IEEE Journal on Selected Areas in Communications",
       "codeRepository": "https://github.com/iil-postech/mm-ecct"
@@ -197,8 +197,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 14
       },
-      "url": "https://arxiv.org/abs/2401.17188",
-      "sameAs": "https://arxiv.org/abs/2401.17188",
+      "url": "https://doi.org/10.1109/isit57864.2024.10619466",
+      "sameAs": "https://doi.org/10.1109/isit57864.2024.10619466",
       "identifier": "https://doi.org/10.1109/isit57864.2024.10619466",
       "publication": "IEEE International Symposium on Information Theory (ISIT)"
     },
@@ -218,8 +218,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 0
       },
-      "url": "https://arxiv.org/abs/2511.22539",
-      "sameAs": "https://arxiv.org/abs/2511.22539",
+      "url": "https://doi.org/10.1109/tcomm.2026.3717020",
+      "sameAs": "https://doi.org/10.1109/tcomm.2026.3717020",
       "identifier": "https://doi.org/10.1109/tcomm.2026.3717020",
       "publication": "IEEE Transactions on Communications",
       "codeRepository": "https://github.com/smeshk/TransCoder"
@@ -240,8 +240,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 677
       },
-      "url": "https://arxiv.org/abs/1607.04793",
-      "sameAs": "https://arxiv.org/abs/1607.04793",
+      "url": "https://doi.org/10.1109/allerton.2016.7852251",
+      "sameAs": "https://doi.org/10.1109/allerton.2016.7852251",
       "identifier": "https://doi.org/10.1109/allerton.2016.7852251",
       "publication": "Allerton Conference on Communication, Control, and Computing",
       "codeRepository": "https://github.com/paviudes/CorrelatedBPDecoderWithCER"
@@ -262,8 +262,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 668
       },
-      "url": "https://arxiv.org/abs/1706.07043",
-      "sameAs": "https://arxiv.org/abs/1706.07043",
+      "url": "https://doi.org/10.1109/jstsp.2017.2788405",
+      "sameAs": "https://doi.org/10.1109/jstsp.2017.2788405",
       "identifier": "https://doi.org/10.1109/jstsp.2017.2788405",
       "publication": "IEEE Journal of Selected Topics in Signal Processing",
       "codeRepository": "https://github.com/lorenlugosch/neural-min-sum-decoding"
@@ -284,8 +284,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 152
       },
-      "url": "https://arxiv.org/abs/1802.04741",
-      "sameAs": "https://arxiv.org/abs/1802.04741",
+      "url": "https://doi.org/10.1109/isit.2018.8437530",
+      "sameAs": "https://doi.org/10.1109/isit.2018.8437530",
       "identifier": "https://doi.org/10.1109/isit.2018.8437530",
       "publication": "IEEE International Symposium on Information Theory (ISIT)",
       "codeRepository": "https://github.com/jajo2520/Ecc-Sim"
@@ -328,8 +328,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 26
       },
-      "url": "https://arxiv.org/abs/2405.13413",
-      "sameAs": "https://arxiv.org/abs/2405.13413",
+      "url": "https://doi.org/10.1109/jsac.2025.3531553",
+      "sameAs": "https://doi.org/10.1109/jsac.2025.3531553",
       "identifier": "https://doi.org/10.1109/jsac.2025.3531553",
       "publication": "IEEE Journal on Selected Areas in Communications",
       "codeRepository": "https://github.com/ghy1228/LDPC_Error_Floor"
@@ -350,8 +350,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 26
       },
-      "url": "https://arxiv.org/abs/2308.08208",
-      "sameAs": "https://arxiv.org/abs/2308.08208",
+      "url": "https://doi.org/10.1109/access.2025.3539475",
+      "sameAs": "https://doi.org/10.1109/access.2025.3539475",
       "identifier": "https://doi.org/10.1109/access.2025.3539475",
       "publication": "IEEE Access",
       "codeRepository": "https://github.com/kit-cel/Quantum-Neural-BP4-demo"
@@ -375,7 +375,8 @@
       "url": "https://doi.org/10.1109/jsac.2025.3536505",
       "sameAs": "https://doi.org/10.1109/jsac.2025.3536505",
       "identifier": "https://doi.org/10.1109/jsac.2025.3536505",
-      "publication": "IEEE Journal on Selected Areas in Communications"
+      "publication": "IEEE Journal on Selected Areas in Communications",
+      "codeRepository": "https://github.com/lebidan/pcm-opt"
     },
     {
       "@type": "ScholarlyArticle",
@@ -396,7 +397,7 @@
       "url": "https://arxiv.org/abs/1911.03038",
       "sameAs": "https://arxiv.org/abs/1911.03038",
       "identifier": "https://doi.org/10.48550/arxiv.1911.03038",
-      "publication": "neural information processing systems",
+      "publication": "Advances in Neural Information Processing Systems",
       "codeRepository": "https://github.com/yihanjiang/turboae"
     },
     {
@@ -415,8 +416,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 49
       },
-      "url": "https://arxiv.org/abs/2406.19664",
-      "sameAs": "https://arxiv.org/abs/2406.19664",
+      "url": "https://doi.org/10.1109/ojcoms.2024.3472094",
+      "sameAs": "https://doi.org/10.1109/ojcoms.2024.3472094",
       "identifier": "https://doi.org/10.1109/ojcoms.2024.3472094",
       "publication": "IEEE Open Journal of the Communications Society"
     },
@@ -439,7 +440,8 @@
       "url": "https://arxiv.org/abs/2402.08864",
       "sameAs": "https://arxiv.org/abs/2402.08864",
       "identifier": "https://doi.org/10.48550/arxiv.2402.08864",
-      "publication": "International Conference on Machine Learning"
+      "publication": "International Conference on Machine Learning",
+      "codeRepository": "https://github.com/UTAustin-ITML/deep-polar"
     },
     {
       "@type": "ScholarlyArticle",
@@ -460,7 +462,8 @@
       "url": "https://arxiv.org/abs/2405.04050",
       "sameAs": "https://arxiv.org/abs/2405.04050",
       "identifier": "https://doi.org/10.48550/arxiv.2405.04050",
-      "publication": "International Conference on Machine Learning"
+      "publication": "International Conference on Machine Learning",
+      "codeRepository": "https://github.com/yoniLc/E2E_DC_ECCT"
     },
     {
       "@type": "ScholarlyArticle",
@@ -478,8 +481,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 162
       },
-      "url": "https://arxiv.org/abs/1811.07835",
-      "sameAs": "https://arxiv.org/abs/1811.07835",
+      "url": "https://doi.org/10.1103/physrevlett.122.200501",
+      "sameAs": "https://doi.org/10.1103/physrevlett.122.200501",
       "identifier": "https://doi.org/10.1103/physrevlett.122.200501",
       "publication": "Physical Review Letters",
       "codeRepository": "https://github.com/tatsumasaogawa/nbp-qecc-decoders"
@@ -544,8 +547,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 36
       },
-      "url": "https://arxiv.org/abs/2301.11930",
-      "sameAs": "https://arxiv.org/abs/2301.11930",
+      "url": "https://doi.org/10.1609/aaai.v38i1.27756",
+      "sameAs": "https://doi.org/10.1609/aaai.v38i1.27756",
       "identifier": "https://doi.org/10.1609/aaai.v38i1.27756",
       "publication": "Proceedings of the AAAI Conference on Artificial Intelligence",
       "codeRepository": "https://github.com/yoniLc/DQEC"
@@ -566,8 +569,8 @@
         "interactionType": "https://schema.org/CiteAction",
         "userInteractionCount": 31
       },
-      "url": "https://arxiv.org/abs/2509.11370",
-      "sameAs": "https://arxiv.org/abs/2509.11370",
+      "url": "https://doi.org/10.1103/vjn1-mbxl",
+      "sameAs": "https://doi.org/10.1103/vjn1-mbxl",
       "identifier": "https://doi.org/10.1103/vjn1-mbxl",
       "publication": "PRX Intelligence"
     },
@@ -658,6 +661,20 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-7",
+      "name": "yoniLc/E2E_DC_ECCT",
+      "codeRepository": "https://github.com/yoniLc/E2E_DC_ECCT",
+      "url": "https://github.com/yoniLc/E2E_DC_ECCT",
+      "applicationCategory": "Paper Implementations",
+      "description": "Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 20
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-8",
       "name": "iil-postech/crossmpt",
       "codeRepository": "https://github.com/iil-postech/crossmpt",
       "url": "https://github.com/iil-postech/crossmpt",
@@ -671,7 +688,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-8",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-9",
       "name": "iil-postech/mm-ecct",
       "codeRepository": "https://github.com/iil-postech/mm-ecct",
       "url": "https://github.com/iil-postech/mm-ecct",
@@ -685,7 +702,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-9",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-10",
       "name": "ThyLor/Channel-Coding-Project",
       "codeRepository": "https://github.com/ThyLor/Channel-Coding-Project",
       "url": "https://github.com/ThyLor/Channel-Coding-Project",
@@ -699,7 +716,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-10",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-11",
       "name": "yoniLc/DQEC",
       "codeRepository": "https://github.com/yoniLc/DQEC",
       "url": "https://github.com/yoniLc/DQEC",
@@ -713,7 +730,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-11",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-12",
       "name": "mlaetvayn/AECCT",
       "codeRepository": "https://github.com/mlaetvayn/AECCT",
       "url": "https://github.com/mlaetvayn/AECCT",
@@ -727,7 +744,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-12",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-13",
       "name": "smeshk/TransCoder",
       "codeRepository": "https://github.com/smeshk/TransCoder",
       "url": "https://github.com/smeshk/TransCoder",
@@ -741,7 +758,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-13",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-14",
       "name": "QuEraComputing/QRISE_2024",
       "codeRepository": "https://github.com/QuEraComputing/QRISE_2024",
       "url": "https://github.com/QuEraComputing/QRISE_2024",
@@ -755,7 +772,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-14",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-15",
       "name": "paviudes/CorrelatedBPDecoderWithCER",
       "codeRepository": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
       "url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
@@ -769,7 +786,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-15",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-16",
+      "name": "UTAustin-ITML/deep-polar",
+      "codeRepository": "https://github.com/UTAustin-ITML/deep-polar",
+      "url": "https://github.com/UTAustin-ITML/deep-polar",
+      "applicationCategory": "Paper Implementations",
+      "description": "Generalizes polar code kernels into learned nonlinear neural blocks paired with successive cancellation neural decoders.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 1
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-17",
       "name": "jajo2520/Ecc-Sim",
       "codeRepository": "https://github.com/jajo2520/Ecc-Sim",
       "url": "https://github.com/jajo2520/Ecc-Sim",
@@ -783,7 +814,21 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-16",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-18",
+      "name": "lebidan/pcm-opt",
+      "codeRepository": "https://github.com/lebidan/pcm-opt",
+      "url": "https://github.com/lebidan/pcm-opt",
+      "applicationCategory": "Paper Implementations",
+      "description": "Learns generalized belief propagation message weights that decode diverse short binary block codes without code-specific retraining.",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/LikeAction",
+        "userInteractionCount": 0
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-19",
       "name": "tatsumasaogawa/nbp-qecc-decoders",
       "codeRepository": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
       "url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
@@ -797,7 +842,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-17",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-20",
       "name": "NVlabs/sionna",
       "codeRepository": "https://github.com/NVlabs/sionna",
       "url": "https://github.com/NVlabs/sionna",
@@ -811,7 +856,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-18",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-21",
       "name": "ipc-lab/kaira",
       "codeRepository": "https://github.com/ipc-lab/kaira",
       "url": "https://github.com/ipc-lab/kaira",
