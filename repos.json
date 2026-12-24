@@ -96,18 +96,6 @@
     "star_delta": 0
   },
   {
-    "slug": "YuzeHao2023/daily-arxiv-ai4physics",
-    "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4physics",
-    "stars": 16,
-    "stars_human": "16",
-    "category": "Paper Implementations",
-    "paper_key": "arxiv:2601.16123",
-    "paper_name": "FiLM-QEC",
-    "paper_url": "https://doi.org/10.1103/ftdh-t3yg",
-    "description": "Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments.",
-    "star_delta": 0
-  },
-  {
     "slug": "YuzeHao2023/daily-arxiv-ai4cheme",
     "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4cheme",
     "stars": 14,

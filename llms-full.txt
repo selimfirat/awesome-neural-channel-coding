@@ -2,7 +2,7 @@
 
 Repository: https://github.com/selimfirat/awesome-neural-channel-coding
 Last Updated: 2026-12-24
-Counts: 49 papers, 29 open-source repositories
+Counts: 49 papers, 28 open-source repositories
 Topics: neural-channel-coding, error-correcting-codes, channel-coding, transformer-decoding, belief-propagation, ldpc, polar-codes, kaira, awesome-list, machine-learning, research-papers, llms-txt, wireless-communications
 
 Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.
@@ -278,7 +278,6 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Year: 2026 | Venue: Physical Review Research | Citations: 10 | arXiv: 2601.16123 | DOI: 10.1103/ftdh-t3yg | Added: 2026-12-24
 - Paper URL: https://doi.org/10.1103/ftdh-t3yg
 - PDF URL: https://arxiv.org/pdf/2601.16123
-- Code URL: https://github.com/YuzeHao2023/daily-arxiv-ai4physics
 - Summary: Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments.
 
 ### HyperNQ: A Hypergraph Neural Network Decoder for Quantum LDPC Codes
@@ -340,7 +339,6 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - yoniLc/DDECC (yoniLc/DDECC) | Stars: 20 | Category: Paper Implementations | URL: https://github.com/yoniLc/DDECC | Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
 - yoniLc/E2E_DC_ECCT (yoniLc/E2E_DC_ECCT) | Stars: 20 | Category: Paper Implementations | URL: https://github.com/yoniLc/E2E_DC_ECCT | Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes.
 - iil-postech/crossmpt (iil-postech/crossmpt) | Stars: 18 | Category: Paper Implementations | URL: https://github.com/iil-postech/crossmpt | Official implementation of CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes.
-- YuzeHao2023/daily-arxiv-ai4physics (YuzeHao2023/daily-arxiv-ai4physics) | Stars: 16 | Category: Paper Implementations | URL: https://github.com/YuzeHao2023/daily-arxiv-ai4physics | Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments.
 - YuzeHao2023/daily-arxiv-ai4cheme (YuzeHao2023/daily-arxiv-ai4cheme) | Stars: 14 | Category: Paper Implementations | URL: https://github.com/YuzeHao2023/daily-arxiv-ai4cheme | Incorporates Walsh-Hadamard interleaving inside wideband channel autoencoders to spread frequency-selective fading without extra trainable parameters.
 - iil-postech/mm-ecct (iil-postech/mm-ecct) | Stars: 13 | Category: Paper Implementations | URL: https://github.com/iil-postech/mm-ecct | Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
 - alonhelvits/SB-ECC (alonhelvits/SB-ECC) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/alonhelvits/SB-ECC | Applies score-based generative modeling to learn reverse denoising trajectories for decoding arbitrary linear error-correcting codes.

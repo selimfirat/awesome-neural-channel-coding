@@ -996,8 +996,7 @@
       "url": "https://doi.org/10.1103/ftdh-t3yg",
       "sameAs": "https://doi.org/10.1103/ftdh-t3yg",
       "identifier": "https://doi.org/10.1103/ftdh-t3yg",
-      "publication": "Physical Review Research",
-      "codeRepository": "https://github.com/YuzeHao2023/daily-arxiv-ai4physics"
+      "publication": "Physical Review Research"
     },
     {
       "@type": "ScholarlyArticle",
@@ -1266,20 +1265,6 @@
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-9",
-      "name": "YuzeHao2023/daily-arxiv-ai4physics",
-      "codeRepository": "https://github.com/YuzeHao2023/daily-arxiv-ai4physics",
-      "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4physics",
-      "applicationCategory": "Paper Implementations",
-      "description": "Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments.",
-      "interactionStatistic": {
-        "@type": "InteractionCounter",
-        "interactionType": "https://schema.org/LikeAction",
-        "userInteractionCount": 16
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-10",
       "name": "YuzeHao2023/daily-arxiv-ai4cheme",
       "codeRepository": "https://github.com/YuzeHao2023/daily-arxiv-ai4cheme",
       "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4cheme",
@@ -1293,7 +1278,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-11",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-10",
       "name": "iil-postech/mm-ecct",
       "codeRepository": "https://github.com/iil-postech/mm-ecct",
       "url": "https://github.com/iil-postech/mm-ecct",
@@ -1307,7 +1292,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-12",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-11",
       "name": "alonhelvits/SB-ECC",
       "codeRepository": "https://github.com/alonhelvits/SB-ECC",
       "url": "https://github.com/alonhelvits/SB-ECC",
@@ -1321,7 +1306,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-13",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-12",
       "name": "ThyLor/Channel-Coding-Project",
       "codeRepository": "https://github.com/ThyLor/Channel-Coding-Project",
       "url": "https://github.com/ThyLor/Channel-Coding-Project",
@@ -1335,7 +1320,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-14",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-13",
       "name": "yoniLc/DQEC",
       "codeRepository": "https://github.com/yoniLc/DQEC",
       "url": "https://github.com/yoniLc/DQEC",
@@ -1349,7 +1334,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-15",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-14",
       "name": "mlaetvayn/AECCT",
       "codeRepository": "https://github.com/mlaetvayn/AECCT",
       "url": "https://github.com/mlaetvayn/AECCT",
@@ -1363,7 +1348,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-16",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-15",
       "name": "smeshk/TransCoder",
       "codeRepository": "https://github.com/smeshk/TransCoder",
       "url": "https://github.com/smeshk/TransCoder",
@@ -1377,7 +1362,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-17",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-16",
       "name": "QuEraComputing/QRISE_2024",
       "codeRepository": "https://github.com/QuEraComputing/QRISE_2024",
       "url": "https://github.com/QuEraComputing/QRISE_2024",
@@ -1391,7 +1376,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-18",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-17",
       "name": "jiyunyoung/CIDER",
       "codeRepository": "https://github.com/jiyunyoung/CIDER",
       "url": "https://github.com/jiyunyoung/CIDER",
@@ -1405,7 +1390,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-19",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-18",
       "name": "paviudes/CorrelatedBPDecoderWithCER",
       "codeRepository": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
       "url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
@@ -1419,7 +1404,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-20",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-19",
       "name": "teddytennant/paper-reimplementations",
       "codeRepository": "https://github.com/teddytennant/paper-reimplementations",
       "url": "https://github.com/teddytennant/paper-reimplementations",
@@ -1433,7 +1418,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-21",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-20",
       "name": "hongyehu/Neural_Triage_Decoder",
       "codeRepository": "https://github.com/hongyehu/Neural_Triage_Decoder",
       "url": "https://github.com/hongyehu/Neural_Triage_Decoder",
@@ -1447,7 +1432,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-22",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-21",
       "name": "UTAustin-ITML/deep-polar",
       "codeRepository": "https://github.com/UTAustin-ITML/deep-polar",
       "url": "https://github.com/UTAustin-ITML/deep-polar",
@@ -1461,7 +1446,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-23",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-22",
       "name": "jajo2520/Ecc-Sim",
       "codeRepository": "https://github.com/jajo2520/Ecc-Sim",
       "url": "https://github.com/jajo2520/Ecc-Sim",
@@ -1475,7 +1460,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-24",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-23",
       "name": "lebidan/pcm-opt",
       "codeRepository": "https://github.com/lebidan/pcm-opt",
       "url": "https://github.com/lebidan/pcm-opt",
@@ -1489,7 +1474,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-25",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-24",
       "name": "selimfirat/code-evolve",
       "codeRepository": "https://github.com/selimfirat/code-evolve",
       "url": "https://github.com/selimfirat/code-evolve",
@@ -1503,7 +1488,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-26",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-25",
       "name": "tatsumasaogawa/nbp-qecc-decoders",
       "codeRepository": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
       "url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
@@ -1517,7 +1502,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-27",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-26",
       "name": "zivaharoni/conditional-diffusion-ecc",
       "codeRepository": "https://github.com/zivaharoni/conditional-diffusion-ecc",
       "url": "https://github.com/zivaharoni/conditional-diffusion-ecc",
@@ -1531,7 +1516,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-28",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-27",
       "name": "NVlabs/sionna",
       "codeRepository": "https://github.com/NVlabs/sionna",
       "url": "https://github.com/NVlabs/sionna",
@@ -1545,7 +1530,7 @@
     },
     {
       "@type": "SoftwareSourceCode",
-      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-29",
+      "@id": "https://github.com/selimfirat/awesome-neural-channel-coding#repo-28",
       "name": "ipc-lab/kaira",
       "codeRepository": "https://github.com/ipc-lab/kaira",
       "url": "https://github.com/ipc-lab/kaira",

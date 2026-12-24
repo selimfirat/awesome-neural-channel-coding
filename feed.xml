@@ -5,14 +5,14 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-neural-channel-coding" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-neural-channel-coding/feed.xml</id>
-  <updated>2026-12-24T21:51:02Z</updated>
+  <updated>2026-12-24T22:15:34Z</updated>
   <entry>
     <title>Calibration-conditioned featurewise linear modulation decoders for low-latency decoding of quantum error correction evaluated on IBM repetition-code experiments</title>
     <link href="https://doi.org/10.1103/ftdh-t3yg" rel="alternate"/>
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2601.16123</id>
     <updated>2026-12-24T00:00:00Z</updated>
     <category term="Diffusion &amp; Quantum Neural Decoders"/>
-    <summary>Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments. Venue: Physical Review Research (2026) | Citations: 10 | Code: https://github.com/YuzeHao2023/daily-arxiv-ai4physics</summary>
+    <summary>Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments. Venue: Physical Review Research (2026) | Citations: 10</summary>
     <author><name>Samuel Stein, Shuwen Kan, Chenxu Liu, Adrian Harkness, Sean R. Garner et al.</name></author>
   </entry>
   <entry>
