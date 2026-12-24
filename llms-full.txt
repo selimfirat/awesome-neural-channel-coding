@@ -1,8 +1,8 @@
 # Awesome Neural Channel Coding (Complete Machine-Readable Digest)
 
 Repository: https://github.com/selimfirat/awesome-neural-channel-coding
-Last Updated: 2026-12-14
-Counts: 22 papers, 21 open-source repositories
+Last Updated: 2026-12-24
+Counts: 49 papers, 29 open-source repositories
 Topics: neural-channel-coding, error-correcting-codes, channel-coding, transformer-decoding, belief-propagation, ldpc, polar-codes, kaira, awesome-list, machine-learning, research-papers, llms-txt, wireless-communications
 
 Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes.
@@ -10,14 +10,14 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 ## Transformer & Attention-Based Decoders
 
 ### Error Correction Code Transformer
-- Year: 2022 | Venue: Advances in Neural Information Processing Systems | Citations: 159 | arXiv: 2203.14966 | DOI: 10.52202/068431-2804 | Added: 2026-12-14
+- Year: 2022 | Venue: Advances in Neural Information Processing Systems | Citations: 162 | arXiv: 2203.14966 | DOI: 10.52202/068431-2804 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.52202/068431-2804
 - PDF URL: https://arxiv.org/pdf/2203.14966
 - Code URL: https://github.com/yoniLc/ECCT
 - Summary: Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.
 
 ### CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes
-- Year: 2025 | Venue: International Conference on Learning Representations | Citations: 46 | arXiv: 2405.01033 | DOI: 10.48550/arxiv.2405.01033 | Added: 2026-12-14
+- Year: 2025 | Venue: International Conference on Learning Representations | Citations: 48 | arXiv: 2405.01033 | DOI: 10.48550/arxiv.2405.01033 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2405.01033
 - PDF URL: https://arxiv.org/pdf/2405.01033
 - Code URL: https://github.com/iil-postech/crossmpt
@@ -30,7 +30,7 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Summary: Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
 
 ### Accelerating Error Correction Code Transformers
-- Year: 2024 | Venue: arXiv | Citations: 20 | arXiv: 2410.05911 | DOI: 10.48550/arxiv.2410.05911 | Added: 2026-12-14
+- Year: 2024 | Venue: arXiv | Citations: 21 | arXiv: 2410.05911 | DOI: 10.48550/arxiv.2410.05911 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2410.05911
 - PDF URL: https://arxiv.org/pdf/2410.05911
 - Code URL: https://github.com/mlaetvayn/AECCT
@@ -42,6 +42,55 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - PDF URL: https://arxiv.org/pdf/2401.17188
 - Summary: Uses a transformer policy to construct rate-compatible nested polar code sequences optimized for successive cancellation list decoding.
 
+### Interplay Between Belief Propagation and Transformer: Differential-Attention Message Passing Transformer
+- Year: 2025 | Venue: IEEE International Symposium on Information Theory (ISIT) | Citations: 8 | arXiv: 2509.15637 | DOI: 10.1109/isit63088.2025.11195462 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/isit63088.2025.11195462
+- PDF URL: https://arxiv.org/pdf/2509.15637
+- Summary: Combines belief propagation message passing with differential attention inside a transformer decoder to suppress attention noise on linear block codes.
+
+### Unified Error Correction Code Transformer With Low Complexity
+- Year: 2026 | Venue: IEEE Internet of Things Journal | Citations: 5 | arXiv: 2410.03364 | DOI: 10.1109/jiot.2026.3658549 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/jiot.2026.3658549
+- PDF URL: https://arxiv.org/pdf/2410.03364
+- Summary: Unifies error-correction code transformer decoding across multiple linear block codes while cutting self-attention complexity for low-power edge receivers.
+
+### Latent-Attention-Based Transformer for Near ML Polar Decoding in Short-Code Regime
+- Year: 2026 | Venue: IEEE Transactions on Machine Learning in Communications and Networking | Citations: 2 | arXiv: 2507.14951 | DOI: 10.1109/tmlcn.2026.3656874 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/tmlcn.2026.3656874
+- PDF URL: https://arxiv.org/pdf/2507.14951
+- Summary: Compresses key-value representations through latent attention in a transformer channel decoder to reach near-maximum-likelihood performance on short polar codes.
+
+### Scalable Mamba-Based Message-Passing Neural Decoder for Error-Correcting Codes
+- Year: 2026 | Venue: arXiv | Citations: 1 | arXiv: 2605.10681 | DOI: 10.48550/arxiv.2605.10681 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2605.10681
+- PDF URL: https://arxiv.org/pdf/2605.10681
+- Code URL: https://github.com/selimfirat/code-evolve
+- Summary: Replaces quadratic self-attention with selective state-space Mamba layers structured along factor-graph message passing for scalable linear-code decoding.
+
+### A Transformer Decoder with Tanner Graph-based Positional Encoding
+- Year: 2026 | Venue: International Conference on Communications | Citations: 0 | DOI: 10.1109/icc59461.2026.11587834 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/icc59461.2026.11587834
+- Summary: Injects Tanner-graph structural distances as positional encodings into a transformer decoder to improve generalization across parity-check matrices.
+
+### Error Correction Code Residual Transformer
+- Year: 2026 | Venue: IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) | Citations: 0 | DOI: 10.1109/pimrc69400.2026.11711881 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/pimrc69400.2026.11711881
+- Summary: Introduces residual transformer skip pathways across syndrome-conditioned decoding layers to accelerate convergence and lower bit error rates.
+
+### MaskCode: Mask Transformer for Feedback-Assisted Coding With Linear Block Codes
+- Year: 2026 | Venue: arXiv | Citations: 0 | arXiv: 2609.00715 | DOI: 10.48550/arxiv.2609.00715 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2609.00715
+- PDF URL: https://arxiv.org/pdf/2609.00715
+- Code URL: https://github.com/teddytennant/paper-reimplementations
+- Summary: Applies a masked transformer architecture to feedback-assisted coding over linear block codes under noisy forward and feedback channels.
+
+### Recurrence Strikes Back: Efficient Neural Decoding Beyond Transformers
+- Year: 2026 | Venue: arXiv | Citations: 0 | arXiv: 2612.00301 | DOI: 10.48550/arxiv.2612.00301 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2612.00301
+- PDF URL: https://arxiv.org/pdf/2612.00301
+- Code URL: https://github.com/selimfirat/code-evolve
+- Summary: Demonstrates that modern recurrent neural decoders match transformer error-rate performance on channel codes at substantially lower inference latency and memory.
+
 ### TransCoder: A Transformer-Based Neural-Enhancement Framework for Channel Codes
 - Year: 2026 | Venue: IEEE Transactions on Communications | Citations: 0 | arXiv: 2511.22539 | DOI: 10.1109/tcomm.2026.3717020 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/tcomm.2026.3717020
@@ -49,35 +98,47 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Code URL: https://github.com/smeshk/TransCoder
 - Summary: Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes.
 
+### Transformer-based Convolutional Codes Decoder
+- Year: 2026 | Venue: International Joint Conference on Artificial Intelligence | Citations: 0 | DOI: 10.24963/ijcai.2026/485 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.24963/ijcai.2026/485
+- Summary: Adapts masked transformer self-attention to decode convolutional channel codes without relying on sequential Viterbi trellis search.
+
 ## Neural Belief Propagation & Factor-Graph Decoders
 
 ### Learning to decode linear codes using deep learning
-- Year: 2016 | Venue: Allerton Conference on Communication, Control, and Computing | Citations: 677 | arXiv: 1607.04793 | DOI: 10.1109/allerton.2016.7852251 | Added: 2026-12-14
+- Year: 2016 | Venue: Allerton Conference on Communication, Control, and Computing | Citations: 690 | arXiv: 1607.04793 | DOI: 10.1109/allerton.2016.7852251 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/allerton.2016.7852251
 - PDF URL: https://arxiv.org/pdf/1607.04793
 - Code URL: https://github.com/paviudes/CorrelatedBPDecoderWithCER
 - Summary: Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.
 
 ### Deep Learning Methods for Improved Decoding of Linear Codes
-- Year: 2018 | Venue: IEEE Journal of Selected Topics in Signal Processing | Citations: 668 | arXiv: 1706.07043 | DOI: 10.1109/jstsp.2017.2788405 | Added: 2026-12-14
+- Year: 2018 | Venue: IEEE Journal of Selected Topics in Signal Processing | Citations: 676 | arXiv: 1706.07043 | DOI: 10.1109/jstsp.2017.2788405 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/jstsp.2017.2788405
 - PDF URL: https://arxiv.org/pdf/1706.07043
 - Code URL: https://github.com/lorenlugosch/neural-min-sum-decoding
 - Summary: Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
 
 ### Deep Learning for Decoding of Linear Codes - A Syndrome-Based Approach
-- Year: 2018 | Venue: IEEE International Symposium on Information Theory (ISIT) | Citations: 152 | arXiv: 1802.04741 | DOI: 10.1109/isit.2018.8437530 | Added: 2026-12-14
+- Year: 2018 | Venue: IEEE International Symposium on Information Theory (ISIT) | Citations: 153 | arXiv: 1802.04741 | DOI: 10.1109/isit.2018.8437530 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/isit.2018.8437530
 - PDF URL: https://arxiv.org/pdf/1802.04741
 - Code URL: https://github.com/jajo2520/Ecc-Sim
 - Summary: Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
 
 ### Neural Enhanced Belief Propagation on Factor Graphs
-- Year: 2020 | Venue: International Conference on Artificial Intelligence and Statistics | Citations: 132 | arXiv: 2003.01998 | DOI: 10.48550/arxiv.2003.01998 | Added: 2026-12-14
+- Year: 2020 | Venue: International Conference on Artificial Intelligence and Statistics | Citations: 134 | arXiv: 2003.01998 | DOI: 10.48550/arxiv.2003.01998 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2003.01998
 - PDF URL: https://arxiv.org/pdf/2003.01998
 - Code URL: https://github.com/ThyLor/Channel-Coding-Project
 - Summary: Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
+
+### Quaternary Neural Belief Propagation Decoding of Quantum LDPC Codes With Overcomplete Check Matrices
+- Year: 2025 | Venue: IEEE Access | Citations: 29 | arXiv: 2308.08208 | DOI: 10.1109/access.2025.3539475 | Added: 2026-12-14
+- Paper URL: https://doi.org/10.1109/access.2025.3539475
+- PDF URL: https://arxiv.org/pdf/2308.08208
+- Code URL: https://github.com/kit-cel/Quantum-Neural-BP4-demo
+- Summary: Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.
 
 ### Boosted Neural Decoders: Achieving Extreme Reliability of LDPC Codes for 6G Networks
 - Year: 2025 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 26 | arXiv: 2405.13413 | DOI: 10.1109/jsac.2025.3531553 | Added: 2026-12-14
@@ -86,23 +147,44 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Code URL: https://github.com/ghy1228/LDPC_Error_Floor
 - Summary: Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes.
 
-### Quaternary Neural Belief Propagation Decoding of Quantum LDPC Codes With Overcomplete Check Matrices
-- Year: 2025 | Venue: IEEE Access | Citations: 26 | arXiv: 2308.08208 | DOI: 10.1109/access.2025.3539475 | Added: 2026-12-14
-- Paper URL: https://doi.org/10.1109/access.2025.3539475
-- PDF URL: https://arxiv.org/pdf/2308.08208
-- Code URL: https://github.com/kit-cel/Quantum-Neural-BP4-demo
-- Summary: Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.
-
 ### Toward Universal Belief Propagation Decoding for Short Binary Block Codes
 - Year: 2025 | Venue: IEEE Journal on Selected Areas in Communications | Citations: 19 | DOI: 10.1109/jsac.2025.3536505 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1109/jsac.2025.3536505
 - Code URL: https://github.com/lebidan/pcm-opt
 - Summary: Learns generalized belief propagation message weights that decode diverse short binary block codes without code-specific retraining.
 
+### Learning to Decode: Graph Attention Network-Gated Recurrent Unit as Channel Decoder
+- Year: 2026 | Venue: IEEE Wireless Communications Letters | Citations: 2 | DOI: 10.1109/lwc.2026.3688747 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/lwc.2026.3688747
+- Summary: Pairs graph attention message aggregation with gated recurrent state updates on factor graphs to decode short linear block codes.
+
+### Neural Rate-Adaptive LDPC Decoding for the Slepian-Wolf Problem
+- Year: 2026 | Venue: IEEE Open Journal of Signal Processing | Citations: 1 | DOI: 10.1109/ojsp.2026.3684426 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/ojsp.2026.3684426
+- Summary: Trains rate-adaptive neural LDPC belief-propagation decoders for distributed Slepian-Wolf source compression with side information.
+
+### BeliefFlow: Continuous-Time BP-Structured Neural Decoding for LDPC Codes
+- Year: 2026 | Venue: arXiv | Citations: 0 | arXiv: 2612.30168 | DOI: 10.48550/arxiv.2612.30168 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2612.30168
+- PDF URL: https://arxiv.org/pdf/2612.30168
+- Summary: Formulates neural LDPC decoding as a continuous-time dynamical system structured around belief propagation updates on the code Tanner graph.
+
+### CSI-Agnostic End-to-End Neural Decoding of LDPC Codes under Synchronization Errors
+- Year: 2026 | Venue: arXiv | Citations: 0 | arXiv: 2611.30037 | DOI: 10.48550/arxiv.2611.30037 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2611.30037
+- PDF URL: https://arxiv.org/pdf/2611.30037
+- Summary: Performs CSI-agnostic neural LDPC decoding directly from received samples corrupted by timing and synchronization errors.
+
+### Learning to Decode Linear Codes with Generalized Belief Propagation Network
+- Year: 2026 | Venue: arXiv | Citations: 0 | arXiv: 2611.06874 | DOI: 10.48550/arxiv.2611.06874 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2611.06874
+- PDF URL: https://arxiv.org/pdf/2611.06874
+- Summary: Unrolls generalized belief propagation over region graphs into a trainable neural network to mitigate short-cycle degradation in linear block codes.
+
 ## End-to-End Learned Channel Codes & Autoencoders
 
 ### Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels
-- Year: 2019 | Venue: Advances in Neural Information Processing Systems | Citations: 201 | arXiv: 1911.03038 | DOI: 10.48550/arxiv.1911.03038 | Added: 2026-12-14
+- Year: 2019 | Venue: Advances in Neural Information Processing Systems | Citations: 203 | arXiv: 1911.03038 | DOI: 10.48550/arxiv.1911.03038 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/1911.03038
 - PDF URL: https://arxiv.org/pdf/1911.03038
 - Code URL: https://github.com/yihanjiang/turboae
@@ -122,51 +204,133 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - Summary: Generalizes polar code kernels into learned nonlinear neural blocks paired with successive cancellation neural decoders.
 
 ### Learning Linear Block Error Correction Codes
-- Year: 2024 | Venue: International Conference on Machine Learning | Citations: 20 | arXiv: 2405.04050 | DOI: 10.48550/arxiv.2405.04050 | Added: 2026-12-14
+- Year: 2024 | Venue: International Conference on Machine Learning | Citations: 21 | arXiv: 2405.04050 | DOI: 10.48550/arxiv.2405.04050 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2405.04050
 - PDF URL: https://arxiv.org/pdf/2405.04050
 - Code URL: https://github.com/yoniLc/E2E_DC_ECCT
 - Summary: Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes.
 
+### Disturbance-based Discretization, Differentiable IDS Channel, and an IDS-Correcting Code for DNA-based Storage
+- Year: 2026 | Venue: Proceedings of the AAAI Conference on Artificial Intelligence | Citations: 3 | arXiv: 2407.18929 | DOI: 10.1609/aaai.v40i26.39289 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1609/aaai.v40i26.39289
+- PDF URL: https://arxiv.org/pdf/2407.18929
+- Summary: Trains an end-to-end neural error-correcting code through a differentiable insertion-deletion-substitution channel model for DNA storage.
+
+### Improving DeepPolar Neural Codes via Reliability-Weighted FER-Centric Loss Functions
+- Year: 2026 | Venue: IEEE Communications Letters | Citations: 3 | DOI: 10.1109/lcomm.2026.3653871 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/lcomm.2026.3653871
+- Summary: Introduces reliability-weighted frame-error-rate loss functions that sharpen DeepPolar neural encoder-decoder training in the low-FER regime.
+
+### ASWE: Adaptive Small-World Encoder for Efficient Channel Coding
+- Year: 2026 | Venue: IEEE International Conference on Acoustics Speech and Signal Processing | Citations: 1 | DOI: 10.1109/icassp55912.2026.11464671 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/icassp55912.2026.11464671
+- Summary: Constructs an adaptive small-world neural encoder topology that balances coding gain against parameter and compute efficiency.
+
+### Efficient Channel Autoencoders for Wideband Communications leveraging Walsh-Hadamard Interleaving
+- Year: 2026 | Venue: IEEE Transactions on Machine Learning in Communications and Networking | Citations: 1 | arXiv: 2601.11407 | DOI: 10.1109/tmlcn.2026.3765424 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/tmlcn.2026.3765424
+- PDF URL: https://arxiv.org/pdf/2601.11407
+- Code URL: https://github.com/YuzeHao2023/daily-arxiv-ai4cheme
+- Summary: Incorporates Walsh-Hadamard interleaving inside wideband channel autoencoders to spread frequency-selective fading without extra trainable parameters.
+
+### Learning Codes and Decoders Simultaneously: A Cross-Attention Transformer Approach
+- Year: 2026 | Venue: IEEE Wireless Communications and Networking Conference | Citations: 0 | DOI: 10.1109/wcnc65185.2026.11555469 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/wcnc65185.2026.11555469
+- Summary: Jointly optimizes a neural channel encoder and cross-attention transformer decoder end-to-end to learn structured block codes directly from channel noise.
+
 ## Diffusion & Quantum Neural Decoders
 
 ### Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes
-- Year: 2019 | Venue: Physical Review Letters | Citations: 162 | arXiv: 1811.07835 | DOI: 10.1103/physrevlett.122.200501 | Added: 2026-12-14
+- Year: 2019 | Venue: Physical Review Letters | Citations: 168 | arXiv: 1811.07835 | DOI: 10.1103/physrevlett.122.200501 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1103/physrevlett.122.200501
 - PDF URL: https://arxiv.org/pdf/1811.07835
 - Code URL: https://github.com/tatsumasaogawa/nbp-qecc-decoders
 - Summary: Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.
 
 ### Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers
-- Year: 2023 | Venue: arXiv | Citations: 51 | arXiv: 2311.16082 | DOI: 10.48550/arxiv.2311.16082 | Added: 2026-12-14
+- Year: 2023 | Venue: arXiv | Citations: 53 | arXiv: 2311.16082 | DOI: 10.48550/arxiv.2311.16082 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2311.16082
 - PDF URL: https://arxiv.org/pdf/2311.16082
 - Code URL: https://github.com/QuEraComputing/QRISE_2024
 - Summary: Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
 
 ### Denoising Diffusion Error Correction Codes
-- Year: 2023 | Venue: International Conference on Learning Representations | Citations: 49 | arXiv: 2209.13533 | DOI: 10.48550/arxiv.2209.13533 | Added: 2026-12-14
+- Year: 2023 | Venue: International Conference on Learning Representations | Citations: 50 | arXiv: 2209.13533 | DOI: 10.48550/arxiv.2209.13533 | Added: 2026-12-14
 - Paper URL: https://arxiv.org/abs/2209.13533
 - PDF URL: https://arxiv.org/pdf/2209.13533
 - Code URL: https://github.com/yoniLc/DDECC
 - Summary: Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
 
 ### Deep Quantum Error Correction
-- Year: 2024 | Venue: Proceedings of the AAAI Conference on Artificial Intelligence | Citations: 36 | arXiv: 2301.11930 | DOI: 10.1609/aaai.v38i1.27756 | Added: 2026-12-14
+- Year: 2024 | Venue: Proceedings of the AAAI Conference on Artificial Intelligence | Citations: 38 | arXiv: 2301.11930 | DOI: 10.1609/aaai.v38i1.27756 | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1609/aaai.v38i1.27756
 - PDF URL: https://arxiv.org/pdf/2301.11930
 - Code URL: https://github.com/yoniLc/DQEC
 - Summary: Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes.
 
 ### Neural Decoders for Universal Quantum Algorithms
-- Year: 2026 | Venue: PRX Intelligence | Citations: 31 | arXiv: 2509.11370 | DOI: 10.1103/vjn1-mbxl | Added: 2026-12-14
+- Year: 2026 | Venue: PRX Intelligence | Citations: 34 | arXiv: 2509.11370 | DOI: 10.1103/vjn1-mbxl | Added: 2026-12-14
 - Paper URL: https://doi.org/10.1103/vjn1-mbxl
 - PDF URL: https://arxiv.org/pdf/2509.11370
 - Summary: Trains neural decoders to handle correlated circuit-level errors during non-Clifford and universal fault-tolerant quantum operations.
 
+### Calibration-conditioned featurewise linear modulation decoders for low-latency decoding of quantum error correction evaluated on IBM repetition-code experiments
+- Year: 2026 | Venue: Physical Review Research | Citations: 10 | arXiv: 2601.16123 | DOI: 10.1103/ftdh-t3yg | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1103/ftdh-t3yg
+- PDF URL: https://arxiv.org/pdf/2601.16123
+- Code URL: https://github.com/YuzeHao2023/daily-arxiv-ai4physics
+- Summary: Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments.
+
+### HyperNQ: A Hypergraph Neural Network Decoder for Quantum LDPC Codes
+- Year: 2026 | Venue: International Conference on Communications | Citations: 7 | arXiv: 2511.01741 | DOI: 10.1109/icc59461.2026.11587226 | Added: 2026-12-24
+- Paper URL: https://doi.org/10.1109/icc59461.2026.11587226
+- PDF URL: https://arxiv.org/pdf/2511.01741
+- Summary: Models multi-qubit stabilizer checks directly as hyperedges in a hypergraph neural network decoder for quantum LDPC codes.
+
+### Score Based Error Correcting Code Decoder
+- Year: 2026 | Venue: International Conference on Machine Learning | Citations: 4 | arXiv: 2605.28358 | DOI: 10.48550/arxiv.2605.28358 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2605.28358
+- PDF URL: https://arxiv.org/pdf/2605.28358
+- Code URL: https://github.com/alonhelvits/SB-ECC
+- Summary: Applies score-based generative modeling to learn reverse denoising trajectories for decoding arbitrary linear error-correcting codes.
+
+### Fast and accurate neural triage decoding of ultra-high-rate quantum LDPC codes
+- Year: 2026 | Venue: arXiv | Citations: 2 | arXiv: 2610.40490 | DOI: 10.48550/arxiv.2610.40490 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2610.40490
+- PDF URL: https://arxiv.org/pdf/2610.40490
+- Code URL: https://github.com/hongyehu/Neural_Triage_Decoder
+- Summary: Uses a fast neural triage decoder to resolve easy syndromes immediately and route only hard syndromes to heavier fallback decoders on ultra-high-rate quantum LDPC codes.
+
+### Neural Belief-Matching Decoding for Topological Quantum Error Correction Codes
+- Year: 2026 | Venue: elib (German Aerospace Center) | Citations: 1 | arXiv: 2603.21730 | DOI: 10.48550/arxiv.2603.21730 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2603.21730
+- PDF URL: https://arxiv.org/pdf/2603.21730
+- Code URL: https://github.com/kit-cel/Quantum-Neural-BP4-demo
+- Summary: Integrates learned neural belief propagation reweighting with minimum-weight matching for topological quantum error correction decoding.
+
+### Structured Masked Diffusion for Shared-Codebook Unsourced Random Access Decoding
+- Year: 2026 | Venue: arXiv | Citations: 1 | arXiv: 2605.26580 | DOI: 10.48550/arxiv.2605.26580 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2605.26580
+- PDF URL: https://arxiv.org/pdf/2605.26580
+- Code URL: https://github.com/jiyunyoung/CIDER
+- Summary: Uses structured masked diffusion decoding to jointly recover active codewords in shared-codebook unsourced random access channels.
+
+### Beam Search for Error-Correcting Codes via Conditional Diffusion
+- Year: 2026 | Venue: arXiv | Citations: 0 | arXiv: 2610.32807 | DOI: 10.48550/arxiv.2610.32807 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2610.32807
+- PDF URL: https://arxiv.org/pdf/2610.32807
+- Code URL: https://github.com/zivaharoni/conditional-diffusion-ecc
+- Summary: Combines conditional diffusion models with beam search over codeword trajectories to improve block error rates on linear error-correcting codes.
+
+### Certified Adaptive List Decoding for Error-Correcting Codes
+- Year: 2026 | Venue: arXiv | Citations: 0 | arXiv: 2610.27805 | DOI: 10.48550/arxiv.2610.27805 | Added: 2026-12-24
+- Paper URL: https://arxiv.org/abs/2610.27805
+- PDF URL: https://arxiv.org/pdf/2610.27805
+- Summary: Adapts list size dynamically in neural and diffusion-based channel decoders using certified stopping criteria to cut average decoding latency.
+
 ## Open-Source Repositories
 
-- NVlabs/sionna (NVlabs/sionna) | Stars: 1752 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/NVlabs/sionna | GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
+- NVlabs/sionna (NVlabs/sionna) | Stars: 1776 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/NVlabs/sionna | GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
 - yihanjiang/turboae (yihanjiang/turboae) | Stars: 113 | Category: Paper Implementations | URL: https://github.com/yihanjiang/turboae | Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes.
 - ipc-lab/kaira (ipc-lab/kaira) | Stars: 64 | Category: Simulation Toolkits & Frameworks | URL: https://github.com/ipc-lab/kaira | PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
 - yoniLc/ECCT (yoniLc/ECCT) | Stars: 62 | Category: Paper Implementations | URL: https://github.com/yoniLc/ECCT | Official implementation of the Error Correction Code Transformer (NeurIPS 2022).
@@ -176,17 +340,25 @@ Curated research papers, benchmarks, and open-source repositories on neural and 
 - yoniLc/DDECC (yoniLc/DDECC) | Stars: 20 | Category: Paper Implementations | URL: https://github.com/yoniLc/DDECC | Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
 - yoniLc/E2E_DC_ECCT (yoniLc/E2E_DC_ECCT) | Stars: 20 | Category: Paper Implementations | URL: https://github.com/yoniLc/E2E_DC_ECCT | Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes.
 - iil-postech/crossmpt (iil-postech/crossmpt) | Stars: 18 | Category: Paper Implementations | URL: https://github.com/iil-postech/crossmpt | Official implementation of CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes.
+- YuzeHao2023/daily-arxiv-ai4physics (YuzeHao2023/daily-arxiv-ai4physics) | Stars: 16 | Category: Paper Implementations | URL: https://github.com/YuzeHao2023/daily-arxiv-ai4physics | Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments.
+- YuzeHao2023/daily-arxiv-ai4cheme (YuzeHao2023/daily-arxiv-ai4cheme) | Stars: 14 | Category: Paper Implementations | URL: https://github.com/YuzeHao2023/daily-arxiv-ai4cheme | Incorporates Walsh-Hadamard interleaving inside wideband channel autoencoders to spread frequency-selective fading without extra trainable parameters.
 - iil-postech/mm-ecct (iil-postech/mm-ecct) | Stars: 13 | Category: Paper Implementations | URL: https://github.com/iil-postech/mm-ecct | Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.
+- alonhelvits/SB-ECC (alonhelvits/SB-ECC) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/alonhelvits/SB-ECC | Applies score-based generative modeling to learn reverse denoising trajectories for decoding arbitrary linear error-correcting codes.
 - ThyLor/Channel-Coding-Project (ThyLor/Channel-Coding-Project) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/ThyLor/Channel-Coding-Project | Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
 - yoniLc/DQEC (yoniLc/DQEC) | Stars: 7 | Category: Paper Implementations | URL: https://github.com/yoniLc/DQEC | Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes.
 - mlaetvayn/AECCT (mlaetvayn/AECCT) | Stars: 6 | Category: Paper Implementations | URL: https://github.com/mlaetvayn/AECCT | Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER.
 - smeshk/TransCoder (smeshk/TransCoder) | Stars: 6 | Category: Paper Implementations | URL: https://github.com/smeshk/TransCoder | Introduces a Transformer-based neural enhancement framework that improves decoding performance across standard channel codes.
 - QuEraComputing/QRISE_2024 (QuEraComputing/QRISE_2024) | Stars: 5 | Category: Paper Implementations | URL: https://github.com/QuEraComputing/QRISE_2024 | Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
+- jiyunyoung/CIDER (jiyunyoung/CIDER) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/jiyunyoung/CIDER | Uses structured masked diffusion decoding to jointly recover active codewords in shared-codebook unsourced random access channels.
 - paviudes/CorrelatedBPDecoderWithCER (paviudes/CorrelatedBPDecoderWithCER) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/paviudes/CorrelatedBPDecoderWithCER | Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.
+- teddytennant/paper-reimplementations (teddytennant/paper-reimplementations) | Stars: 2 | Category: Paper Implementations | URL: https://github.com/teddytennant/paper-reimplementations | Applies a masked transformer architecture to feedback-assisted coding over linear block codes under noisy forward and feedback channels.
+- hongyehu/Neural_Triage_Decoder (hongyehu/Neural_Triage_Decoder) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/hongyehu/Neural_Triage_Decoder | Uses a fast neural triage decoder to resolve easy syndromes immediately and route only hard syndromes to heavier fallback decoders on ultra-high-rate quantum LDPC codes.
 - UTAustin-ITML/deep-polar (UTAustin-ITML/deep-polar) | Stars: 1 | Category: Paper Implementations | URL: https://github.com/UTAustin-ITML/deep-polar | Generalizes polar code kernels into learned nonlinear neural blocks paired with successive cancellation neural decoders.
 - jajo2520/Ecc-Sim (jajo2520/Ecc-Sim) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/jajo2520/Ecc-Sim | Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
 - lebidan/pcm-opt (lebidan/pcm-opt) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/lebidan/pcm-opt | Learns generalized belief propagation message weights that decode diverse short binary block codes without code-specific retraining.
+- selimfirat/code-evolve (selimfirat/code-evolve) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/selimfirat/code-evolve | Replaces quadratic self-attention with selective state-space Mamba layers structured along factor-graph message passing for scalable linear-code decoding.
 - tatsumasaogawa/nbp-qecc-decoders (tatsumasaogawa/nbp-qecc-decoders) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/tatsumasaogawa/nbp-qecc-decoders | Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.
+- zivaharoni/conditional-diffusion-ecc (zivaharoni/conditional-diffusion-ecc) | Stars: 0 | Category: Paper Implementations | URL: https://github.com/zivaharoni/conditional-diffusion-ecc | Combines conditional diffusion models with beam search over codeword trajectories to improve block error rates on linear error-correcting codes.
 
 ## Datasets & Benchmarks
 

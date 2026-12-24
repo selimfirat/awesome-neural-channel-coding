@@ -1,6 +1,6 @@
 # Awesome Neural Channel Coding
 
-> Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes. Maintained at https://github.com/selimfirat/awesome-neural-channel-coding (22 papers, 21 open-source repositories; updated 2026-12-14).
+> Curated research papers, benchmarks, and open-source repositories on neural and transformer error-correcting codes. Maintained at https://github.com/selimfirat/awesome-neural-channel-coding (49 papers, 29 open-source repositories; updated 2026-12-24).
 
 ## Machine-Readable Endpoints
 
@@ -14,10 +14,10 @@
 
 ## Taxonomy & Scope
 
-- **Transformer & Attention-Based Decoders**: 6 papers
-- **Neural Belief Propagation & Factor-Graph Decoders**: 7 papers
-- **End-to-End Learned Channel Codes & Autoencoders**: 4 papers
-- **Diffusion & Quantum Neural Decoders**: 5 papers
+- **Transformer & Attention-Based Decoders**: 15 papers
+- **Neural Belief Propagation & Factor-Graph Decoders**: 12 papers
+- **End-to-End Learned Channel Codes & Autoencoders**: 9 papers
+- **Diffusion & Quantum Neural Decoders**: 13 papers
 
 Inclusion criteria:
 - Transformer and attention-based decoders for linear block, LDPC, BCH, and polar codes
@@ -27,20 +27,20 @@ Inclusion criteria:
 
 ## Highest-Cited Papers
 
-- [Learning to decode linear codes using deep learning](https://doi.org/10.1109/allerton.2016.7852251) (2016, Allerton Conference on Communication, Control, and Computing, 677 citations): Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.
-- [Deep Learning Methods for Improved Decoding of Linear Codes](https://doi.org/10.1109/jstsp.2017.2788405) (2018, IEEE Journal of Selected Topics in Signal Processing, 668 citations): Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
-- [Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels](https://arxiv.org/abs/1911.03038) (2019, Advances in Neural Information Processing Systems, 201 citations): Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.
-- [Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes](https://doi.org/10.1103/physrevlett.122.200501) (2019, Physical Review Letters, 162 citations): Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.
-- [Error Correction Code Transformer](https://doi.org/10.52202/068431-2804) (2022, Advances in Neural Information Processing Systems, 159 citations): Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.
-- [Deep Learning for Decoding of Linear Codes - A Syndrome-Based Approach](https://doi.org/10.1109/isit.2018.8437530) (2018, IEEE International Symposium on Information Theory (ISIT), 152 citations): Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
-- [Neural Enhanced Belief Propagation on Factor Graphs](https://arxiv.org/abs/2003.01998) (2020, International Conference on Artificial Intelligence and Statistics, 132 citations): Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
-- [Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers](https://arxiv.org/abs/2311.16082) (2023, arXiv, 51 citations): Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
+- [Learning to decode linear codes using deep learning](https://doi.org/10.1109/allerton.2016.7852251) (2016, Allerton Conference on Communication, Control, and Computing, 690 citations): Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.
+- [Deep Learning Methods for Improved Decoding of Linear Codes](https://doi.org/10.1109/jstsp.2017.2788405) (2018, IEEE Journal of Selected Topics in Signal Processing, 676 citations): Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.
+- [Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels](https://arxiv.org/abs/1911.03038) (2019, Advances in Neural Information Processing Systems, 203 citations): Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.
+- [Neural Belief-Propagation Decoders for Quantum Error-Correcting Codes](https://doi.org/10.1103/physrevlett.122.200501) (2019, Physical Review Letters, 168 citations): Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.
+- [Error Correction Code Transformer](https://doi.org/10.52202/068431-2804) (2022, Advances in Neural Information Processing Systems, 162 citations): Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.
+- [Deep Learning for Decoding of Linear Codes - A Syndrome-Based Approach](https://doi.org/10.1109/isit.2018.8437530) (2018, IEEE International Symposium on Information Theory (ISIT), 153 citations): Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.
+- [Neural Enhanced Belief Propagation on Factor Graphs](https://arxiv.org/abs/2003.01998) (2020, International Conference on Artificial Intelligence and Statistics, 134 citations): Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.
+- [Transformer-QEC: Quantum Error Correction Code Decoding with Transferable Transformers](https://arxiv.org/abs/2311.16082) (2023, arXiv, 53 citations): Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.
+- [Denoising Diffusion Error Correction Codes](https://arxiv.org/abs/2209.13533) (2023, International Conference on Learning Representations, 50 citations): Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
 - [Recent Advances in Deep Learning for Channel Coding: A Survey](https://doi.org/10.1109/ojcoms.2024.3472094) (2024, IEEE Open Journal of the Communications Society, 49 citations): Surveys neural channel decoders, learned block codes, and transformer-based decoding architectures for 5G and 6G wireless links.
-- [Denoising Diffusion Error Correction Codes](https://arxiv.org/abs/2209.13533) (2023, International Conference on Learning Representations, 49 citations): Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.
 
 ## Top Open-Source Repositories
 
-- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1752 stars, Simulation Toolkits & Frameworks): GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
+- [NVlabs/sionna](https://github.com/NVlabs/sionna) (1776 stars, Simulation Toolkits & Frameworks): GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.
 - [yihanjiang/turboae](https://github.com/yihanjiang/turboae) (113 stars, Paper Implementations): Official PyTorch implementation of Turbo Autoencoder for learned point-to-point channel codes.
 - [ipc-lab/kaira](https://github.com/ipc-lab/kaira) (64 stars, Simulation Toolkits & Frameworks): PyTorch-based toolkit for simulating wireless channels, channel coding, and neural communication models.
 - [yoniLc/ECCT](https://github.com/yoniLc/ECCT) (62 stars, Paper Implementations): Official implementation of the Error Correction Code Transformer (NeurIPS 2022).

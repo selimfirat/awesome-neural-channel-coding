@@ -96,6 +96,30 @@
     "star_delta": 0
   },
   {
+    "slug": "YuzeHao2023/daily-arxiv-ai4physics",
+    "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4physics",
+    "stars": 16,
+    "stars_human": "16",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2601.16123",
+    "paper_name": "FiLM-QEC",
+    "paper_url": "https://doi.org/10.1103/ftdh-t3yg",
+    "description": "Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments.",
+    "star_delta": 0
+  },
+  {
+    "slug": "YuzeHao2023/daily-arxiv-ai4cheme",
+    "url": "https://github.com/YuzeHao2023/daily-arxiv-ai4cheme",
+    "stars": 14,
+    "stars_human": "14",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2601.11407",
+    "paper_name": "WH-AE",
+    "paper_url": "https://doi.org/10.1109/tmlcn.2026.3765424",
+    "description": "Incorporates Walsh-Hadamard interleaving inside wideband channel autoencoders to spread frequency-selective fading without extra trainable parameters.",
+    "star_delta": 0
+  },
+  {
     "slug": "iil-postech/mm-ecct",
     "url": "https://github.com/iil-postech/mm-ecct",
     "stars": 13,
@@ -105,6 +129,18 @@
     "paper_name": "mm-ecct",
     "paper_url": "https://doi.org/10.1109/jsac.2025.3559154",
     "description": "Official implementation of Multiple-Masks Error Correction Code Transformer for short block codes.",
+    "star_delta": 0
+  },
+  {
+    "slug": "alonhelvits/SB-ECC",
+    "url": "https://github.com/alonhelvits/SB-ECC",
+    "stars": 7,
+    "stars_human": "7",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2605.28358",
+    "paper_name": "SB-ECC",
+    "paper_url": "https://arxiv.org/abs/2605.28358",
+    "description": "Applies score-based generative modeling to learn reverse denoising trajectories for decoding arbitrary linear error-correcting codes.",
     "star_delta": 0
   },
   {
@@ -168,6 +204,18 @@
     "star_delta": 0
   },
   {
+    "slug": "jiyunyoung/CIDER",
+    "url": "https://github.com/jiyunyoung/CIDER",
+    "stars": 2,
+    "stars_human": "2",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2605.26580",
+    "paper_name": "CIDER",
+    "paper_url": "https://arxiv.org/abs/2605.26580",
+    "description": "Uses structured masked diffusion decoding to jointly recover active codewords in shared-codebook unsourced random access channels.",
+    "star_delta": 0
+  },
+  {
     "slug": "paviudes/CorrelatedBPDecoderWithCER",
     "url": "https://github.com/paviudes/CorrelatedBPDecoderWithCER",
     "stars": 2,
@@ -177,6 +225,30 @@
     "paper_name": "Neural-BP (Allerton)",
     "paper_url": "https://doi.org/10.1109/allerton.2016.7852251",
     "description": "Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.",
+    "star_delta": 0
+  },
+  {
+    "slug": "teddytennant/paper-reimplementations",
+    "url": "https://github.com/teddytennant/paper-reimplementations",
+    "stars": 2,
+    "stars_human": "2",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2609.00715",
+    "paper_name": "MaskCode",
+    "paper_url": "https://arxiv.org/abs/2609.00715",
+    "description": "Applies a masked transformer architecture to feedback-assisted coding over linear block codes under noisy forward and feedback channels.",
+    "star_delta": 0
+  },
+  {
+    "slug": "hongyehu/Neural_Triage_Decoder",
+    "url": "https://github.com/hongyehu/Neural_Triage_Decoder",
+    "stars": 1,
+    "stars_human": "1",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2610.40490",
+    "paper_name": "Neural Triage qLDPC",
+    "paper_url": "https://arxiv.org/abs/2610.40490",
+    "description": "Uses a fast neural triage decoder to resolve easy syndromes immediately and route only hard syndromes to heavier fallback decoders on ultra-high-rate quantum LDPC codes.",
     "star_delta": 0
   },
   {
@@ -216,6 +288,18 @@
     "star_delta": 0
   },
   {
+    "slug": "selimfirat/code-evolve",
+    "url": "https://github.com/selimfirat/code-evolve",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2605.10681",
+    "paper_name": "MMPD",
+    "paper_url": "https://arxiv.org/abs/2605.10681",
+    "description": "Replaces quadratic self-attention with selective state-space Mamba layers structured along factor-graph message passing for scalable linear-code decoding.",
+    "star_delta": 0
+  },
+  {
     "slug": "tatsumasaogawa/nbp-qecc-decoders",
     "url": "https://github.com/tatsumasaogawa/nbp-qecc-decoders",
     "stars": 0,
@@ -228,16 +312,28 @@
     "star_delta": 0
   },
   {
+    "slug": "zivaharoni/conditional-diffusion-ecc",
+    "url": "https://github.com/zivaharoni/conditional-diffusion-ecc",
+    "stars": 0,
+    "stars_human": "0",
+    "category": "Paper Implementations",
+    "paper_key": "arxiv:2610.32807",
+    "paper_name": "MBS-Diffusion",
+    "paper_url": "https://arxiv.org/abs/2610.32807",
+    "description": "Combines conditional diffusion models with beam search over codeword trajectories to improve block error rates on linear error-correcting codes.",
+    "star_delta": 0
+  },
+  {
     "slug": "NVlabs/sionna",
     "url": "https://github.com/NVlabs/sionna",
-    "stars": 1752,
+    "stars": 1776,
     "stars_human": "1.8k",
     "category": "Simulation Toolkits & Frameworks",
     "paper_key": null,
     "paper_name": "",
     "paper_url": "",
     "description": "GPU-accelerated library for physical-layer communications including 5G LDPC, Polar, and neural receiver components.",
-    "star_delta": 0
+    "star_delta": 24
   },
   {
     "slug": "ipc-lab/kaira",

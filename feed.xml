@@ -5,14 +5,257 @@
   <link href="https://raw.githubusercontent.com/selimfirat/awesome-neural-channel-coding/main/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://github.com/selimfirat/awesome-neural-channel-coding" rel="alternate" type="text/html"/>
   <id>https://github.com/selimfirat/awesome-neural-channel-coding/feed.xml</id>
-  <updated>2026-12-14T22:55:22Z</updated>
+  <updated>2026-12-24T21:51:02Z</updated>
+  <entry>
+    <title>Calibration-conditioned featurewise linear modulation decoders for low-latency decoding of quantum error correction evaluated on IBM repetition-code experiments</title>
+    <link href="https://doi.org/10.1103/ftdh-t3yg" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2601.16123</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Diffusion &amp; Quantum Neural Decoders"/>
+    <summary>Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments. Venue: Physical Review Research (2026) | Citations: 10 | Code: https://github.com/YuzeHao2023/daily-arxiv-ai4physics</summary>
+    <author><name>Samuel Stein, Shuwen Kan, Chenxu Liu, Adrian Harkness, Sean R. Garner et al.</name></author>
+  </entry>
+  <entry>
+    <title>HyperNQ: A Hypergraph Neural Network Decoder for Quantum LDPC Codes</title>
+    <link href="https://doi.org/10.1109/icc59461.2026.11587226" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2511.01741</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Diffusion &amp; Quantum Neural Decoders"/>
+    <summary>Models multi-qubit stabilizer checks directly as hyperedges in a hypergraph neural network decoder for quantum LDPC codes. Venue: International Conference on Communications (2026) | Citations: 7</summary>
+    <author><name>Ameya S. Bhave, Navnil Choudhury, Kanad Basu</name></author>
+  </entry>
+  <entry>
+    <title>Unified Error Correction Code Transformer With Low Complexity</title>
+    <link href="https://doi.org/10.1109/jiot.2026.3658549" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2410.03364</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Transformer &amp; Attention-Based Decoders"/>
+    <summary>Unifies error-correction code transformer decoding across multiple linear block codes while cutting self-attention complexity for low-power edge receivers. Venue: IEEE Internet of Things Journal (2026) | Citations: 5</summary>
+    <author><name>Yongli Yan, Jieao Zhu, Tianyue Zheng, Zhuo Xu, Chao Jiang et al.</name></author>
+  </entry>
+  <entry>
+    <title>Score Based Error Correcting Code Decoder</title>
+    <link href="https://arxiv.org/abs/2605.28358" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2605.28358</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Diffusion &amp; Quantum Neural Decoders"/>
+    <summary>Applies score-based generative modeling to learn reverse denoising trajectories for decoding arbitrary linear error-correcting codes. Venue: International Conference on Machine Learning (2026) | Citations: 4 | Code: https://github.com/alonhelvits/SB-ECC</summary>
+    <author><name>Alon Helvits, Eliya Nachmani</name></author>
+  </entry>
+  <entry>
+    <title>Improving DeepPolar Neural Codes via Reliability-Weighted FER-Centric Loss Functions</title>
+    <link href="https://doi.org/10.1109/lcomm.2026.3653871" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#doi:10.1109/lcomm.2026.3653871</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="End-to-End Learned Channel Codes &amp; Autoencoders"/>
+    <summary>Introduces reliability-weighted frame-error-rate loss functions that sharpen DeepPolar neural encoder-decoder training in the low-FER regime. Venue: IEEE Communications Letters (2026) | Citations: 3</summary>
+    <author><name>Nuwan J. G. Kankanamge, Sajjad Emdadi Mahdimahalleh, Nghi H. Tran, Khanh Dai Pham</name></author>
+  </entry>
+  <entry>
+    <title>Disturbance-based Discretization, Differentiable IDS Channel, and an IDS-Correcting Code for DNA-based Storage</title>
+    <link href="https://doi.org/10.1609/aaai.v40i26.39289" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2407.18929</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="End-to-End Learned Channel Codes &amp; Autoencoders"/>
+    <summary>Trains an end-to-end neural error-correcting code through a differentiable insertion-deletion-substitution channel model for DNA storage. Venue: Proceedings of the AAAI Conference on Artificial Intelligence (2026) | Citations: 3</summary>
+    <author><name>Alan J. X. Guo, Mengyi Wei, Yufan Dai, Yali Wei, Pengchen Zhang</name></author>
+  </entry>
+  <entry>
+    <title>Learning to Decode: Graph Attention Network-Gated Recurrent Unit as Channel Decoder</title>
+    <link href="https://doi.org/10.1109/lwc.2026.3688747" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#doi:10.1109/lwc.2026.3688747</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
+    <summary>Pairs graph attention message aggregation with gated recurrent state updates on factor graphs to decode short linear block codes. Venue: IEEE Wireless Communications Letters (2026) | Citations: 2</summary>
+    <author><name>Lixin Qian, Lu Yang, X G Wang, Wei Chen, Bo Ai</name></author>
+  </entry>
+  <entry>
+    <title>Latent-Attention-Based Transformer for Near ML Polar Decoding in Short-Code Regime</title>
+    <link href="https://doi.org/10.1109/tmlcn.2026.3656874" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2507.14951</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Transformer &amp; Attention-Based Decoders"/>
+    <summary>Compresses key-value representations through latent attention in a transformer channel decoder to reach near-maximum-likelihood performance on short polar codes. Venue: IEEE Transactions on Machine Learning in Communications and Networking (2026) | Citations: 2</summary>
+    <author><name>Hongzhi Zhu, Wei Xu, Xiaohu You</name></author>
+  </entry>
+  <entry>
+    <title>Fast and accurate neural triage decoding of ultra-high-rate quantum LDPC codes</title>
+    <link href="https://arxiv.org/abs/2610.40490" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2610.40490</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Diffusion &amp; Quantum Neural Decoders"/>
+    <summary>Uses a fast neural triage decoder to resolve easy syndromes immediately and route only hard syndromes to heavier fallback decoders on ultra-high-rate quantum LDPC codes. Venue: arXiv (2026) | Citations: 2 | Code: https://github.com/hongyehu/Neural_Triage_Decoder</summary>
+    <author><name>Hong-Ye Hu, Zhenlai Wang, Binzhao Luo, Tao Xiang, Chen Zhao</name></author>
+  </entry>
+  <entry>
+    <title>Structured Masked Diffusion for Shared-Codebook Unsourced Random Access Decoding</title>
+    <link href="https://arxiv.org/abs/2605.26580" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2605.26580</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Diffusion &amp; Quantum Neural Decoders"/>
+    <summary>Uses structured masked diffusion decoding to jointly recover active codewords in shared-codebook unsourced random access channels. Venue: arXiv (2026) | Citations: 1 | Code: https://github.com/jiyunyoung/CIDER</summary>
+    <author><name>Taekyun Lee, Jiyoung Yun, Jeffrey G. Andrews, Hyeji Kim</name></author>
+  </entry>
+  <entry>
+    <title>Scalable Mamba-Based Message-Passing Neural Decoder for Error-Correcting Codes</title>
+    <link href="https://arxiv.org/abs/2605.10681" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2605.10681</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Transformer &amp; Attention-Based Decoders"/>
+    <summary>Replaces quadratic self-attention with selective state-space Mamba layers structured along factor-graph message passing for scalable linear-code decoding. Venue: arXiv (2026) | Citations: 1 | Code: https://github.com/selimfirat/code-evolve</summary>
+    <author><name>Rostislav Gusev, Nikita Aleksandrov, Artem Solomkin, Dmitry Artemasov</name></author>
+  </entry>
+  <entry>
+    <title>Neural Rate-Adaptive LDPC Decoding for the Slepian-Wolf Problem</title>
+    <link href="https://doi.org/10.1109/ojsp.2026.3684426" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#doi:10.1109/ojsp.2026.3684426</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
+    <summary>Trains rate-adaptive neural LDPC belief-propagation decoders for distributed Slepian-Wolf source compression with side information. Venue: IEEE Open Journal of Signal Processing (2026) | Citations: 1</summary>
+    <author><name>Brent De Weerdt, Nikos Deligiannis</name></author>
+  </entry>
+  <entry>
+    <title>Neural Belief-Matching Decoding for Topological Quantum Error Correction Codes</title>
+    <link href="https://arxiv.org/abs/2603.21730" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2603.21730</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Diffusion &amp; Quantum Neural Decoders"/>
+    <summary>Integrates learned neural belief propagation reweighting with minimum-weight matching for topological quantum error correction decoding. Venue: elib (German Aerospace Center) (2026) | Citations: 1 | Code: https://github.com/kit-cel/Quantum-Neural-BP4-demo</summary>
+    <author><name>Luca Menti, Francisco Lázaro</name></author>
+  </entry>
+  <entry>
+    <title>Efficient Channel Autoencoders for Wideband Communications leveraging Walsh-Hadamard Interleaving</title>
+    <link href="https://doi.org/10.1109/tmlcn.2026.3765424" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2601.11407</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="End-to-End Learned Channel Codes &amp; Autoencoders"/>
+    <summary>Incorporates Walsh-Hadamard interleaving inside wideband channel autoencoders to spread frequency-selective fading without extra trainable parameters. Venue: IEEE Transactions on Machine Learning in Communications and Networking (2026) | Citations: 1 | Code: https://github.com/YuzeHao2023/daily-arxiv-ai4cheme</summary>
+    <author><name>Cel Thys, Rodney Martínez Alonso, Sofie Pollin</name></author>
+  </entry>
+  <entry>
+    <title>ASWE: Adaptive Small-World Encoder for Efficient Channel Coding</title>
+    <link href="https://doi.org/10.1109/icassp55912.2026.11464671" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#doi:10.1109/icassp55912.2026.11464671</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="End-to-End Learned Channel Codes &amp; Autoencoders"/>
+    <summary>Constructs an adaptive small-world neural encoder topology that balances coding gain against parameter and compute efficiency. Venue: IEEE International Conference on Acoustics Speech and Signal Processing (2026) | Citations: 1</summary>
+    <author><name>Shubham Dwivedi, Om Jee Pandey, Rajesh Mahanand Hegde</name></author>
+  </entry>
+  <entry>
+    <title>Transformer-based Convolutional Codes Decoder</title>
+    <link href="https://doi.org/10.24963/ijcai.2026/485" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#doi:10.24963/ijcai.2026/485</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Transformer &amp; Attention-Based Decoders"/>
+    <summary>Adapts masked transformer self-attention to decode convolutional channel codes without relying on sequential Viterbi trellis search. Venue: International Joint Conference on Artificial Intelligence (2026) | Citations: 0</summary>
+    <author><name>Guangya Hu, Tianyi Li, Chaoping Xing</name></author>
+  </entry>
+  <entry>
+    <title>Recurrence Strikes Back: Efficient Neural Decoding Beyond Transformers</title>
+    <link href="https://arxiv.org/abs/2612.00301" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2612.00301</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Transformer &amp; Attention-Based Decoders"/>
+    <summary>Demonstrates that modern recurrent neural decoders match transformer error-rate performance on channel codes at substantially lower inference latency and memory. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/selimfirat/code-evolve</summary>
+    <author><name>Rostislav Gusev, Dmitry Artemasov</name></author>
+  </entry>
+  <entry>
+    <title>MaskCode: Mask Transformer for Feedback-Assisted Coding With Linear Block Codes</title>
+    <link href="https://arxiv.org/abs/2609.00715" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2609.00715</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Transformer &amp; Attention-Based Decoders"/>
+    <summary>Applies a masked transformer architecture to feedback-assisted coding over linear block codes under noisy forward and feedback channels. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/teddytennant/paper-reimplementations</summary>
+    <author><name>Jonggyu Jang, Hongjae Nam, Vishrant Tripathi, David J. Love, Hyun Jong Yang</name></author>
+  </entry>
+  <entry>
+    <title>Learning to Decode Linear Codes with Generalized Belief Propagation Network</title>
+    <link href="https://arxiv.org/abs/2611.06874" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2611.06874</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
+    <summary>Unrolls generalized belief propagation over region graphs into a trainable neural network to mitigate short-cycle degradation in linear block codes. Venue: arXiv (2026) | Citations: 0</summary>
+    <author><name>Samira Malek</name></author>
+  </entry>
+  <entry>
+    <title>Learning Codes and Decoders Simultaneously: A Cross-Attention Transformer Approach</title>
+    <link href="https://doi.org/10.1109/wcnc65185.2026.11555469" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#doi:10.1109/wcnc65185.2026.11555469</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="End-to-End Learned Channel Codes &amp; Autoencoders"/>
+    <summary>Jointly optimizes a neural channel encoder and cross-attention transformer decoder end-to-end to learn structured block codes directly from channel noise. Venue: IEEE Wireless Communications and Networking Conference (2026) | Citations: 0</summary>
+    <author><name>Elaheh Bassak, Elvino Silveira Sousa</name></author>
+  </entry>
+  <entry>
+    <title>Error Correction Code Residual Transformer</title>
+    <link href="https://doi.org/10.1109/pimrc69400.2026.11711881" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#doi:10.1109/pimrc69400.2026.11711881</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Transformer &amp; Attention-Based Decoders"/>
+    <summary>Introduces residual transformer skip pathways across syndrome-conditioned decoding layers to accelerate convergence and lower bit error rates. Venue: IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) (2026) | Citations: 0</summary>
+    <author><name>Elaheh Bassak, Elvino Silveira Sousa</name></author>
+  </entry>
+  <entry>
+    <title>CSI-Agnostic End-to-End Neural Decoding of LDPC Codes under Synchronization Errors</title>
+    <link href="https://arxiv.org/abs/2611.30037" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2611.30037</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
+    <summary>Performs CSI-agnostic neural LDPC decoding directly from received samples corrupted by timing and synchronization errors. Venue: arXiv (2026) | Citations: 0</summary>
+    <author><name>Yi Kuang, Shu Liu, Ningning Wang</name></author>
+  </entry>
+  <entry>
+    <title>Certified Adaptive List Decoding for Error-Correcting Codes</title>
+    <link href="https://arxiv.org/abs/2610.27805" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2610.27805</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Diffusion &amp; Quantum Neural Decoders"/>
+    <summary>Adapts list size dynamically in neural and diffusion-based channel decoders using certified stopping criteria to cut average decoding latency. Venue: arXiv (2026) | Citations: 0</summary>
+    <author><name>Jaeho Hwang, Byung-Sun Won, Uiwon Hwang</name></author>
+  </entry>
+  <entry>
+    <title>BeliefFlow: Continuous-Time BP-Structured Neural Decoding for LDPC Codes</title>
+    <link href="https://arxiv.org/abs/2612.30168" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2612.30168</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
+    <summary>Formulates neural LDPC decoding as a continuous-time dynamical system structured around belief propagation updates on the code Tanner graph. Venue: arXiv (2026) | Citations: 0</summary>
+    <author><name>Alan J. X. Guo, Wenjia Fan, Wufei Huang, Leyao Xu</name></author>
+  </entry>
+  <entry>
+    <title>Beam Search for Error-Correcting Codes via Conditional Diffusion</title>
+    <link href="https://arxiv.org/abs/2610.32807" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2610.32807</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Diffusion &amp; Quantum Neural Decoders"/>
+    <summary>Combines conditional diffusion models with beam search over codeword trajectories to improve block error rates on linear error-correcting codes. Venue: arXiv (2026) | Citations: 0 | Code: https://github.com/zivaharoni/conditional-diffusion-ecc</summary>
+    <author><name>Ziv Aharoni, Henry D. Pfister</name></author>
+  </entry>
+  <entry>
+    <title>A Transformer Decoder with Tanner Graph-based Positional Encoding</title>
+    <link href="https://doi.org/10.1109/icc59461.2026.11587834" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#doi:10.1109/icc59461.2026.11587834</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Transformer &amp; Attention-Based Decoders"/>
+    <summary>Injects Tanner-graph structural distances as positional encodings into a transformer decoder to improve generalization across parity-check matrices. Venue: International Conference on Communications (2026) | Citations: 0</summary>
+    <author><name>Xiang Shi, Chin Wa Lau, Nian Guo</name></author>
+  </entry>
+  <entry>
+    <title>Interplay Between Belief Propagation and Transformer: Differential-Attention Message Passing Transformer</title>
+    <link href="https://doi.org/10.1109/isit63088.2025.11195462" rel="alternate"/>
+    <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2509.15637</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <category term="Transformer &amp; Attention-Based Decoders"/>
+    <summary>Combines belief propagation message passing with differential attention inside a transformer decoder to suppress attention noise on linear block codes. Venue: IEEE International Symposium on Information Theory (ISIT) (2025) | Citations: 8</summary>
+    <author><name>Chin Wa Lau, Xiang Shi, Ziyan Zheng, Haiwen Cao, Nian Guo</name></author>
+  </entry>
   <entry>
     <title>Neural Decoders for Universal Quantum Algorithms</title>
     <link href="https://doi.org/10.1103/vjn1-mbxl" rel="alternate"/>
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2509.11370</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Diffusion &amp; Quantum Neural Decoders"/>
-    <summary>Trains neural decoders to handle correlated circuit-level errors during non-Clifford and universal fault-tolerant quantum operations. Venue: PRX Intelligence (2026) | Citations: 31</summary>
+    <summary>Trains neural decoders to handle correlated circuit-level errors during non-Clifford and universal fault-tolerant quantum operations. Venue: PRX Intelligence (2026) | Citations: 34</summary>
     <author><name>J. Pablo Bonilla Ataides, Andi Gu, Susanne F. Yelin, Mikhail D. Lukin</name></author>
   </entry>
   <entry>
@@ -30,8 +273,8 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2405.01033</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Transformer &amp; Attention-Based Decoders"/>
-    <summary>Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity. Venue: International Conference on Learning Representations (2025) | Citations: 46 | Code: https://github.com/iil-postech/crossmpt</summary>
-    <author><name>Seong‐Joon Park, Kwak, Hee-Youl, Sang‐Hyo Kim, Yongjune Kim, Jong‐Seon No</name></author>
+    <summary>Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity. Venue: International Conference on Learning Representations (2025) | Citations: 48 | Code: https://github.com/iil-postech/crossmpt</summary>
+    <author><name>Seong‐Joon Park, Hee-Youl Kwak, Sang‐Hyo Kim, Yongjune Kim, Jong‐Seon No</name></author>
   </entry>
   <entry>
     <title>Quaternary Neural Belief Propagation Decoding of Quantum LDPC Codes With Overcomplete Check Matrices</title>
@@ -39,7 +282,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2308.08208</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
-    <summary>Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes. Venue: IEEE Access (2025) | Citations: 26 | Code: https://github.com/kit-cel/Quantum-Neural-BP4-demo</summary>
+    <summary>Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes. Venue: IEEE Access (2025) | Citations: 29 | Code: https://github.com/kit-cel/Quantum-Neural-BP4-demo</summary>
     <author><name>Sisi Miao, Alexander Schnerring, Haizheng Li, Laurent Schmalen</name></author>
   </entry>
   <entry>
@@ -84,7 +327,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2301.11930</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Diffusion &amp; Quantum Neural Decoders"/>
-    <summary>Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes. Venue: Proceedings of the AAAI Conference on Artificial Intelligence (2024) | Citations: 36 | Code: https://github.com/yoniLc/DQEC</summary>
+    <summary>Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes. Venue: Proceedings of the AAAI Conference on Artificial Intelligence (2024) | Citations: 38 | Code: https://github.com/yoniLc/DQEC</summary>
     <author><name>Yoni Choukroun, Lior Wolf</name></author>
   </entry>
   <entry>
@@ -102,7 +345,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2405.04050</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="End-to-End Learned Channel Codes &amp; Autoencoders"/>
-    <summary>Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes. Venue: International Conference on Machine Learning (2024) | Citations: 20 | Code: https://github.com/yoniLc/E2E_DC_ECCT</summary>
+    <summary>Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes. Venue: International Conference on Machine Learning (2024) | Citations: 21 | Code: https://github.com/yoniLc/E2E_DC_ECCT</summary>
     <author><name>Yoni Choukroun, Lior Wolf</name></author>
   </entry>
   <entry>
@@ -111,7 +354,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2410.05911</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Transformer &amp; Attention-Based Decoders"/>
-    <summary>Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER. Venue: arXiv (2024) | Citations: 20 | Code: https://github.com/mlaetvayn/AECCT</summary>
+    <summary>Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER. Venue: arXiv (2024) | Citations: 21 | Code: https://github.com/mlaetvayn/AECCT</summary>
     <author><name>Matan Levy, Yoni Choukroun, Lior Wolf</name></author>
   </entry>
   <entry>
@@ -129,7 +372,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2311.16082</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Diffusion &amp; Quantum Neural Decoders"/>
-    <summary>Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances. Venue: arXiv (2023) | Citations: 51 | Code: https://github.com/QuEraComputing/QRISE_2024</summary>
+    <summary>Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances. Venue: arXiv (2023) | Citations: 53 | Code: https://github.com/QuEraComputing/QRISE_2024</summary>
     <author><name>Hanrui Wang, Pengyu Liu, Kevin Shao, Dantong Li, Jiaqi Gu et al.</name></author>
   </entry>
   <entry>
@@ -138,7 +381,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2209.13533</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Diffusion &amp; Quantum Neural Decoders"/>
-    <summary>Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations. Venue: International Conference on Learning Representations (2023) | Citations: 49 | Code: https://github.com/yoniLc/DDECC</summary>
+    <summary>Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations. Venue: International Conference on Learning Representations (2023) | Citations: 50 | Code: https://github.com/yoniLc/DDECC</summary>
     <author><name>Yoni Choukroun, Lior Wolf</name></author>
   </entry>
   <entry>
@@ -147,7 +390,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2203.14966</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Transformer &amp; Attention-Based Decoders"/>
-    <summary>Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding. Venue: Advances in Neural Information Processing Systems (2022) | Citations: 159 | Code: https://github.com/yoniLc/ECCT</summary>
+    <summary>Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding. Venue: Advances in Neural Information Processing Systems (2022) | Citations: 162 | Code: https://github.com/yoniLc/ECCT</summary>
     <author><name>Yoni Choukroun, Lior Wolf</name></author>
   </entry>
   <entry>
@@ -156,7 +399,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:2003.01998</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
-    <summary>Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs. Venue: International Conference on Artificial Intelligence and Statistics (2020) | Citations: 132 | Code: https://github.com/ThyLor/Channel-Coding-Project</summary>
+    <summary>Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs. Venue: International Conference on Artificial Intelligence and Statistics (2020) | Citations: 134 | Code: https://github.com/ThyLor/Channel-Coding-Project</summary>
     <author><name>Víctor García Satorras, Max Welling</name></author>
   </entry>
   <entry>
@@ -165,7 +408,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:1911.03038</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="End-to-End Learned Channel Codes &amp; Autoencoders"/>
-    <summary>Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels. Venue: Advances in Neural Information Processing Systems (2019) | Citations: 201 | Code: https://github.com/yihanjiang/turboae</summary>
+    <summary>Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels. Venue: Advances in Neural Information Processing Systems (2019) | Citations: 203 | Code: https://github.com/yihanjiang/turboae</summary>
     <author><name>Yihan Jiang, Hyeji Kim, Himanshu Asnani, Sreeram Kannan, Sewoong Oh et al.</name></author>
   </entry>
   <entry>
@@ -174,7 +417,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:1811.07835</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Diffusion &amp; Quantum Neural Decoders"/>
-    <summary>Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes. Venue: Physical Review Letters (2019) | Citations: 162 | Code: https://github.com/tatsumasaogawa/nbp-qecc-decoders</summary>
+    <summary>Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes. Venue: Physical Review Letters (2019) | Citations: 168 | Code: https://github.com/tatsumasaogawa/nbp-qecc-decoders</summary>
     <author><name>Ye-Hua Liu, David Poulin</name></author>
   </entry>
   <entry>
@@ -183,7 +426,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:1706.07043</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
-    <summary>Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices. Venue: IEEE Journal of Selected Topics in Signal Processing (2018) | Citations: 668 | Code: https://github.com/lorenlugosch/neural-min-sum-decoding</summary>
+    <summary>Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices. Venue: IEEE Journal of Selected Topics in Signal Processing (2018) | Citations: 676 | Code: https://github.com/lorenlugosch/neural-min-sum-decoding</summary>
     <author><name>Eliya Nachmani, Elad Marciano, Loren Lugosch, Warren J. Gross, David Burshtein et al.</name></author>
   </entry>
   <entry>
@@ -192,7 +435,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:1802.04741</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
-    <summary>Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword. Venue: IEEE International Symposium on Information Theory (ISIT) (2018) | Citations: 152 | Code: https://github.com/jajo2520/Ecc-Sim</summary>
+    <summary>Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword. Venue: IEEE International Symposium on Information Theory (ISIT) (2018) | Citations: 153 | Code: https://github.com/jajo2520/Ecc-Sim</summary>
     <author><name>Amir Bennatan, Yoni Choukroun, Pavel Kisilev</name></author>
   </entry>
   <entry>
@@ -201,7 +444,7 @@
     <id>https://github.com/selimfirat/awesome-neural-channel-coding#arxiv:1607.04793</id>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="Neural Belief Propagation &amp; Factor-Graph Decoders"/>
-    <summary>Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes. Venue: Allerton Conference on Communication, Control, and Computing (2016) | Citations: 677 | Code: https://github.com/paviudes/CorrelatedBPDecoderWithCER</summary>
+    <summary>Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes. Venue: Allerton Conference on Communication, Control, and Computing (2016) | Citations: 690 | Code: https://github.com/paviudes/CorrelatedBPDecoderWithCER</summary>
     <author><name>Eliya Nachmani, Yair Be'ery, David Burshtein</name></author>
   </entry>
 </feed>

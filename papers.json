@@ -8,8 +8,8 @@
       "Lior Wolf"
     ],
     "year": 2022,
-    "citations": 159,
-    "citations_per_year": 31.8,
+    "citations": 162,
+    "citations_per_year": 32.4,
     "venue": "Advances in Neural Information Processing Systems",
     "arxiv_id": "2203.14966",
     "doi": "10.52202/068431-2804",
@@ -20,7 +20,7 @@
     "summary": "Applies a parity-check-masked Transformer over bit magnitudes and syndromes for general algebraic block code decoding.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 3
   },
   {
     "key": "arxiv:2405.01033",
@@ -28,14 +28,14 @@
     "title": "CrossMPT: Cross-attention Message-Passing Transformer for Error Correcting Codes",
     "authors": [
       "Seong‐Joon Park",
-      "Kwak, Hee-Youl",
+      "Hee-Youl Kwak",
       "Sang‐Hyo Kim",
       "Yongjune Kim",
       "Jong‐Seon No"
     ],
     "year": 2025,
-    "citations": 46,
-    "citations_per_year": 23.0,
+    "citations": 48,
+    "citations_per_year": 24.0,
     "venue": "International Conference on Learning Representations",
     "arxiv_id": "2405.01033",
     "doi": "10.48550/arxiv.2405.01033",
@@ -46,7 +46,7 @@
     "summary": "Replaces full self-attention with iterative bipartite cross-attention between bit and check nodes to reduce decoding complexity.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 2
   },
   {
     "key": "doi:10.1109/jsac.2025.3559154",
@@ -85,8 +85,8 @@
       "Lior Wolf"
     ],
     "year": 2024,
-    "citations": 20,
-    "citations_per_year": 6.7,
+    "citations": 21,
+    "citations_per_year": 7.0,
     "venue": "arXiv",
     "arxiv_id": "2410.05911",
     "doi": "10.48550/arxiv.2410.05911",
@@ -97,7 +97,7 @@
     "summary": "Reduces ECCT inference latency through structured attention pruning and hardware-friendly syndrome tokenization without degrading BER.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2401.17188",
@@ -126,6 +126,204 @@
     "citation_delta": 0
   },
   {
+    "key": "arxiv:2509.15637",
+    "short_name": "Diff-Attention MPT",
+    "title": "Interplay Between Belief Propagation and Transformer: Differential-Attention Message Passing Transformer",
+    "authors": [
+      "Chin Wa Lau",
+      "Xiang Shi",
+      "Ziyan Zheng",
+      "Haiwen Cao",
+      "Nian Guo"
+    ],
+    "year": 2025,
+    "citations": 8,
+    "citations_per_year": 4.0,
+    "venue": "IEEE International Symposium on Information Theory (ISIT)",
+    "arxiv_id": "2509.15637",
+    "doi": "10.1109/isit63088.2025.11195462",
+    "url": "https://doi.org/10.1109/isit63088.2025.11195462",
+    "pdf_url": "https://arxiv.org/pdf/2509.15637",
+    "code_url": "",
+    "category": "Transformer & Attention-Based Decoders",
+    "summary": "Combines belief propagation message passing with differential attention inside a transformer decoder to suppress attention noise on linear block codes.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2410.03364",
+    "short_name": "Unified ECCT",
+    "title": "Unified Error Correction Code Transformer With Low Complexity",
+    "authors": [
+      "Yongli Yan",
+      "Jieao Zhu",
+      "Tianyue Zheng",
+      "Zhuo Xu",
+      "Chao Jiang",
+      "Linglong Dai"
+    ],
+    "year": 2026,
+    "citations": 5,
+    "citations_per_year": 5.0,
+    "venue": "IEEE Internet of Things Journal",
+    "arxiv_id": "2410.03364",
+    "doi": "10.1109/jiot.2026.3658549",
+    "url": "https://doi.org/10.1109/jiot.2026.3658549",
+    "pdf_url": "https://arxiv.org/pdf/2410.03364",
+    "code_url": "",
+    "category": "Transformer & Attention-Based Decoders",
+    "summary": "Unifies error-correction code transformer decoding across multiple linear block codes while cutting self-attention complexity for low-power edge receivers.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2507.14951",
+    "short_name": "LAT",
+    "title": "Latent-Attention-Based Transformer for Near ML Polar Decoding in Short-Code Regime",
+    "authors": [
+      "Hongzhi Zhu",
+      "Wei Xu",
+      "Xiaohu You"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "IEEE Transactions on Machine Learning in Communications and Networking",
+    "arxiv_id": "2507.14951",
+    "doi": "10.1109/tmlcn.2026.3656874",
+    "url": "https://doi.org/10.1109/tmlcn.2026.3656874",
+    "pdf_url": "https://arxiv.org/pdf/2507.14951",
+    "code_url": "",
+    "category": "Transformer & Attention-Based Decoders",
+    "summary": "Compresses key-value representations through latent attention in a transformer channel decoder to reach near-maximum-likelihood performance on short polar codes.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2605.10681",
+    "short_name": "MMPD",
+    "title": "Scalable Mamba-Based Message-Passing Neural Decoder for Error-Correcting Codes",
+    "authors": [
+      "Rostislav Gusev",
+      "Nikita Aleksandrov",
+      "Artem Solomkin",
+      "Dmitry Artemasov"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "arXiv",
+    "arxiv_id": "2605.10681",
+    "doi": "10.48550/arxiv.2605.10681",
+    "url": "https://arxiv.org/abs/2605.10681",
+    "pdf_url": "https://arxiv.org/pdf/2605.10681",
+    "code_url": "https://github.com/selimfirat/code-evolve",
+    "category": "Transformer & Attention-Based Decoders",
+    "summary": "Replaces quadratic self-attention with selective state-space Mamba layers structured along factor-graph message passing for scalable linear-code decoding.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "doi:10.1109/icc59461.2026.11587834",
+    "short_name": "TGPE",
+    "title": "A Transformer Decoder with Tanner Graph-based Positional Encoding",
+    "authors": [
+      "Xiang Shi",
+      "Chin Wa Lau",
+      "Nian Guo"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "International Conference on Communications",
+    "arxiv_id": null,
+    "doi": "10.1109/icc59461.2026.11587834",
+    "url": "https://doi.org/10.1109/icc59461.2026.11587834",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Transformer & Attention-Based Decoders",
+    "summary": "Injects Tanner-graph structural distances as positional encodings into a transformer decoder to improve generalization across parity-check matrices.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "doi:10.1109/pimrc69400.2026.11711881",
+    "short_name": "EC-CRT",
+    "title": "Error Correction Code Residual Transformer",
+    "authors": [
+      "Elaheh Bassak",
+      "Elvino Silveira Sousa"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)",
+    "arxiv_id": null,
+    "doi": "10.1109/pimrc69400.2026.11711881",
+    "url": "https://doi.org/10.1109/pimrc69400.2026.11711881",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Transformer & Attention-Based Decoders",
+    "summary": "Introduces residual transformer skip pathways across syndrome-conditioned decoding layers to accelerate convergence and lower bit error rates.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2609.00715",
+    "short_name": "MaskCode",
+    "title": "MaskCode: Mask Transformer for Feedback-Assisted Coding With Linear Block Codes",
+    "authors": [
+      "Jonggyu Jang",
+      "Hongjae Nam",
+      "Vishrant Tripathi",
+      "David J. Love",
+      "Hyun Jong Yang"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "arXiv",
+    "arxiv_id": "2609.00715",
+    "doi": "10.48550/arxiv.2609.00715",
+    "url": "https://arxiv.org/abs/2609.00715",
+    "pdf_url": "https://arxiv.org/pdf/2609.00715",
+    "code_url": "https://github.com/teddytennant/paper-reimplementations",
+    "category": "Transformer & Attention-Based Decoders",
+    "summary": "Applies a masked transformer architecture to feedback-assisted coding over linear block codes under noisy forward and feedback channels.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2612.00301",
+    "short_name": "Recurrence Strikes Back",
+    "title": "Recurrence Strikes Back: Efficient Neural Decoding Beyond Transformers",
+    "authors": [
+      "Rostislav Gusev",
+      "Dmitry Artemasov"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "arXiv",
+    "arxiv_id": "2612.00301",
+    "doi": "10.48550/arxiv.2612.00301",
+    "url": "https://arxiv.org/abs/2612.00301",
+    "pdf_url": "https://arxiv.org/pdf/2612.00301",
+    "code_url": "https://github.com/selimfirat/code-evolve",
+    "category": "Transformer & Attention-Based Decoders",
+    "summary": "Demonstrates that modern recurrent neural decoders match transformer error-rate performance on channel codes at substantially lower inference latency and memory.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
     "key": "arxiv:2511.22539",
     "short_name": "TransCoder",
     "title": "TransCoder: A Transformer-Based Neural-Enhancement Framework for Channel Codes",
@@ -151,6 +349,30 @@
     "citation_delta": 0
   },
   {
+    "key": "doi:10.24963/ijcai.2026/485",
+    "short_name": "Transformer Conv Decoder",
+    "title": "Transformer-based Convolutional Codes Decoder",
+    "authors": [
+      "Guangya Hu",
+      "Tianyi Li",
+      "Chaoping Xing"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "arxiv_id": null,
+    "doi": "10.24963/ijcai.2026/485",
+    "url": "https://doi.org/10.24963/ijcai.2026/485",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Transformer & Attention-Based Decoders",
+    "summary": "Adapts masked transformer self-attention to decode convolutional channel codes without relying on sequential Viterbi trellis search.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
     "key": "arxiv:1607.04793",
     "short_name": "Neural-BP (Allerton)",
     "title": "Learning to decode linear codes using deep learning",
@@ -160,8 +382,8 @@
       "David Burshtein"
     ],
     "year": 2016,
-    "citations": 677,
-    "citations_per_year": 61.5,
+    "citations": 690,
+    "citations_per_year": 62.7,
     "venue": "Allerton Conference on Communication, Control, and Computing",
     "arxiv_id": "1607.04793",
     "doi": "10.1109/allerton.2016.7852251",
@@ -172,7 +394,7 @@
     "summary": "Unrolls belief propagation on Tanner graphs into a trainable neural network with edge weights for linear block codes.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 13
   },
   {
     "key": "arxiv:1706.07043",
@@ -187,8 +409,8 @@
       "Yair Be'ery"
     ],
     "year": 2018,
-    "citations": 668,
-    "citations_per_year": 74.2,
+    "citations": 676,
+    "citations_per_year": 75.1,
     "venue": "IEEE Journal of Selected Topics in Signal Processing",
     "arxiv_id": "1706.07043",
     "doi": "10.1109/jstsp.2017.2788405",
@@ -199,7 +421,7 @@
     "summary": "Extends neural belief propagation and min-sum decoding with recurrent parameter sharing and overcomplete parity-check matrices.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 8
   },
   {
     "key": "arxiv:1802.04741",
@@ -211,8 +433,8 @@
       "Pavel Kisilev"
     ],
     "year": 2018,
-    "citations": 152,
-    "citations_per_year": 16.9,
+    "citations": 153,
+    "citations_per_year": 17.0,
     "venue": "IEEE International Symposium on Information Theory (ISIT)",
     "arxiv_id": "1802.04741",
     "doi": "10.1109/isit.2018.8437530",
@@ -223,7 +445,7 @@
     "summary": "Estimates channel noise from received syndromes and bit reliability magnitudes so neural decoding is invariant to the transmitted codeword.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2003.01998",
@@ -234,8 +456,8 @@
       "Max Welling"
     ],
     "year": 2020,
-    "citations": 132,
-    "citations_per_year": 18.9,
+    "citations": 134,
+    "citations_per_year": 19.1,
     "venue": "International Conference on Artificial Intelligence and Statistics",
     "arxiv_id": "2003.01998",
     "doi": "10.48550/arxiv.2003.01998",
@@ -246,7 +468,32 @@
     "summary": "Augments standard belief propagation with a learned graph neural network correction module on loopy factor graphs.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 2
+  },
+  {
+    "key": "arxiv:2308.08208",
+    "short_name": "Quaternary Neural BP qLDPC",
+    "title": "Quaternary Neural Belief Propagation Decoding of Quantum LDPC Codes With Overcomplete Check Matrices",
+    "authors": [
+      "Sisi Miao",
+      "Alexander Schnerring",
+      "Haizheng Li",
+      "Laurent Schmalen"
+    ],
+    "year": 2025,
+    "citations": 29,
+    "citations_per_year": 14.5,
+    "venue": "IEEE Access",
+    "arxiv_id": "2308.08208",
+    "doi": "10.1109/access.2025.3539475",
+    "url": "https://doi.org/10.1109/access.2025.3539475",
+    "pdf_url": "https://arxiv.org/pdf/2308.08208",
+    "code_url": "https://github.com/kit-cel/Quantum-Neural-BP4-demo",
+    "category": "Neural Belief Propagation & Factor-Graph Decoders",
+    "summary": "Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.",
+    "date_added": "2026-12-14",
+    "is_core_seed": false,
+    "citation_delta": 3
   },
   {
     "key": "arxiv:2405.13413",
@@ -272,31 +519,6 @@
     "summary": "Applies importance-sampled boosting to neural belief propagation to lower the error floor of short and moderate-length LDPC codes.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
-  },
-  {
-    "key": "arxiv:2308.08208",
-    "short_name": "Quaternary Neural BP qLDPC",
-    "title": "Quaternary Neural Belief Propagation Decoding of Quantum LDPC Codes With Overcomplete Check Matrices",
-    "authors": [
-      "Sisi Miao",
-      "Alexander Schnerring",
-      "Haizheng Li",
-      "Laurent Schmalen"
-    ],
-    "year": 2025,
-    "citations": 26,
-    "citations_per_year": 13.0,
-    "venue": "IEEE Access",
-    "arxiv_id": "2308.08208",
-    "doi": "10.1109/access.2025.3539475",
-    "url": "https://doi.org/10.1109/access.2025.3539475",
-    "pdf_url": "https://arxiv.org/pdf/2308.08208",
-    "code_url": "https://github.com/kit-cel/Quantum-Neural-BP4-demo",
-    "category": "Neural Belief Propagation & Factor-Graph Decoders",
-    "summary": "Applies quaternary neural belief propagation over overcomplete parity-check matrices to suppress short-cycle trapping sets in quantum LDPC codes.",
-    "date_added": "2026-12-14",
-    "is_core_seed": false,
     "citation_delta": 0
   },
   {
@@ -329,6 +551,126 @@
     "citation_delta": 0
   },
   {
+    "key": "doi:10.1109/lwc.2026.3688747",
+    "short_name": "GAT-GRU",
+    "title": "Learning to Decode: Graph Attention Network-Gated Recurrent Unit as Channel Decoder",
+    "authors": [
+      "Lixin Qian",
+      "Lu Yang",
+      "X G Wang",
+      "Wei Chen",
+      "Bo Ai"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "IEEE Wireless Communications Letters",
+    "arxiv_id": null,
+    "doi": "10.1109/lwc.2026.3688747",
+    "url": "https://doi.org/10.1109/lwc.2026.3688747",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Neural Belief Propagation & Factor-Graph Decoders",
+    "summary": "Pairs graph attention message aggregation with gated recurrent state updates on factor graphs to decode short linear block codes.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "doi:10.1109/ojsp.2026.3684426",
+    "short_name": "Neural Slepian-Wolf LDPC",
+    "title": "Neural Rate-Adaptive LDPC Decoding for the Slepian-Wolf Problem",
+    "authors": [
+      "Brent De Weerdt",
+      "Nikos Deligiannis"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "IEEE Open Journal of Signal Processing",
+    "arxiv_id": null,
+    "doi": "10.1109/ojsp.2026.3684426",
+    "url": "https://doi.org/10.1109/ojsp.2026.3684426",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "Neural Belief Propagation & Factor-Graph Decoders",
+    "summary": "Trains rate-adaptive neural LDPC belief-propagation decoders for distributed Slepian-Wolf source compression with side information.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2612.30168",
+    "short_name": "BeliefFlow",
+    "title": "BeliefFlow: Continuous-Time BP-Structured Neural Decoding for LDPC Codes",
+    "authors": [
+      "Alan J. X. Guo",
+      "Wenjia Fan",
+      "Wufei Huang",
+      "Leyao Xu"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "arXiv",
+    "arxiv_id": "2612.30168",
+    "doi": "10.48550/arxiv.2612.30168",
+    "url": "https://arxiv.org/abs/2612.30168",
+    "pdf_url": "https://arxiv.org/pdf/2612.30168",
+    "code_url": "",
+    "category": "Neural Belief Propagation & Factor-Graph Decoders",
+    "summary": "Formulates neural LDPC decoding as a continuous-time dynamical system structured around belief propagation updates on the code Tanner graph.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2611.30037",
+    "short_name": "ASDecoder",
+    "title": "CSI-Agnostic End-to-End Neural Decoding of LDPC Codes under Synchronization Errors",
+    "authors": [
+      "Yi Kuang",
+      "Shu Liu",
+      "Ningning Wang"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "arXiv",
+    "arxiv_id": "2611.30037",
+    "doi": "10.48550/arxiv.2611.30037",
+    "url": "https://arxiv.org/abs/2611.30037",
+    "pdf_url": "https://arxiv.org/pdf/2611.30037",
+    "code_url": "",
+    "category": "Neural Belief Propagation & Factor-Graph Decoders",
+    "summary": "Performs CSI-agnostic neural LDPC decoding directly from received samples corrupted by timing and synchronization errors.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2611.06874",
+    "short_name": "GBPNet",
+    "title": "Learning to Decode Linear Codes with Generalized Belief Propagation Network",
+    "authors": [
+      "Samira Malek"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "arXiv",
+    "arxiv_id": "2611.06874",
+    "doi": "10.48550/arxiv.2611.06874",
+    "url": "https://arxiv.org/abs/2611.06874",
+    "pdf_url": "https://arxiv.org/pdf/2611.06874",
+    "code_url": "",
+    "category": "Neural Belief Propagation & Factor-Graph Decoders",
+    "summary": "Unrolls generalized belief propagation over region graphs into a trainable neural network to mitigate short-cycle degradation in linear block codes.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
     "key": "arxiv:1911.03038",
     "short_name": "TurboAE",
     "title": "Turbo Autoencoder: Deep learning based channel codes for point-to-point communication channels",
@@ -341,8 +683,8 @@
       "Pramod Viswanath"
     ],
     "year": 2019,
-    "citations": 201,
-    "citations_per_year": 25.1,
+    "citations": 203,
+    "citations_per_year": 25.4,
     "venue": "Advances in Neural Information Processing Systems",
     "arxiv_id": "1911.03038",
     "doi": "10.48550/arxiv.1911.03038",
@@ -353,7 +695,7 @@
     "summary": "Jointly learns an interleaved neural encoder and iterative neural decoder that approaches state-of-the-art reliability on AWGN and non-AWGN channels.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 2
   },
   {
     "key": "arxiv:2406.19664",
@@ -413,8 +755,8 @@
       "Lior Wolf"
     ],
     "year": 2024,
-    "citations": 20,
-    "citations_per_year": 6.7,
+    "citations": 21,
+    "citations_per_year": 7.0,
     "venue": "International Conference on Machine Learning",
     "arxiv_id": "2405.04050",
     "doi": "10.48550/arxiv.2405.04050",
@@ -425,6 +767,128 @@
     "summary": "Differentiably optimizes binary parity-check matrices jointly with neural error-correction decoders to discover high-performing linear codes.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
+    "citation_delta": 1
+  },
+  {
+    "key": "arxiv:2407.18929",
+    "short_name": "THEA-code",
+    "title": "Disturbance-based Discretization, Differentiable IDS Channel, and an IDS-Correcting Code for DNA-based Storage",
+    "authors": [
+      "Alan J. X. Guo",
+      "Mengyi Wei",
+      "Yufan Dai",
+      "Yali Wei",
+      "Pengchen Zhang"
+    ],
+    "year": 2026,
+    "citations": 3,
+    "citations_per_year": 3.0,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "arxiv_id": "2407.18929",
+    "doi": "10.1609/aaai.v40i26.39289",
+    "url": "https://doi.org/10.1609/aaai.v40i26.39289",
+    "pdf_url": "https://arxiv.org/pdf/2407.18929",
+    "code_url": "",
+    "category": "End-to-End Learned Channel Codes & Autoencoders",
+    "summary": "Trains an end-to-end neural error-correcting code through a differentiable insertion-deletion-substitution channel model for DNA storage.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "doi:10.1109/lcomm.2026.3653871",
+    "short_name": "DeepPolar-RDW",
+    "title": "Improving DeepPolar Neural Codes via Reliability-Weighted FER-Centric Loss Functions",
+    "authors": [
+      "Nuwan J. G. Kankanamge",
+      "Sajjad Emdadi Mahdimahalleh",
+      "Nghi H. Tran",
+      "Khanh Dai Pham"
+    ],
+    "year": 2026,
+    "citations": 3,
+    "citations_per_year": 3.0,
+    "venue": "IEEE Communications Letters",
+    "arxiv_id": null,
+    "doi": "10.1109/lcomm.2026.3653871",
+    "url": "https://doi.org/10.1109/lcomm.2026.3653871",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "End-to-End Learned Channel Codes & Autoencoders",
+    "summary": "Introduces reliability-weighted frame-error-rate loss functions that sharpen DeepPolar neural encoder-decoder training in the low-FER regime.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "doi:10.1109/icassp55912.2026.11464671",
+    "short_name": "ASWE",
+    "title": "ASWE: Adaptive Small-World Encoder for Efficient Channel Coding",
+    "authors": [
+      "Shubham Dwivedi",
+      "Om Jee Pandey",
+      "Rajesh Mahanand Hegde"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "arxiv_id": null,
+    "doi": "10.1109/icassp55912.2026.11464671",
+    "url": "https://doi.org/10.1109/icassp55912.2026.11464671",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "End-to-End Learned Channel Codes & Autoencoders",
+    "summary": "Constructs an adaptive small-world neural encoder topology that balances coding gain against parameter and compute efficiency.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2601.11407",
+    "short_name": "WH-AE",
+    "title": "Efficient Channel Autoencoders for Wideband Communications leveraging Walsh-Hadamard Interleaving",
+    "authors": [
+      "Cel Thys",
+      "Rodney Martínez Alonso",
+      "Sofie Pollin"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "IEEE Transactions on Machine Learning in Communications and Networking",
+    "arxiv_id": "2601.11407",
+    "doi": "10.1109/tmlcn.2026.3765424",
+    "url": "https://doi.org/10.1109/tmlcn.2026.3765424",
+    "pdf_url": "https://arxiv.org/pdf/2601.11407",
+    "code_url": "https://github.com/YuzeHao2023/daily-arxiv-ai4cheme",
+    "category": "End-to-End Learned Channel Codes & Autoencoders",
+    "summary": "Incorporates Walsh-Hadamard interleaving inside wideband channel autoencoders to spread frequency-selective fading without extra trainable parameters.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "doi:10.1109/wcnc65185.2026.11555469",
+    "short_name": "DCCT",
+    "title": "Learning Codes and Decoders Simultaneously: A Cross-Attention Transformer Approach",
+    "authors": [
+      "Elaheh Bassak",
+      "Elvino Silveira Sousa"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "IEEE Wireless Communications and Networking Conference",
+    "arxiv_id": null,
+    "doi": "10.1109/wcnc65185.2026.11555469",
+    "url": "https://doi.org/10.1109/wcnc65185.2026.11555469",
+    "pdf_url": "",
+    "code_url": "",
+    "category": "End-to-End Learned Channel Codes & Autoencoders",
+    "summary": "Jointly optimizes a neural channel encoder and cross-attention transformer decoder end-to-end to learn structured block codes directly from channel noise.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
     "citation_delta": 0
   },
   {
@@ -436,8 +900,8 @@
       "David Poulin"
     ],
     "year": 2019,
-    "citations": 162,
-    "citations_per_year": 20.2,
+    "citations": 168,
+    "citations_per_year": 21.0,
     "venue": "Physical Review Letters",
     "arxiv_id": "1811.07835",
     "doi": "10.1103/physrevlett.122.200501",
@@ -448,7 +912,7 @@
     "summary": "Adapts trainable neural belief propagation to degenerate quantum low-density parity-check codes.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 6
   },
   {
     "key": "arxiv:2311.16082",
@@ -465,8 +929,8 @@
       "Song Han"
     ],
     "year": 2023,
-    "citations": 51,
-    "citations_per_year": 12.8,
+    "citations": 53,
+    "citations_per_year": 13.2,
     "venue": "arXiv",
     "arxiv_id": "2311.16082",
     "doi": "10.48550/arxiv.2311.16082",
@@ -477,7 +941,7 @@
     "summary": "Applies transferable Transformer architectures to decode quantum error-correcting codes across varying code distances.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 2
   },
   {
     "key": "arxiv:2209.13533",
@@ -488,8 +952,8 @@
       "Lior Wolf"
     ],
     "year": 2023,
-    "citations": 49,
-    "citations_per_year": 12.2,
+    "citations": 50,
+    "citations_per_year": 12.5,
     "venue": "International Conference on Learning Representations",
     "arxiv_id": "2209.13533",
     "doi": "10.48550/arxiv.2209.13533",
@@ -500,7 +964,7 @@
     "summary": "Formulates linear block code decoding as iterative reverse diffusion guided by parity-check syndrome violations.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 1
   },
   {
     "key": "arxiv:2301.11930",
@@ -511,8 +975,8 @@
       "Lior Wolf"
     ],
     "year": 2024,
-    "citations": 36,
-    "citations_per_year": 12.0,
+    "citations": 38,
+    "citations_per_year": 12.7,
     "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
     "arxiv_id": "2301.11930",
     "doi": "10.1609/aaai.v38i1.27756",
@@ -523,7 +987,7 @@
     "summary": "Adapts error correction code transformers to stabilizer syndromes for decoding surface and topological quantum error-correcting codes.",
     "date_added": "2026-12-14",
     "is_core_seed": true,
-    "citation_delta": 0
+    "citation_delta": 2
   },
   {
     "key": "arxiv:2509.11370",
@@ -536,8 +1000,8 @@
       "Mikhail D. Lukin"
     ],
     "year": 2026,
-    "citations": 31,
-    "citations_per_year": 31.0,
+    "citations": 34,
+    "citations_per_year": 34.0,
     "venue": "PRX Intelligence",
     "arxiv_id": "2509.11370",
     "doi": "10.1103/vjn1-mbxl",
@@ -547,6 +1011,204 @@
     "category": "Diffusion & Quantum Neural Decoders",
     "summary": "Trains neural decoders to handle correlated circuit-level errors during non-Clifford and universal fault-tolerant quantum operations.",
     "date_added": "2026-12-14",
+    "is_core_seed": false,
+    "citation_delta": 3
+  },
+  {
+    "key": "arxiv:2601.16123",
+    "short_name": "FiLM-QEC",
+    "title": "Calibration-conditioned featurewise linear modulation decoders for low-latency decoding of quantum error correction evaluated on IBM repetition-code experiments",
+    "authors": [
+      "Samuel Stein",
+      "Shuwen Kan",
+      "Chenxu Liu",
+      "Adrian Harkness",
+      "Sean R. Garner",
+      "Zefan Du",
+      "Yufei Ding",
+      "Ying Mao",
+      "Ang Li"
+    ],
+    "year": 2026,
+    "citations": 10,
+    "citations_per_year": 10.0,
+    "venue": "Physical Review Research",
+    "arxiv_id": "2601.16123",
+    "doi": "10.1103/ftdh-t3yg",
+    "url": "https://doi.org/10.1103/ftdh-t3yg",
+    "pdf_url": "https://arxiv.org/pdf/2601.16123",
+    "code_url": "https://github.com/YuzeHao2023/daily-arxiv-ai4physics",
+    "category": "Diffusion & Quantum Neural Decoders",
+    "summary": "Conditions low-latency neural QEC decoders on live hardware calibration metrics via featurewise linear modulation and validates them on IBM quantum experiments.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2511.01741",
+    "short_name": "HyperNQ",
+    "title": "HyperNQ: A Hypergraph Neural Network Decoder for Quantum LDPC Codes",
+    "authors": [
+      "Ameya S. Bhave",
+      "Navnil Choudhury",
+      "Kanad Basu"
+    ],
+    "year": 2026,
+    "citations": 7,
+    "citations_per_year": 7.0,
+    "venue": "International Conference on Communications",
+    "arxiv_id": "2511.01741",
+    "doi": "10.1109/icc59461.2026.11587226",
+    "url": "https://doi.org/10.1109/icc59461.2026.11587226",
+    "pdf_url": "https://arxiv.org/pdf/2511.01741",
+    "code_url": "",
+    "category": "Diffusion & Quantum Neural Decoders",
+    "summary": "Models multi-qubit stabilizer checks directly as hyperedges in a hypergraph neural network decoder for quantum LDPC codes.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2605.28358",
+    "short_name": "SB-ECC",
+    "title": "Score Based Error Correcting Code Decoder",
+    "authors": [
+      "Alon Helvits",
+      "Eliya Nachmani"
+    ],
+    "year": 2026,
+    "citations": 4,
+    "citations_per_year": 4.0,
+    "venue": "International Conference on Machine Learning",
+    "arxiv_id": "2605.28358",
+    "doi": "10.48550/arxiv.2605.28358",
+    "url": "https://arxiv.org/abs/2605.28358",
+    "pdf_url": "https://arxiv.org/pdf/2605.28358",
+    "code_url": "https://github.com/alonhelvits/SB-ECC",
+    "category": "Diffusion & Quantum Neural Decoders",
+    "summary": "Applies score-based generative modeling to learn reverse denoising trajectories for decoding arbitrary linear error-correcting codes.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2610.40490",
+    "short_name": "Neural Triage qLDPC",
+    "title": "Fast and accurate neural triage decoding of ultra-high-rate quantum LDPC codes",
+    "authors": [
+      "Hong-Ye Hu",
+      "Zhenlai Wang",
+      "Binzhao Luo",
+      "Tao Xiang",
+      "Chen Zhao"
+    ],
+    "year": 2026,
+    "citations": 2,
+    "citations_per_year": 2.0,
+    "venue": "arXiv",
+    "arxiv_id": "2610.40490",
+    "doi": "10.48550/arxiv.2610.40490",
+    "url": "https://arxiv.org/abs/2610.40490",
+    "pdf_url": "https://arxiv.org/pdf/2610.40490",
+    "code_url": "https://github.com/hongyehu/Neural_Triage_Decoder",
+    "category": "Diffusion & Quantum Neural Decoders",
+    "summary": "Uses a fast neural triage decoder to resolve easy syndromes immediately and route only hard syndromes to heavier fallback decoders on ultra-high-rate quantum LDPC codes.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2603.21730",
+    "short_name": "Neural Belief-Matching QEC",
+    "title": "Neural Belief-Matching Decoding for Topological Quantum Error Correction Codes",
+    "authors": [
+      "Luca Menti",
+      "Francisco Lázaro"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "elib (German Aerospace Center)",
+    "arxiv_id": "2603.21730",
+    "doi": "10.48550/arxiv.2603.21730",
+    "url": "https://arxiv.org/abs/2603.21730",
+    "pdf_url": "https://arxiv.org/pdf/2603.21730",
+    "code_url": "https://github.com/kit-cel/Quantum-Neural-BP4-demo",
+    "category": "Diffusion & Quantum Neural Decoders",
+    "summary": "Integrates learned neural belief propagation reweighting with minimum-weight matching for topological quantum error correction decoding.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2605.26580",
+    "short_name": "CIDER",
+    "title": "Structured Masked Diffusion for Shared-Codebook Unsourced Random Access Decoding",
+    "authors": [
+      "Taekyun Lee",
+      "Jiyoung Yun",
+      "Jeffrey G. Andrews",
+      "Hyeji Kim"
+    ],
+    "year": 2026,
+    "citations": 1,
+    "citations_per_year": 1.0,
+    "venue": "arXiv",
+    "arxiv_id": "2605.26580",
+    "doi": "10.48550/arxiv.2605.26580",
+    "url": "https://arxiv.org/abs/2605.26580",
+    "pdf_url": "https://arxiv.org/pdf/2605.26580",
+    "code_url": "https://github.com/jiyunyoung/CIDER",
+    "category": "Diffusion & Quantum Neural Decoders",
+    "summary": "Uses structured masked diffusion decoding to jointly recover active codewords in shared-codebook unsourced random access channels.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2610.32807",
+    "short_name": "MBS-Diffusion",
+    "title": "Beam Search for Error-Correcting Codes via Conditional Diffusion",
+    "authors": [
+      "Ziv Aharoni",
+      "Henry D. Pfister"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "arXiv",
+    "arxiv_id": "2610.32807",
+    "doi": "10.48550/arxiv.2610.32807",
+    "url": "https://arxiv.org/abs/2610.32807",
+    "pdf_url": "https://arxiv.org/pdf/2610.32807",
+    "code_url": "https://github.com/zivaharoni/conditional-diffusion-ecc",
+    "category": "Diffusion & Quantum Neural Decoders",
+    "summary": "Combines conditional diffusion models with beam search over codeword trajectories to improve block error rates on linear error-correcting codes.",
+    "date_added": "2026-12-24",
+    "is_core_seed": false,
+    "citation_delta": 0
+  },
+  {
+    "key": "arxiv:2610.27805",
+    "short_name": "Certified Diffusion List Decoding",
+    "title": "Certified Adaptive List Decoding for Error-Correcting Codes",
+    "authors": [
+      "Jaeho Hwang",
+      "Byung-Sun Won",
+      "Uiwon Hwang"
+    ],
+    "year": 2026,
+    "citations": 0,
+    "citations_per_year": 0.0,
+    "venue": "arXiv",
+    "arxiv_id": "2610.27805",
+    "doi": "10.48550/arxiv.2610.27805",
+    "url": "https://arxiv.org/abs/2610.27805",
+    "pdf_url": "https://arxiv.org/pdf/2610.27805",
+    "code_url": "",
+    "category": "Diffusion & Quantum Neural Decoders",
+    "summary": "Adapts list size dynamically in neural and diffusion-based channel decoders using certified stopping criteria to cut average decoding latency.",
+    "date_added": "2026-12-24",
     "is_core_seed": false,
     "citation_delta": 0
   }
